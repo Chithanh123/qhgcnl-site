@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[5] = {
+  "prompt": "Trình bày và phân tích tác động của toàn cầu hóa đến CSĐN của nước lớn",
   "short": "Toàn cầu hóa",
   "title": "Toàn cầu hóa tác động thế nào đến chính sách đối ngoại của các nước lớn?",
   "time": "6–8 phút",

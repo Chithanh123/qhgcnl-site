@@ -108,7 +108,7 @@ window.PAIR_FACTS = {
   },
   "us-ru": {
     "name": "Nga",
-    "note": "Năm 2021, trước cuộc xâm lược toàn diện Ukraine, Mỹ còn nhập 29,64 tỷ USD hàng hóa từ Nga.",
+    "note": "Năm 2021, trước khi xung đột Nga – Ukraine leo thang, Mỹ nhập 29,64 tỷ USD hàng hóa từ Nga.",
     "rows": [
       [
         2000,
@@ -258,6 +258,8 @@ window.PAIR_FACTS = {
   }
 };
 window.DOCUMENTS = {
+  "vnUkraine": [["Bộ Ngoại giao Việt Nam · Phát biểu của Người Phát ngôn ngày 6/10/2022, Báo Điện tử Chính phủ","https://baochinhphu.vn/viet-nam-keu-goi-giai-quyet-xung-dot-bang-bien-phap-hoa-binh-dua-tren-luat-phap-quoc-te-102221006163525802.htm"]],
+  "congress": [["Báo cáo chính trị tại Đại hội XIV · Nhận định về tình hình thế giới","https://daihoidangtoanquoc.vn/bao-cao-chinh-tri-cua-ban-chap-hanh-trung-uong-dang-khoa-xiii-tai-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-post3298.html"]],
   "ukraine": [
     [
       "Đại hội đồng Liên Hợp Quốc · Nghị quyết 68/262, đoạn 1, 5 và 6 (2014)",

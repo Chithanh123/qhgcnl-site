@@ -609,7 +609,7 @@ window.QUIZ = [
     "t": "Ví dụ về “tính chủ động trong thế bị động”:",
     "a": [
       "EU lựa chọn hàng hóa trong danh mục thuế đáp trả năm 2018",
-      "Tung đòn phủ đầu trước",
+      "Chủ động áp thuế trước",
       "Tuyên bố chiến tranh",
       "Rút khỏi mọi thỏa thuận"
     ],

@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[7] = {
+  "prompt": "Trình bày và phân tích tính bị động của các nước lớn",
   "short": "Tính bị động",
   "title": "Vì sao nước lớn vẫn có thể bị động?",
   "time": "6–8 phút",
@@ -143,7 +144,7 @@ window.QDATA[7] = {
       "k": "chu"
     },
     {
-      "t": "Trừng phạt Nga sau khi Nga sáp nhập Crimea (2014)",
+      "t": "EU áp dụng các biện pháp trừng phạt sau khi Nga tuyên bố sáp nhập Crimea (2014)",
       "k": "ung"
     },
     {
@@ -239,7 +240,7 @@ window.QDATA[7] = {
           ],
           [
             "Tính toán vị thế, hình ảnh, bên thứ ba",
-            "Khơi mào căng thẳng làm suy giảm hình ảnh “cường quốc có trách nhiệm” và đẩy nước thứ ba về phía đối thủ.",
+            "Chủ động gia tăng căng thẳng có thể làm suy giảm hình ảnh “cường quốc có trách nhiệm” và đẩy nước thứ ba về phía đối thủ.",
             "Các nước lớn tranh tiếng nói tại Phương Nam toàn cầu."
           ],
           [
@@ -313,7 +314,7 @@ window.QDATA[7] = {
         [
           "vid",
           "ukr_1yr",
-          "Al Jazeera: một năm chiến tranh Ukraine — EU chuyển từ phản ứng sang tái vũ trang"
+          "Al Jazeera: xung đột Nga – Ukraine sau một năm và những điều chỉnh về chính sách quốc phòng của EU"
         ],
         [
           "img",

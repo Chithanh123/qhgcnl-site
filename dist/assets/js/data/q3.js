@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[3] = {
+  "prompt": "Trình bày và phân tích những đặc trưng của CSĐN các nước lớn.",
   "short": "Đặc trưng CSĐN",
   "title": "Chính sách đối ngoại của các nước lớn có những đặc trưng gì?",
   "time": "7–9 phút",

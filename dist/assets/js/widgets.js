@@ -300,7 +300,7 @@
       st.hs = i; st.sel = "none"; renderBase(); draw(0); markActive("hs", i);
       var h = window.MAPHOTSPOTS[i];
       panel.className = "map-panel active";
-      panel.innerHTML = "<h4 class='amber'>&#9670; " + esc(h.name) + "</h4><p class='small'>" + h.desc + (h.id==="ukraine"?QH.cite([...DOCUMENTS.ukraine, USA.refs.gar],"Văn kiện Liên Hợp Quốc"):"") + "</p>" +
+      panel.innerHTML = "<h4 class='amber'>&#9670; " + esc(h.name) + "</h4><p class='small'>" + h.desc + (h.id==="ukraine"?QH.cite([...DOCUMENTS.ukraine, USA.refs.gar, ...DOCUMENTS.vnUkraine],"Nguồn đối chiếu"):"") + "</p>" +
         (h.img ? "<img class='map-img' src='" + window.IMG + h.img + "' alt='" + esc(h.name) + "'>" + QH.credit(h.img) : "") +
         (h.q && h.q.length ? "<div class='small muted' style='margin:6px 0'>Nội dung liên quan:</div>" + QH.qlinks(h.q) : "");
     }

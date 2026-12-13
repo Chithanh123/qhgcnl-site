@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[8] = {
+  "prompt": "Trình bày và phân tích đặc điểm mâu thuẫn giữa các nước lớn trong 35 năm qua",
   "short": "Mâu thuẫn 35 năm",
   "title": "Mâu thuẫn giữa các nước lớn có đặc điểm gì trong giai đoạn 1991–2026?",
   "time": "7–9 phút",
@@ -120,7 +121,7 @@ window.QDATA[8] = {
     },
     {
       "n": "Hỗ trợ vũ khí cho bên thứ ba",
-      "d": "Nước lớn hậu thuẫn cho các bên xung đột tại nước thứ ba (chiến tranh ủy nhiệm).",
+      "d": "Nước lớn hậu thuẫn cho các bên xung đột tại nước thứ ba. Mức độ can dự và quyền tự quyết của các bên khác nhau tùy từng trường hợp.",
       "ex": "Ukraine từ 2022; Syria từ 2015."
     },
     {
@@ -194,7 +195,7 @@ window.QDATA[8] = {
       "h3": "Phản ví dụ có làm hỏng luận điểm?"
     },
     {
-      "p": "Đụng độ Trung Quốc – Ấn Độ ở Galwan tháng 6/2020 bác bỏ cách nói “không hề có đụng độ trực tiếp”. Cuộc chiến Nga phát động chống Ukraine năm 2022 cho thấy cái giá của xung đột đối với nước khác. Cần phân biệt quan hệ Nga – Mỹ với cuộc chiến Nga – Ukraine và tính đến chủ quyền, lựa chọn của chính Ukraine."
+      "p": "Đụng độ Trung Quốc – Ấn Độ ở Galwan tháng 6/2020 bác bỏ cách nói “không hề có đụng độ trực tiếp”. Xung đột Nga – Ukraine từ tháng 2/2022 cho thấy những hệ quả nghiêm trọng đối với người dân và an ninh khu vực. Cần phân biệt quan hệ Nga – Mỹ với xung đột Nga – Ukraine và tính đến chủ quyền, lựa chọn của chính Ukraine."
     },
     {
       "h": "I. Làm rõ khái niệm và phạm vi"
@@ -304,17 +305,17 @@ window.QDATA[8] = {
         [
           "vid",
           "crimea_full",
-          "Euronews: lễ ký hiệp ước về việc Crimea gia nhập Nga, 18/3/2014"
+          "Euronews: lễ ký văn kiện về Crimea tại Moskva ngày 18/3/2014"
         ],
         [
           "img",
           "ukraine-2022-tank.jpg",
-          "Xe tăng Nga bị mắc kẹt sau khi Ukraina phá cầu, 2022 (Wikimedia Commons)"
+          "Xe tăng Nga bị mắc kẹt khi cầu bị phá hủy tại Ukraine, 2022 (Wikimedia Commons)"
         ],
         [
           "vid",
           "ukr_inv",
-          "Al Jazeera: 24/2/2022 — xung đột vũ trang lớn nhất ở châu Âu từ năm 1945"
+          "Al Jazeera: 24/2/2022 — diễn biến xung đột Nga – Ukraine"
         ]
       ]
     }

@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[4] = {
+  "prompt": "Trình bày và phân tích sự thay đổi về sức mạnh của nước lớn sau Chiến tranh Lạnh",
   "short": "Thay đổi sức mạnh",
   "title": "Sức mạnh của các nước lớn đã thay đổi ra sao sau Chiến tranh Lạnh?",
   "time": "8–10 phút",
@@ -95,7 +96,7 @@ window.QDATA[4] = {
           "Rời mô hình không liên kết cũ; thử hạt nhân (1998)"
         ]
       ],
-      "result": "Không nước lớn nào lập liên minh đối trọng với Mỹ. Ba hệ quả cho giai đoạn sau: NATO mở rộng và Kosovo (1999) gieo nghi kỵ ở Nga; Nga xích lại các đối tác phương Đông (1996); Mỹ hội nhập các nước mới nổi vào kinh tế thế giới — nền cho tăng trưởng giai đoạn sau."
+      "result": "Không nước lớn nào lập liên minh đối trọng với Mỹ. Ba hệ quả cho giai đoạn sau: NATO mở rộng và Kosovo (1999) làm gia tăng quan ngại của Nga; Nga xích lại các đối tác phương Đông (1996); Mỹ hội nhập các nước mới nổi vào kinh tế thế giới — nền cho tăng trưởng giai đoạn sau."
     },
     {
       "tab": "2001–2008",
@@ -106,7 +107,7 @@ window.QDATA[4] = {
       "us": [
         [
           "Phần dư sức mạnh",
-          "Sa lầy tại Trung Đông"
+          "Cam kết kéo dài tại Iraq và Afghanistan"
         ],
         [
           "Ưu tiên chính sách",
@@ -150,7 +151,7 @@ window.QDATA[4] = {
       "title": "Đa dạng hóa và cạnh tranh nước lớn",
       "gauge": 58,
       "gaugeLabel": "Thu hẹp — cạnh tranh ngang tầm",
-      "open": "Khủng hoảng tài chính toàn cầu và chiến tranh Nga – Gruzia (2008). Nga dùng vũ lực (2014, 2022); từ 2025 Mỹ gây sức ép cả với đồng minh.",
+      "open": "Khủng hoảng tài chính toàn cầu và chiến tranh Nga – Gruzia (2008). Khủng hoảng Ukraine từ năm 2014, xung đột leo thang tháng 2/2022. Từ năm 2025, Mỹ tăng sức ép về thương mại và chia sẻ chi phí quốc phòng với các đồng minh.",
       "us": [
         [
           "Phần dư sức mạnh",
@@ -232,7 +233,7 @@ window.QDATA[4] = {
             "“Mở rộng và Gắn kết”; NATO mở rộng (1999); WTO, IMF; can thiệp Kosovo (1999)."
           ],
           [
-            "Sau 11/9 ưu tiên chống khủng bố; sa lầy Iraq, Afghanistan; cuối giai đoạn khủng hoảng tài chính 2008.",
+            "Sau 11/9 ưu tiên chống khủng bố; dành nhiều nguồn lực cho Iraq và Afghanistan; cuối giai đoạn khủng hoảng tài chính 2008.",
             "Tiêu diệt chủ nghĩa khủng bố xuyên quốc gia; ngăn phổ biến vũ khí hủy diệt hàng loạt.",
             "Học thuyết Bush, đơn phương (Iraq 2003); liên minh tự nguyện; bắt đầu tái bố trí lực lượng."
           ],
@@ -277,7 +278,7 @@ window.QDATA[4] = {
             "Hợp tác chống khủng bố với Mỹ (2001–2002); Hội đồng NATO – Nga (2002); Munich (2007); chiến tranh Gruzia (2008); ngoại giao năng lượng."
           ],
           [
-            "Rạn nứt sâu với phương Tây sau Crimea (2014) và chiến dịch quân sự toàn diện tại Ukraine (2022); trừng phạt nặng; kinh tế thời chiến.",
+            "Quan hệ với phương Tây suy giảm sau những diễn biến tại Crimea năm 2014 và khi xung đột Nga – Ukraine leo thang năm 2022; chịu tác động của các biện pháp trừng phạt; kinh tế thời chiến.",
             "Ngăn Ukraine vào NATO; làm suy yếu trật tự đơn cực; phá vòng vây trừng phạt.",
             "Hiện đại hóa hạt nhân; Crimea (2014), Syria (2015), Ukraine (2022); “xoay trục sang phương Đông”; phi đô la hóa qua BRICS+ và SCO; tranh thủ Phương Nam toàn cầu."
           ]
@@ -566,7 +567,7 @@ window.QDATA[4] = {
     },
     {
       "q": "Vì sao chia mốc 2008 chứ không phải 2014?",
-      "a": "Các mốc giai đoạn phản ánh thay đổi trong trật tự thế giới, toàn cầu hóa và quan hệ giữa các nước lớn. Năm 2008 có cả khủng hoảng tài chính toàn cầu (trật tự kinh tế) và chiến tranh Nga – Gruzia (quan hệ nước lớn). Việc Nga sáp nhập Crimea năm 2014 và thương chiến Mỹ – Trung năm 2018 đánh dấu những bước leo thang trong giai đoạn ba."
+      "a": "Các mốc giai đoạn phản ánh thay đổi trong trật tự thế giới, toàn cầu hóa và quan hệ giữa các nước lớn. Năm 2008 có cả khủng hoảng tài chính toàn cầu (trật tự kinh tế) và chiến tranh Nga – Gruzia (quan hệ nước lớn). Việc Nga tuyên bố sáp nhập Crimea năm 2014 và thương chiến Mỹ – Trung năm 2018 đánh dấu những bước leo thang trong giai đoạn ba."
     },
     {
       "q": "Sức mạnh của Mỹ giảm tuyệt đối hay giảm tương đối?",

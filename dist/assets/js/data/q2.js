@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[2] = {
+  "prompt": "Trình bày khái niệm Siêu cường, cường quốc, cường quốc khu vực, cường quốc lĩnh vực.",
   "short": "Phân tầng quyền lực",
   "title": "Phân biệt siêu cường, cường quốc, cường quốc khu vực và cường quốc lĩnh vực như thế nào?",
   "time": "5–7 phút",

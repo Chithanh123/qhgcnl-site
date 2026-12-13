@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[6] = {
+  "prompt": "Trình bày và phân tích điều kiện dẫn đến lựa chọn xung đột hoặc hợp tác của nước lớn",
   "short": "Hợp tác hay xung đột",
   "title": "Điều gì khiến các nước lớn chọn xung đột hay hợp tác?",
   "time": "8–10 phút",
@@ -169,7 +170,7 @@ window.QDATA[6] = {
         1,
         0
       ],
-      "note": "Munich (2007), Bucharest và chiến tranh Gruzia (8/2008): va chạm lợi ích ở không gian hậu Xô viết, nghi kỵ tích tụ, Ukraine và Gruzia thành địa bàn tranh giành."
+      "note": "Munich (2007), Bucharest và chiến tranh Gruzia (8/2008): va chạm lợi ích ở không gian hậu Xô viết, nghi kỵ tích tụ, các bên bất đồng về tình hình tại Ukraine và Gruzia."
     },
     {
       "n": "Mỹ – Nga 2022",
@@ -181,7 +182,7 @@ window.QDATA[6] = {
         1,
         1
       ],
-      "note": "Sau khi Nga mở cuộc tấn công toàn diện vào Ukraine tháng 2/2022, quan hệ Mỹ – Nga xấu đi mạnh. Các giá trị trong mô phỏng minh họa một cách đánh giá. Nguy cơ leo thang làm hai bên có lý do tránh trực tiếp giao chiến."
+      "note": "Từ tháng 2/2022, xung đột Nga – Ukraine leo thang, quan hệ Mỹ – Nga ngày càng căng thẳng. Các giá trị trong mô phỏng minh họa một cách đánh giá. Nguy cơ leo thang làm hai bên có lý do tránh trực tiếp giao chiến."
     }
   ],
   "sixCond": [
@@ -352,7 +353,7 @@ window.QDATA[6] = {
         ],
         [
           "3/2014",
-          "Nga sáp nhập Crimea; bị loại khỏi G8"
+          "Nga tuyên bố sáp nhập Crimea. Các thành viên còn lại đình chỉ tham gia cơ chế G8."
         ],
         [
           "7/2014",
@@ -368,7 +369,7 @@ window.QDATA[6] = {
         ],
         [
           "2/2022",
-          "Chiến dịch quân sự toàn diện tại Ukraine"
+          "Xung đột Nga – Ukraine leo thang"
         ],
         [
           "2/2023",

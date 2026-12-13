@@ -141,7 +141,7 @@ function examHistory(){
 }
 function drawExam(prev, chosen){
  const n=chosen||shuffle(QLIST.filter(q=>q.n!==prev))[0].n, q=QDATA[n], f=shuffle(q.follow)[0];
- modal(`<div class="sec-tag">LUYỆN NÓI · VẤN ĐỀ ${fmt(n)}</div><h2 id="pop-title">${q.title}</h2>
+ modal(`<div class="sec-tag">LUYỆN NÓI · VẤN ĐỀ ${fmt(n)}</div><h2 id="pop-title">${q.title}</h2><p class="original-prompt">${esc(q.prompt)}</p>
  <p class="muted">Trả lời thành tiếng. Mở vấn đề mở rộng khi đã trình bày xong ý chính. Gợi ý chỉ hiện sau khi kết thúc.</p>
  <div class="actions"><b id="timer" role="timer" aria-label="Thời gian còn lại">10:00</b>
  <button type="button" class="primary" id="tick">Bắt đầu</button><button type="button" id="finish-exam" disabled>Kết thúc lượt</button>
@@ -230,6 +230,7 @@ function sources(){
  <details><summary>Tài liệu học thuật theo 10 vấn đề</summary>${QLIST.map(({n})=>'<h4>Vấn đề '+n+' · '+esc(QDATA[n].short)+'</h4>'+sourceLinks(QDATA[n].review.reading)).join('')}</details>
  <h3>Chuyên đề Mỹ và lý thuyết</h3>${sourceLinks(USA.sources)}<h3>Tài liệu về Trung Quốc</h3>${sourceLinks(CHINA.sources)}
  <details><summary>Số liệu về 15 cặp quan hệ</summary>${PAIRS.map(p=>'<h4>'+esc(p.name)+'</h4>'+sourceLinks([PAIR_FACTS[p.id].ref,...(PAIR_FACTS[p.id].goods?[PAIR_FACTS[p.id].goods.ref]:[])])).join('')}</details>
+ <details><summary>Văn kiện và quan điểm đối ngoại của Việt Nam</summary>${sourceLinks([...DOCUMENTS.congress,...DOCUMENTS.vnUkraine,...DOCUMENTS.ukraine])}</details>
  <h3>Ảnh tư liệu</h3><p>Ảnh từ Wikimedia Commons. Ảnh bìa đã cắt khung và phủ tông xanh. Chọn tên tác giả để xem bản gốc.</p>${Object.keys(window.CREDITS||{}).map(k=>'<div class="attribution"><img alt="" loading="lazy" src="assets/img/'+k+'">'+QH.credit(k)+'</div>').join("")}`);
 }
 function reviewNote(q){
@@ -328,7 +329,7 @@ function reading(n){
  document.title="Văn bản · "+QDATA[n].short+" | QHGCNL";
  main.innerHTML=`<div class="read-controls"><a class="tool" href="#q${n}">Xem bản tương tác</a></div>`;
  const article=el("article","speech");
- article.append(el("h1","",esc(title)),...READINGS[n].map(text=>el("p","",esc(text))));
+ article.append(el("h1","",esc(title)),el("p","original-prompt",esc(QDATA[n].prompt)),...READINGS[n].map(text=>el("p","",esc(text))));
  main.append(article);
 }
 function question(n){
@@ -336,7 +337,7 @@ function question(n){
  document.title="Vấn đề "+n+" · "+qd.short+" | QHGCNL";
  const box=main;
  box.innerHTML=`<div class="sec-tag"><a href="#home">TỔNG QUAN</a> &nbsp; / &nbsp; VẤN ĐỀ ${fmt(n)} / 10</div>
- <h1>${qd.title}</h1><p class="muted">${qd.short}</p>
+ <h1>${qd.title}</h1><p class="original-prompt">${esc(qd.prompt)}</p>
  <div class="actions"><a class="primary" href="#q${n}-read">${icon("book")}Chỉ văn bản</a><button id="mark">${icon("check")}${done.has(n)?"Đã đọc · Bỏ đánh dấu":"Đánh dấu đã đọc"}</button><button id="print">${icon("print")}In</button><button id="choose">${icon("list")}Chọn vấn đề</button><button id="exam-this">${icon("clock")}Luyện nói</button></div>`;
  $("#mark").onclick=()=>QH.setDone(n,!done.has(n));
  $("#print").onclick=()=>window.print();
@@ -350,7 +351,7 @@ function question(n){
 
     var quick = el("div", "panel bright"); quick.id = "q-quick";
     quick.appendChild(el("div", "panel-title", "TRẢ LỜI TRONG 60 GIÂY"));
-    quick.appendChild(el("div", "tldr", qd.tldr+QH.cite(qd.review.reading,"Tài liệu lý thuyết")));
+    quick.appendChild(el("div", "tldr", qd.tldr+QH.cite([...qd.review.reading,...([8,9].includes(n)?DOCUMENTS.congress:[])],"Tài liệu đối chiếu")));
     var kw = el("div", "tagrow");
     qd.keywords.forEach(function (k) { kw.appendChild(el("span", "chip", k)); });
     quick.appendChild(kw);

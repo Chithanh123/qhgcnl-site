@@ -89,8 +89,12 @@ for(const k of fs.readdirSync(join(base,"assets/img")))assert(CREDITS[k]?.author
 assert(CHINA.gdp.length===35&&CHINA.sources.every(s=>s[1].startsWith("https://")));
 const {READINGS,PAIR_FACTS,DOCUMENTS}=ctx.window;
 for(const {n} of QLIST){
-  assert(READINGS[n].length>=4 && READINGS[n].every(x=>typeof x==='string' && !x.includes('<')));
-  assert(READINGS[n].join(' ').split(/\s+/).length>=150);
+  assert(QDATA[n].prompt.startsWith(n <= 2 ? "Trình bày " : "Trình bày và phân tích ") && QDATA[n].prompt!==QDATA[n].title);
+  assert(READINGS[n].length>=9 && READINGS[n].every(x=>typeof x==='string' && !x.includes('<')));
+  const answer=READINGS[n].join(' ');
+  const minimum=[0,689,890,795,921,625,1018,859,697,694,840];
+  assert(answer.split(/\s+/).length>=minimum[n],"Incomplete spoken answer "+n);
+  assert(!answer.includes("undefined"));
 }
 for(const {id} of PAIRS){
   const f=PAIR_FACTS[id];

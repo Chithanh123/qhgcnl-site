@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[9] = {
+  "prompt": "Trình bày và phân tích đặc điểm xung đột/hợp tác giữa các nước lớn sau chiến tranh Lạnh",
   "short": "Đặc điểm xung đột – hợp tác",
   "title": "Xung đột và hợp tác giữa các nước lớn đan xen ra sao sau Chiến tranh Lạnh?",
   "time": "8–10 phút",
@@ -366,7 +367,7 @@ window.QDATA[9] = {
     },
     {
       "q": "Vì sao hợp tác giữa các nước lớn có tính theo vấn đề?",
-      "a": "Vì hợp tác dựa trên hội tụ lợi ích cụ thể chứ không phải tương đồng ý thức hệ như thời Chiến tranh Lạnh. Trong điều kiện tuỳ thuộc lẫn nhau phức hợp, mỗi lĩnh vực có cấu trúc quyền lực và lợi ích riêng: Mỹ và Nga hợp tác về kiểm soát vũ khí và trạm vũ trụ quốc tế (ISS) trong lúc đối đầu về NATO và Ukraine; Mỹ và EU là đồng minh nhưng kiện nhau tại WTO."
+      "a": "Vì hợp tác dựa trên hội tụ lợi ích cụ thể chứ không phải tương đồng ý thức hệ như thời Chiến tranh Lạnh. Trong điều kiện tuỳ thuộc lẫn nhau phức hợp, mỗi lĩnh vực có cấu trúc quyền lực và lợi ích riêng: Mỹ và Nga hợp tác về kiểm soát vũ khí và trạm vũ trụ quốc tế (ISS) trong lúc đối đầu về NATO và Ukraine; Mỹ và EU là đối tác xuyên Đại Tây Dương nhưng vẫn có tranh chấp tại WTO."
     },
     {
       "q": "Tập hợp lực lượng sau Chiến tranh Lạnh khác thời Chiến tranh Lạnh thế nào?",

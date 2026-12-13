@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[10] = {
+  "prompt": "Trình bày và phân tích tác động quan hệ giữa các nước lớn đến các vấn đề như an ninh/phát triển/luật chơi trong quan hệ quốc tế",
   "short": "Tác động tới QHQT",
   "title": "Quan hệ giữa các nước lớn tác động thế nào đến an ninh, phát triển và luật chơi quốc tế?",
   "time": "8–10 phút",
@@ -24,7 +25,7 @@ window.QDATA[10] = {
       "II. An ninh, chiến tranh và hòa bình",
       [
         "Tích cực: nền hòa bình dài; gìn giữ hòa bình; chống khủng bố; kiểm soát phổ biến vũ khí hủy diệt hàng loạt.",
-        "Tiêu cực: thế lưỡng nan an ninh; chạy đua vũ trang; chiến tranh ủy nhiệm; tê liệt Hội đồng Bảo an."
+        "Tiêu cực: thế lưỡng nan an ninh; chạy đua vũ trang; chiến tranh ủy nhiệm; khó đạt đồng thuận tại Hội đồng Bảo an."
       ]
     ],
     [
@@ -85,14 +86,14 @@ window.QDATA[10] = {
           "Hỗ trợ từ nước lớn có thể kéo dài hoặc thay đổi cục diện xung đột. Cần xét mục tiêu của chính các bên giao tranh trước khi dùng khái niệm chiến tranh ủy nhiệm."
         ],
         [
-          "Tê liệt an ninh tập thể",
-          "Hội đồng Bảo an bị lạm dụng quyền phủ quyết (Syria, Ukraine)."
+          "Trở ngại đối với an ninh tập thể",
+          "Bất đồng giữa các thành viên thường trực và việc sử dụng quyền phủ quyết khiến một số dự thảo nghị quyết về Syria và Ukraine không được thông qua."
         ]
       ],
       "media": [
         "vid",
         "ukr_inv",
-        "Al Jazeera: 24/2/2022 — cuộc chiến trên đất châu Âu và giới hạn của cơ chế an ninh tập thể"
+        "Al Jazeera: 24/2/2022 — xung đột Nga – Ukraine và những thách thức đối với cơ chế an ninh tập thể"
       ]
     },
     {

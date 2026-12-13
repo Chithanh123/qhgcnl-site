@@ -1,5 +1,6 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[1] = {
+  "prompt": "Trình bày khái niệm nước lớn.",
   "short": "Khái niệm nước lớn",
   "title": "Thế nào là một nước lớn?",
   "time": "5–7 phút",

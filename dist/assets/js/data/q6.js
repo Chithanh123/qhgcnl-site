@@ -1,0 +1,640 @@
+window.QDATA = window.QDATA || {};
+window.QDATA[6] = {
+  "short": "Hợp tác hay xung đột",
+  "title": "Trình bày và phân tích điều kiện dẫn đến lựa chọn xung đột hoặc hợp tác của nước lớn.",
+  "src": "Bài 10 — Sáu nhân tố chi phối · Bài 11 — Hợp tác và xung đột",
+  "time": "8–10 phút",
+  "tldr": "Bài 10 chia <b>sáu nhân tố</b> thành ba phạm vi. Bên trong quan hệ có tương quan sức mạnh, cấu trúc lợi ích và nhận thức về nhau. Bên ngoài có bên thứ ba và bối cảnh quốc tế. Trong mỗi nước, chính trị nội địa ảnh hưởng đến cách chuyển sức ép thành chính sách. Dịch chuyển sức mạnh dễ dẫn tới đối đầu hơn khi đi cùng bất mãn và nghi kỵ. Khi hai bên còn cần nhau, có thể kiểm tra việc thực hiện và dự kiến tiếp tục gặp nhau, hợp tác dễ duy trì hơn.",
+  "keywords": [
+    "vùng thỏa thuận",
+    "issue linkage",
+    "security dilemma",
+    "relative gains",
+    "two-level game",
+    "mixed-motive game",
+    "hai ngưỡng"
+  ],
+  "outline": [
+    [
+      "I. Đặt vấn đề",
+      [
+        "Xung đột và hợp tác là hai mặt của một đồng xu; nước lớn vừa là đối thủ vừa là người đồng quản trị.",
+        "Phổ: hài hòa – hợp tác – cạnh tranh – xung đột – chiến tranh; “kiềm chế” là chiến lược, không phải trạng thái quan hệ."
+      ]
+    ],
+    [
+      "II. Sáu điều kiện (ba phạm vi)",
+      [
+        "Phạm vi nội tại quan hệ: tương quan sức mạnh; cấu trúc lợi ích và mức độ phụ thuộc; nhận thức về nhau.",
+        "Phạm vi bên ngoài: bên thứ ba; bối cảnh quốc tế.",
+        "Phạm vi bên trong: chính trị trong nước.",
+        "Chính trị trong nước là bộ lọc. Ghép hai nhân tố để giải thích một lựa chọn cụ thể, chẳng hạn sức mạnh với nhận thức, hay lợi ích với bối cảnh."
+      ]
+    ],
+    [
+      "III. Hai ngưỡng giới hạn",
+      [
+        "Ngưỡng liên minh gắn với chi phí cam kết, nguy cơ bị kéo vào tranh chấp và mất tự chủ.",
+        "Ngưỡng chiến tranh trực tiếp quy mô lớn gắn với chi phí, rủi ro leo thang và khả năng mặc cả. Đây là giới hạn để phân tích, không phải bảo đảm kết quả."
+      ]
+    ],
+    [
+      "IV. Ví dụ minh họa",
+      [
+        "Quan hệ Mỹ – Nga qua ba giai đoạn.",
+        "Khủng hoảng Triều Tiên từ năm 2002, các vòng đàm phán sáu bên từ 2003 đến 2008.",
+        "Đối chiếu lựa chọn của Mỹ và Trung Quốc về công nghệ và khí hậu trong giai đoạn 2018–2024."
+      ]
+    ],
+    [
+      "V. Kết luận",
+      [
+        "Bài toán duy lý nhằm tối ưu hóa lợi ích và bảo toàn vị thế trong môi trường vô chính phủ.",
+        "Trò chơi động cơ hỗn hợp: vừa hợp tác, vừa cạnh tranh và kiềm chế lẫn nhau.",
+        "Liên hệ Mỹ · Trong công nghệ, lo ngại về chuyển dịch sức mạnh, cách nhìn về ý đồ của đối phương và sức ép bảo vệ ngành trong nước khiến Mỹ chọn hạn chế. Với khí hậu, hai nước đều chịu thiệt hại nếu không hành động. Tuyên bố Sunnylands năm 2023 xác lập các hướng phối hợp trước COP28."
+      ]
+    ]
+  ],
+  "simFactors": [
+    {
+      "no": "NT1",
+      "n": "Tương quan sức mạnh",
+      "w": 18,
+      "c": "Khoảng cách an toàn, ổn định",
+      "x": "Thu hẹp nhanh; bên đang lên bất mãn với hệ thống"
+    },
+    {
+      "no": "NT2",
+      "n": "Lợi ích và phụ thuộc",
+      "w": 18,
+      "c": "Vùng thỏa thuận rộng; phụ thuộc lẫn nhau",
+      "x": "Va chạm lợi ích cốt lõi; lo lợi ích tương đối"
+    },
+    {
+      "no": "NT3",
+      "n": "Nhận thức về nhau",
+      "w": 16,
+      "c": "Đủ lòng tin để đọc hành vi mơ hồ theo hướng tích cực",
+      "x": "Nghi kỵ; hành vi mơ hồ bị đọc là đe dọa"
+    },
+    {
+      "no": "NT4",
+      "n": "Bên thứ ba",
+      "w": 14,
+      "c": "Có mối đe dọa chung",
+      "x": "Tranh giành ảnh hưởng; cam kết bị lôi kéo"
+    },
+    {
+      "no": "NT5",
+      "n": "Bối cảnh quốc tế",
+      "w": 16,
+      "c": "Thể chế vận hành; cú sốc thúc đẩy đồng quản trị",
+      "x": "Thể chế suy yếu; chính trị cường quyền"
+    },
+    {
+      "no": "NT6",
+      "n": "Chính trị trong nước",
+      "w": 12,
+      "c": "Nhóm ủng hộ hợp tác có tiếng nói",
+      "x": "Chủ nghĩa dân tộc; nhóm chịu thiệt có tiếng nói"
+    }
+  ],
+  "simPresets": [
+    {
+      "n": "Mỹ – Trung · WTO 2001",
+      "v": [
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "note": "Doanh nghiệp hai nước cùng nhìn thấy cơ hội thương mại. Các quy tắc WTO giúp dự báo điều kiện tiếp cận thị trường, dù nghi kỵ về Đài Loan vẫn tồn tại."
+    },
+    {
+      "n": "Mỹ – Trung · Thuế quan 2018",
+      "v": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "note": "Washington quan tâm đến lợi thế tương đối trong công nghiệp. Bắc Kinh đáp trả thuế quan bằng các biện pháp lên hàng Mỹ. Thử thay đổi riêng nhận thức về nhau và quan sát tác động."
+    },
+    {
+      "n": "Mỹ – Trung · Khí hậu 2023",
+      "v": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "note": "Nghi kỵ chiến lược vẫn cao, nhưng cả hai bên có lợi ích trong giảm phát thải và phối hợp với các nước khác tại COP28. Tuyên bố Sunnylands tạo khuôn khổ hợp tác theo vấn đề."
+    },
+    {
+      "n": "Mỹ – Nga 1992–1997",
+      "v": [
+        -1,
+        -1,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "note": "Nga suy yếu, cần vốn và thể chế phương Tây; hai bên ký START II (1993), Đạo luật sáng lập NATO – Nga (1997). Chênh lệch sức mạnh lớn và ổn định nên bên yếu thích nghi."
+    },
+    {
+      "n": "Mỹ – Nga 1999–2003",
+      "v": [
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "note": "Kosovo (1999) để lại nghi kỵ, nhưng sau 11/9 Nga hợp tác chống khủng bố; lợi ích kinh tế vẫn trùng nhau. Kết quả là vừa hợp tác vừa cảnh giác."
+    },
+    {
+      "n": "Mỹ – Nga 2008",
+      "v": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "note": "Munich (2007), Bucharest và chiến tranh Gruzia (8/2008): va chạm lợi ích ở không gian hậu Xô viết, nghi kỵ tích tụ, Ukraine và Gruzia thành địa bàn tranh giành."
+    },
+    {
+      "n": "Mỹ – Nga 2022",
+      "v": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "note": "Sau khi Nga mở cuộc tấn công toàn diện vào Ukraine tháng 2/2022, quan hệ Mỹ – Nga xấu đi mạnh. Các giá trị trong mô phỏng minh họa một cách đánh giá. Nguy cơ leo thang làm hai bên có lý do tránh trực tiếp giao chiến."
+    }
+  ],
+  "sixCond": [
+    [
+      "1. Tương quan sức mạnh và tốc độ dịch chuyển",
+      "Khoảng cách an toàn, ổn định; cần tập hợp lực lượng để cân bằng mối đe dọa lớn hơn.",
+      "Thu hẹp nhanh; bên đang lên bất mãn với hệ thống, muốn viết lại luật chơi."
+    ],
+    [
+      "2. Cấu trúc lợi ích và mức độ phụ thuộc",
+      "Vùng thỏa thuận (lợi ích trùng hoặc bổ trợ); liên kết vấn đề; phụ thuộc lẫn nhau phức hợp.",
+      "Va chạm lợi ích cốt lõi; lo lợi ích tương đối lấn át lợi ích tuyệt đối."
+    ],
+    [
+      "3. Nhận thức về nhau và lòng tin chiến lược",
+      "Đủ tin tưởng để đọc hành vi mơ hồ theo hướng thiện chí.",
+      "Ký ức xung đột, khác biệt bản sắc, nghi kỵ → thế lưỡng nan an ninh."
+    ],
+    [
+      "4. Tác động của bên thứ ba",
+      "Có mối đe dọa chung trực tiếp (cân bằng mối đe dọa).",
+      "Bên thứ ba thành địa bàn tranh giành ảnh hưởng; cam kết bị lôi kéo."
+    ],
+    [
+      "5. Bối cảnh quốc tế và thể chế đa phương",
+      "Gặp lại nhiều lần, có thông tin về mức tuân thủ và quy tắc làm giảm chi phí phối hợp.",
+      "Cấu trúc quyền lực dịch chuyển, thể chế suy yếu → chính trị cường quyền gia tăng."
+    ],
+    [
+      "6. Chính trị trong nước",
+      "Cần môi trường ổn định để phát triển kinh tế; nhóm lợi ích gắn với hợp tác có tiếng nói.",
+      "Bất ổn nội bộ, chu kỳ bầu cử, chủ nghĩa dân tộc thu hẹp phạm vi nhượng bộ."
+    ]
+  ],
+  "thresholds": {
+    "up": [
+      [
+        "Cân bằng mối đe dọa — Walt (1987)",
+        "Liên minh chỉ hình thành khi có mối đe dọa chung đủ cấp bách."
+      ],
+      [
+        "Tự chủ đổi lấy an ninh — Morrow (1991)",
+        "Không nước lớn nào muốn làm bên yếu thế hơn trong liên minh."
+      ],
+      [
+        "Lưỡng nan liên minh — Snyder (1984)",
+        "Sợ bị kéo vào tranh chấp của đồng minh với nước thứ ba, và sợ bị bỏ rơi."
+      ],
+      [
+        "Lợi ích tương đối — Grieco (1988); Powell (1991)",
+        "Sợ bên kia đạt nhiều lợi ích hơn rồi dùng để chống lại mình."
+      ]
+    ],
+    "down": [
+      [
+        "Mô hình mặc cả — Fearon (1995)",
+        "Chi phí chiến tranh thường tạo ra một khoảng thỏa thuận có lợi cho cả hai. Thông tin riêng, khó bảo đảm cam kết và vấn đề khó phân chia có thể cản trở thương lượng."
+      ],
+      [
+        "Răn đe hạt nhân — Snyder (1965); Jervis (1989)",
+        "Khả năng hủy diệt lẫn nhau làm chiến tranh hạt nhân trở nên phi lý → ổn định ở nấc cao nhất; nhưng vì thế các bên bớt sợ hậu quả ở nấc thấp hơn."
+      ],
+      [
+        "Nghịch lý ổn định – bất ổn",
+        "Ổn định ở tầng trên tạo ra bất ổn ở tầng dưới: khủng hoảng, chiến tranh ủy nhiệm."
+      ],
+      [
+        "Công cụ dưới ngưỡng — Baldwin (1985); Farrell & Newman (2019)",
+        "Cưỡng ép kinh tế ít tốn kém hơn, đảo ngược được, vẫn đủ gây sức ép."
+      ]
+    ]
+  },
+  "caseUsRu": [
+    {
+      "t": "1991–2000: từ đối thủ sang đối tác, rồi nghi kỵ",
+      "events": [
+        [
+          "7/1991",
+          "START I — cắt giảm vũ khí chiến lược"
+        ],
+        [
+          "2/1992",
+          "Tuyên bố Camp David: không còn coi nhau là đối thủ"
+        ],
+        [
+          "1/1993",
+          "START II"
+        ],
+        [
+          "1994",
+          "Nga tham gia Đối tác vì hòa bình"
+        ],
+        [
+          "5/1997",
+          "Đạo luật sáng lập NATO – Nga; Nga vào nhóm G8"
+        ],
+        [
+          "3/1999",
+          "NATO kết nạp Ba Lan, Hungary, Séc"
+        ],
+        [
+          "3–6/1999",
+          "NATO không kích Nam Tư; Nga tạm ngừng quan hệ với NATO"
+        ]
+      ],
+      "why": "NT1: Nga suy yếu, Mỹ không có đối trọng → Nga thích nghi và tìm hội nhập. NT2: Nga cần vốn và thể chế phương Tây. NT3: Kosovo và NATO mở rộng để lại nghi kỵ — Bài 7 gọi đây là nền cho suy nghĩ xét lại."
+    },
+    {
+      "t": "2001–2008: hợp tác rồi thất vọng",
+      "events": [
+        [
+          "9/2001",
+          "Putin là lãnh đạo nước ngoài đầu tiên gọi điện cho Bush sau 11/9"
+        ],
+        [
+          "12/2001",
+          "Mỹ rút khỏi Hiệp ước ABM"
+        ],
+        [
+          "5/2002",
+          "SORT và Hội đồng NATO – Nga (Rome)"
+        ],
+        [
+          "3/2003",
+          "Chiến tranh Iraq: Nga cùng Pháp, Đức phản đối"
+        ],
+        [
+          "3/2004",
+          "NATO kết nạp 7 nước, gồm ba nước Baltic"
+        ],
+        [
+          "2003–2005",
+          "“Cách mạng hồng” ở Gruzia, “cách mạng da cam” ở Ukraine"
+        ],
+        [
+          "2/2007",
+          "Bài phát biểu Munich"
+        ],
+        [
+          "4/2008",
+          "Thượng đỉnh Bucharest"
+        ],
+        [
+          "8/2008",
+          "Chiến tranh Nga – Gruzia"
+        ]
+      ],
+      "why": "NT4 (mối đe dọa chung là khủng bố) kéo hai bên lại gần; nhưng hành động đơn phương của Mỹ (Iraq, ABM) và việc NATO mở rộng làm NT3 xấu đi. Nga hợp tác rồi thất vọng; bất đồng tập trung vào cách Mỹ dùng sức mạnh."
+    },
+    {
+      "t": "Từ bước ngoặt 2008 · Tái thiết lập năm 2009 rồi đối đầu",
+      "events": [
+        [
+          "3/2009",
+          "“Tái thiết lập” tại Geneva"
+        ],
+        [
+          "4/2010",
+          "New START ký tại Prague"
+        ],
+        [
+          "3/2011",
+          "Nghị quyết 1973 về Libya: Nga bỏ phiếu trắng, rồi cho rằng NATO vượt ủy quyền"
+        ],
+        [
+          "2013",
+          "Vụ Snowden"
+        ],
+        [
+          "3/2014",
+          "Nga sáp nhập Crimea; bị loại khỏi G8"
+        ],
+        [
+          "7/2014",
+          "MH17; trừng phạt theo lĩnh vực"
+        ],
+        [
+          "9/2015",
+          "Nga can thiệp quân sự ở Syria"
+        ],
+        [
+          "8/2019",
+          "Hiệp ước INF chấm dứt"
+        ],
+        [
+          "2/2022",
+          "Chiến dịch quân sự toàn diện tại Ukraine"
+        ],
+        [
+          "2/2023",
+          "Nga đình chỉ tham gia New START"
+        ],
+        [
+          "2025",
+          "Đối thoại Mỹ – Nga về Ukraine (Riyadh 2/2025; Alaska 8/2025)"
+        ],
+        [
+          "5/2/2026",
+          "New START hết hạn"
+        ]
+      ],
+      "why": "NT1: Nga lo mất ảnh hưởng ở không gian hậu Xô viết. NT2: va chạm lợi ích cốt lõi. NT3: nghi kỵ tích tụ từ 1999. NT4: Ukraine và Gruzia là bên thứ ba. NT6: chính trị trong nước hai bên củng cố đường lối cứng. Ngay trong đối đầu, hai bên vẫn giữ đối thoại năm 2025 — hợp tác theo vấn đề."
+    }
+  ],
+  "caseSix": {
+    "stages": [
+      [
+        "10/2002 – 2003",
+        "Khởi phát",
+        "Khủng hoảng từ cuối 2002. Triều Tiên tuyên bố rút khỏi NPT tháng 1/2003. Vòng đàm phán sáu bên đầu tiên diễn ra tại Bắc Kinh tháng 8/2003."
+      ],
+      [
+        "19/9/2005",
+        "Tuyên bố chung",
+        "Triều Tiên cam kết từ bỏ vũ khí hạt nhân đổi lấy năng lượng và bảo đảm an ninh; cùng tháng, Bộ Tài chính Mỹ chỉ định Banco Delta Asia — tiến trình đổ vỡ."
+      ],
+      [
+        "7–10/2006",
+        "Thử nghiệm",
+        "Triều Tiên thử tên lửa rồi thử hạt nhân; Nghị quyết 1718 (14/10/2006) dùng Chương VII nhưng giới hạn ở Điều 41 — chỉ biện pháp không dùng vũ lực."
+      ],
+      [
+        "2 & 10/2007",
+        "Hai thỏa thuận",
+        "“Hành động đổi hành vi”; năm nhóm công tác, trong đó có nhóm về cơ chế hòa bình và an ninh Đông Bắc Á do Nga chủ trì."
+      ],
+      [
+        "12/2008",
+        "Dừng",
+        "Bế tắc về kiểm chứng; Nhật Bản không góp viện trợ năng lượng; chính quyền Bush sắp mãn nhiệm; văn kiện nguyên tắc chưa bao giờ được thông qua."
+      ]
+    ],
+    "actors": [
+      [
+        "Mỹ",
+        "Phi hạt nhân hóa có kiểm chứng trước, bình thường hóa sau; không đàm phán song phương",
+        "Triều Tiên chuyển vật liệu hạt nhân ra ngoài"
+      ],
+      [
+        "Trung Quốc (chủ nhà)",
+        "Ổn định; giữ vùng đệm; ngăn Mỹ dùng vũ lực",
+        "Chiến tranh; chế độ sụp đổ; Nhật, Hàn có hạt nhân"
+      ],
+      [
+        "Nga",
+        "Có ghế trong dàn xếp Đông Bắc Á; một cơ chế an ninh khu vực",
+        "Bị gạt ra ngoài như năm 1994"
+      ],
+      [
+        "Nhật Bản",
+        "An ninh trước tên lửa; giải quyết vấn đề công dân bị bắt cóc",
+        "Mỹ dàn xếp riêng với Triều Tiên"
+      ],
+      [
+        "Hàn Quốc",
+        "Hòa giải; khuyến khích kinh tế đi trước",
+        "Chiến tranh trên bán đảo"
+      ],
+      [
+        "Triều Tiên",
+        "Bảo đảm an ninh; viện trợ; đàm phán trực tiếp với Mỹ",
+        "Bị tấn công như Iraq"
+      ]
+    ],
+    "lessons": [
+      [
+        "Vai song hành",
+        "Mỹ, Nga và các nước lớn khác vừa là người đồng quản lý chế độ không phổ biến, vừa là đối thủ cạnh tranh ảnh hưởng; mỗi giải pháp đều làm thay đổi cán cân."
+      ],
+      [
+        "Vì sao hợp tác không lên thành cơ chế",
+        "Lợi ích tương đối: Mỹ không muốn cơ chế thay thế liên minh; cơ chế gắn với phi hạt nhân hóa nên kiểm chứng tắc là cơ chế dừng; không bên nào muốn bị lôi kéo."
+      ],
+      [
+        "Vì sao xung đột không xuống tới vũ lực",
+        "So với năm 1950 (thất bại truyền và nhận tín hiệu), năm 2003 các bên giữ ngưỡng và năm 2006 đạt đồng thuận về Nghị quyết 1718 chỉ với biện pháp không dùng vũ lực."
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "h3": "Điều kiện nào có thể đảo chiều lựa chọn?"
+    },
+    {
+      "p": "Nếu một bên sợ đối tác dùng lợi ích hôm nay để gây sức ép ngày mai, họ có thể từ chối một thỏa thuận đôi bên cùng có lợi. Cơ chế giám sát hoặc thực hiện theo từng bước có thể làm giảm rủi ro. Theo cách nhìn hai cấp độ của Putnam, thỏa thuận còn cần đủ sự chấp thuận trong nước. Hãy kiểm tra cả chi phí đối đầu lẫn khả năng thông qua thỏa thuận."
+    },
+    {
+      "h": "I. Đặt vấn đề: một phổ từ hài hòa tới chiến tranh"
+    },
+    {
+      "widget": "spectrum-mini"
+    },
+    {
+      "p": "Khi chính sách mỗi bên tự nó đã thuận lợi cho bên kia, Keohane gọi đó là hài hòa. Hợp tác đòi hỏi các bên chủ động điều chỉnh chính sách để xử lý bất đồng thực tế hoặc dự kiến. Thể chế giảm chi phí cho quá trình này nhưng khó tạo đồng thuận nếu lợi ích xung khắc quá sâu.",
+      "cls": "muted"
+    },
+    {
+      "h": "II. Sáu điều kiện — mô phỏng"
+    },
+    {
+      "p": "Chọn một tình huống có sẵn rồi thử thay đổi từng nhân tố. Trọng số và hai giới hạn là giả định của bài tập. Vị trí kim minh họa một cách lập luận, không dự báo xác suất chiến tranh."
+    },
+    {
+      "widget": "simulator"
+    },
+    {
+      "table": {
+        "head": [
+          "Điều kiện",
+          "Đẩy về hợp tác khi",
+          "Đẩy về xung đột khi"
+        ],
+        "rows": null,
+        "ref": "sixCond",
+        "first": true
+      }
+    },
+    {
+      "p": "Nguồn lý thuyết: Oye (1985); Axelrod (1984); Keohane (1984); Organski (1958); Gilpin (1981); Jervis (1976); Fearon (1995).",
+      "cls": "muted small"
+    },
+    {
+      "callout": "<b>Ghép các nhân tố.</b> Sức mạnh tăng có thể được đón nhận như cơ hội thương mại hoặc nhìn như mối đe dọa. Liên hệ giữa sức mạnh và nhận thức giúp giải thích khác biệt này. Kỳ vọng về quan hệ tương lai cũng ảnh hưởng đến việc các bên muốn giữ hay giảm phụ thuộc.",
+      "amber": true
+    },
+    {
+      "h": "III. Hai ngưỡng giới hạn"
+    },
+    {
+      "widget": "thresholds"
+    },
+    {
+      "h": "IV. Ví dụ minh họa"
+    },
+    {
+      "h3": "Quan hệ Mỹ – Nga qua ba giai đoạn"
+    },
+    {
+      "widget": "case-usru"
+    },
+    {
+      "h3": "Đàm phán sáu bên về vấn đề Triều Tiên (2003–2008)"
+    },
+    {
+      "widget": "case-six"
+    },
+    {
+      "china": "Mỹ hạn chế xuất khẩu một số chip tiên tiến sang Trung Quốc năm 2022 vì lo ngại an ninh. Năm 2023, hai bên nhất trí triển khai nhóm công tác khí hậu tại Sunnylands. Hãy so sánh lợi thế tương đối mà mỗi bên muốn giữ trong công nghệ với chi phí chung nếu không phối hợp giảm phát thải."
+    },
+    {
+      "h": "V. Kết luận"
+    },
+    {
+      "p": "Các đối tác mới có thể ngại liên minh vì muốn giữ tự chủ, trong khi các liên minh có sẵn như Mỹ – Nhật vẫn tồn tại. Chi phí chiến tranh và răn đe góp phần hạn chế leo thang, nhưng tính toán sai vẫn có thể xảy ra."
+    },
+    {
+      "h": "Tư liệu hình ảnh và video"
+    },
+    {
+      "media": [
+        [
+          "img",
+          "new-start-2010.jpg",
+          "Obama – Medvedev ký New START tại Prague, 8/4/2010 (Wikimedia Commons)"
+        ],
+        [
+          "img",
+          "yeltsin-1991.jpg",
+          "Boris Yeltsin, 22/8/1991 — giai đoạn Nga ngả về phương Tây (Wikimedia Commons)"
+        ],
+        [
+          "vid",
+          "georgia08",
+          "Al Jazeera: chiến tranh Nga – Gruzia, 8/8/2008"
+        ],
+        [
+          "vid",
+          "crimea_nyt",
+          "The New York Times: Putin tuyên bố sáp nhập Crimea (2014)"
+        ],
+        [
+          "vid",
+          "ukr_inv",
+          "Al Jazeera: 24/2/2022"
+        ],
+        [
+          "vid",
+          "sixparty_cha",
+          "Victor Cha — An Inside Look at the Six-Party Talks (Carnegie Council)"
+        ]
+      ]
+    }
+  ],
+  "follow": [
+    {
+      "q": "“Bóng của tương lai” ảnh hưởng thế nào đến lựa chọn hiện tại?",
+      "a": "Khi còn nhiều vòng tương tác đáng giá, lợi ích ngắn hạn từ phá cam kết có thể nhỏ hơn cái giá phải trả nếu đối tác ngừng hợp tác về sau. Hiệu ứng yếu đi nếu khó phát hiện vi phạm hoặc các bên không kỳ vọng tiếp tục quan hệ."
+    },
+    {
+      "q": "Vì sao chiến tranh tốn kém mà thương lượng vẫn có thể thất bại?",
+      "a": "Trong mô hình của Fearon, chi phí chiến tranh thường tạo ra một khoảng thỏa thuận cả hai bên cùng ưa thích. Thông tin riêng, động cơ che giấu, khó bảo đảm cam kết hoặc vấn đề khó phân chia có thể làm các bên bỏ lỡ khoảng đó."
+    },
+    {
+      "q": "Trong sáu điều kiện, điều kiện nào quan trọng nhất?",
+      "a": "Trọng số thay đổi theo từng trường hợp. Dịch chuyển năng lực thường đáng lo hơn khi các bên nghi kỵ. Lợi ích chung có thể giúp các bên mở đàm phán nhưng thỏa thuận còn phụ thuộc cam kết, bên thứ ba và khả năng chấp thuận trong nước."
+    },
+    {
+      "q": "Vì sao phụ thuộc lẫn nhau đôi khi không ngăn được xung đột?",
+      "a": "Theo Copeland, chi phí cắt đứt quan hệ chỉ kiềm chế khi còn lòng tin tối thiểu và kỳ vọng thương mại thuận lợi. Khi kỳ vọng xấu đi, bên phụ thuộc hơn có động cơ hành động sớm trước khi bị cắt — ví dụ khí đốt Đức – Nga năm 2022. Nghi kỵ quyết định phụ thuộc vận hành theo chiều nào."
+    },
+    {
+      "q": "Giải thích nghịch lý ổn định – bất ổn.",
+      "a": "Răn đe hạt nhân làm chiến tranh tổng lực trở nên phi lý, tạo ổn định ở nấc cao nhất. Nhưng chính vì tin rằng không ai dám leo thang hạt nhân, các bên bớt sợ hậu quả của xung đột ở các nấc thấp hơn — khủng hoảng, cưỡng ép, chiến tranh ủy nhiệm. Ổn định ở tầng trên tạo bất ổn ở tầng dưới (Snyder; Jervis)."
+    },
+    {
+      "q": "Vì sao nước lớn hợp tác nhưng không liên minh?",
+      "a": "Vì liên minh là cam kết hợp tác ở tầng sâu nhất với chi phí lớn nhất: sợ bị kéo vào tranh chấp của đồng minh (Snyder), không muốn làm bên yếu thế hơn (Morrow), lo lợi ích tương đối (Grieco), và không có mối đe dọa chung đủ cấp bách để bù lại (Walt)."
+    },
+    {
+      "q": "Áp dụng sáu điều kiện cho quan hệ Mỹ – Ấn Độ từ 1998 đến nay.",
+      "a": "1998: Ấn Độ thử hạt nhân, Mỹ trừng phạt (lợi ích cốt lõi va chạm, nghi kỵ). Từ 2005: nhận thức cải thiện, Mỹ cần Ấn Độ làm đối tác ở châu Á (bên thứ ba), lợi ích hội tụ về hạt nhân dân sự và thương mại. Từ 2008: Ấn Độ tăng sức mạnh nhanh nhưng Mỹ coi là cơ hội hơn là đe dọa vì không nghi kỵ — minh họa sức mạnh × nhận thức. Ấn Độ vẫn đa liên kết, không liên minh: dừng dưới ngưỡng trên."
+    }
+  ],
+  "tip": "Nói rõ sáu điều kiện thuộc ba phạm vi, mỗi điều kiện có hai chiều. Sau đó nêu hai ngưỡng. Dành phút cuối cho một ví dụ đi xuyên ba giai đoạn.",
+  "related": [
+    5,
+    7,
+    9
+  ],
+  "us": {
+    "topic": "Mỹ – Trung giai đoạn 2018–2024 chọn gì?",
+    "text": "Trong công nghệ, lo ngại về chuyển dịch sức mạnh, cách nhìn về ý đồ của đối phương và sức ép bảo vệ ngành trong nước khiến Mỹ chọn hạn chế. Với khí hậu, hai nước đều chịu thiệt hại nếu không hành động. Tuyên bố Sunnylands năm 2023 xác lập các hướng phối hợp trước COP28.",
+    "limit": "Đối tác cung ứng công nghệ tác động đến hiệu quả hạn chế. Diễn đàn khí hậu giúp hai bên phối hợp mục tiêu. Tuyên bố chung mới cho thấy ý định hợp tác, cần theo dõi việc thực hiện để đánh giá kết quả.",
+    "refs": [
+      "bis",
+      "climate",
+      "fee"
+    ]
+  },
+  "review": {
+    "point": "Thể chế quốc tế là nhân tố thứ bảy?",
+    "course": "Bài 10 · Sáu nhân tố, ba phạm vi. Bài 11 · Điều kiện hợp tác",
+    "evidence": "Xếp thể chế vào bối cảnh quốc tế, phụ thuộc kinh tế vào lợi ích và vai trò cá nhân lãnh đạo vào chính trị trong nước. Theo Keohane, quy tắc và trao đổi thông tin giúp các bên theo dõi cam kết, giảm chi phí thỏa thuận và điều chỉnh chính sách ngay khi lợi ích còn khác nhau.",
+    "reading": [
+      [
+        "Robert Keohane · After Hegemony, chương 4 và 6",
+        "https://www.jstor.org/stable/j.ctt7sq9s"
+      ],
+      [
+        "Robert Keohane và Joseph Nye · Power and Interdependence",
+        "https://books.google.com/books/about/Power_and_interdependence.html?hl=en&id=WQa5AAAAIAAJ"
+      ]
+    ]
+  }
+};

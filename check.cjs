@@ -1,0 +1,123 @@
+const fs=require("node:fs"), vm=require("node:vm"), assert=require("node:assert/strict");
+const {join,relative}=require('node:path'),base=join(__dirname,"dist");
+const read=path=>fs.readFileSync(join(base,path),'utf8');
+const html=read('index.html');
+
+// Resolve references as a Pages project, including on case-insensitive Windows.
+const project = new URL('https://example.org/test-project/');
+const entries = fs.readdirSync(base, {recursive:true, withFileTypes:true});
+const files = new Set();
+for (const entry of entries) {
+  assert(!entry.isSymbolicLink() && !entry.name.startsWith('.'), entry.name);
+  if (entry.isFile()) {
+    const path = relative(base, join(entry.parentPath, entry.name));
+    files.add(path.replaceAll('\\', '/'));
+  }
+}
+function checkAsset(ref, from = 'index.html') {
+  const url = new URL(ref, new URL(from, project));
+  assert(url.href.startsWith(project.href), from + ' leaves the project: ' + ref);
+  const path = decodeURIComponent(url.pathname.slice(project.pathname.length));
+  assert(files.has(path), from + ' missing asset or wrong filename case: ' + ref);
+}
+for (const [, ref] of html.matchAll(/<(?:link|script|img)\b[^>]*?\b(?:href|src)=["']([^"']+)["']/gi)) {
+  checkAsset(ref);
+}
+for (const path of files) {
+  if (!path.endsWith('.css')) continue;
+  for (const [, ref] of read(path).matchAll(/url\(\s*["']?([^"')\s]+)["']?\s*\)/gi)) {
+    if (!ref.startsWith('data:')) checkAsset(ref, path);
+  }
+}
+const ctx=vm.createContext({window:{}});
+for(const [,src] of html.matchAll(/<script src="([^"]+)"/g)){
+ const script=new vm.Script(read(src),{filename:src});
+ if(!src.endsWith('/app.js'))script.runInContext(ctx);
+}
+const {QDATA,QLIST,QH,QUIZ,CARDS,PAIRS,CHINA,USA,MAP_DATA,MAPPOWERS,MAPHOTSPOTS,CREDITS,VIDEO}=ctx.window;
+assert.equal(QLIST.length,10);
+const media=[...CHINA.media,...USA.media];
+assert.equal(USA.channels.length,6);
+assert.equal(USA.stages.length,3);
+assert(USA.sources.every(([name,url])=>name&&new URL(url).protocol==="https:"));
+for(const channel of USA.channels)assert(channel[4].every(k=>USA.refs[k]));
+assert.equal(PAIRS.filter(p=>p.a===1||p.b===1).length,5);
+assert.equal(USA.gdp.at(-1)[3],30.77);
+assert(html.includes('href="#us"'));
+for(const {n} of QLIST){
+ const q=QDATA[n];
+ assert(q.title&&q.tldr&&q.follow.length&&q.outline.length);
+ assert(q.blocks.some(b=>b.china));
+ assert(q.us.topic && q.us.text && q.us.limit && q.us.refs.every(k=>USA.refs[k]));
+ assert(q.review.point && q.review.course && q.review.evidence && q.review.reading.length>=2);
+ for(const [name,url] of q.review.reading)assert(name&&new URL(url).protocol==="https:");
+ assert(q.follow.every(f=>f.q&&f.a));
+ for(const key of ["us","china","review"]) {
+   assert.equal(QUIZ.filter(x=>x.n===n && x[key]).length,1);
+   assert.equal(CARDS.filter(x=>x.n===n && x[key]).length,1);
+ }
+ for(const b of q.blocks){
+   if(b.widget)assert.equal(typeof QH.W[b.widget],"function",b.widget);
+   if(b.table?.ref)assert(q[b.table.ref].length);
+   if(b.media)media.push(...b.media);
+ }
+ assert(QUIZ.filter(x=>x.n===n).length>=4);
+ assert(CARDS.some(x=>x.n===n));
+}
+assert.equal(QDATA[4].phases[2].tab,"Từ 2008");
+assert.equal(USA.stages[2][0],CHINA.stages[2][0]);
+assert.equal(QDATA[8].axes[2][0],USA.stages[2][0]);
+assert.equal(QDATA[10].order[2][0],USA.stages[2][0]);
+assert.equal(QDATA[3].features.length,4);
+assert(QDATA[3].outline[1][1].every((line,i)=>line.startsWith(QDATA[3].features[i].n)));
+assert.equal(Object.keys(MAPPOWERS).length,6);
+assert.equal(Object.keys(QDATA[4].matrix.powers).length,6);
+for(const pw of Object.values(QDATA[4].matrix.powers))assert.equal(pw.cells.length,3);
+assert.equal(new Set(PAIRS.map(p=>[p.a,p.b].sort().join('-'))).size,15);
+for(const p of PAIRS)assert(p.a!==p.b&&p.sum.length===3&&p.score.length===3&&p.conf.length&&p.coop.length);
+for(const k of Object.keys(MAPPOWERS))assert(MAP_DATA.dots.some(d=>d[2]==k));
+for(const q of QUIZ)assert(q.why&&q.a.length>=2&&new Set(q.a).size===q.a.length,q.t);
+for(const c of CARDS)assert(c.f&&c.b);
+for (const [type,key] of media) {
+  if (type === "vid") assert(VIDEO[key]?.id.length === 11, key);
+  else {
+    assert(CREDITS[key], key);
+    checkAsset(ctx.window.IMG + key);
+  }
+}
+for(const k of fs.readdirSync(join(base,"assets/img")))assert(CREDITS[k]?.author&&CREDITS[k].url,k);
+assert(CHINA.gdp.length===35&&CHINA.sources.every(s=>s[1].startsWith("https://")));
+const oral=ctx.window.QHEXAM;
+assert.equal(oral.criteria.reduce((total, row)=>total+row[1],0),100);
+assert.equal(oral.score([8,7,9,10]),8.1);
+assert.equal(oral.score([0,0,0,0]),0);
+assert.equal(oral.score([10,10,10,10]),10);
+for (const invalid of [[10,0,0],["10",0,0,0],[11,0,0,0],[NaN,0,0,0],null]) assert.equal(oral.score(invalid),null);
+const example={n:10,at:1700000000000,seconds:600,values:[8,7,9,10]};
+assert.equal(oral.normalize(Array(25).fill(example)).length,20);
+assert.equal(oral.normalize([null,{...example,n:11},{...example,seconds:601},{...example,at:1e20},example]).length,1);
+let now=0;
+const clock=oral.clock(()=>now);
+assert.equal(clock.remaining(),600000);
+assert.equal(clock.running(),false);
+clock.start();
+now=13000;
+assert.equal(clock.secondsUsed(),13);
+clock.pause();
+now=18000;
+assert.equal(clock.remaining(),587000);
+clock.start();
+clock.start();
+now=19000;
+assert.equal(clock.secondsUsed(),14);
+clock.finish();
+now=40000;
+clock.start();
+assert.equal(clock.running(),false);
+assert.equal(clock.secondsUsed(),14);
+const expiry=oral.clock(()=>now);
+expiry.start();
+now+=601000;
+assert.equal(expiry.remaining(),0);
+assert.equal(expiry.secondsUsed(),600);
+console.log("Passed",QLIST.length,"prompts,",QUIZ.length,"quiz items,",CARDS.length,"flashcards,",PAIRS.length,"pairs,",MAPHOTSPOTS.length,"hotspots and",media.length,"media references.");

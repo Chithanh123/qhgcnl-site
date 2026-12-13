@@ -1,0 +1,10 @@
+# Local settings and output
+.openai/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+*.zip
+*.tar.gz

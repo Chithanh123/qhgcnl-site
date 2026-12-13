@@ -1,10 +1,9 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[7] = {
   "short": "Tính bị động",
-  "title": "Trình bày và phân tích tính bị động của các nước lớn.",
-  "src": "Bài 4 — Hạn chế của Mỹ và EU · Bài 7 — Từ chính sách đến quan hệ",
+  "title": "Vì sao nước lớn vẫn có thể bị động?",
   "time": "6–8 phút",
-  "tldr": "<b>Tính bị động</b> xuất hiện khi thay đổi bên ngoài buộc một nước lớn điều chỉnh kế hoạch, thời điểm hoặc ưu tiên. Bài 4 nêu nghịch lý bá quyền của Mỹ. Càng mở rộng ảnh hưởng, Mỹ càng có nhiều lợi ích chịu tác động từ biến cố và lựa chọn của đối tác. Những luật chơi Mỹ từng góp phần xây dựng cũng ràng buộc Mỹ. Bị động khi vấn đề phát sinh vẫn có thể đi cùng chủ động khi chọn công cụ. Kiềm chế chỉ là một trong các cách phản ứng.",
+  "tldr": "<b>Tính bị động</b> xuất hiện khi thay đổi bên ngoài buộc một nước lớn điều chỉnh kế hoạch, thời điểm hoặc ưu tiên. Có thể thấy nghịch lý bá quyền của Mỹ. Càng mở rộng ảnh hưởng, Mỹ càng có nhiều lợi ích chịu tác động từ biến cố và lựa chọn của đối tác. Những luật chơi Mỹ từng góp phần xây dựng cũng ràng buộc Mỹ. Bị động khi vấn đề phát sinh vẫn có thể đi cùng chủ động khi chọn công cụ. Kiềm chế chỉ là một trong các cách phản ứng.",
   "keywords": [
     "reactive",
     "asymmetric interdependence",
@@ -24,7 +23,7 @@ window.QDATA[7] = {
     [
       "II. Vì sao nước lớn mạnh vẫn bị động?",
       [
-        "1. Phụ thuộc lẫn nhau bất đối xứng.",
+        "1. Tuỳ thuộc lẫn nhau bất đối xứng.",
         "2. Ràng buộc chính trị – kinh tế nội bộ.",
         "3. Tính toán vị thế, hình ảnh và bên thứ ba.",
         "4. Nghịch lý bá quyền: càng mở rộng lợi ích, càng dễ bị tổn thương.",
@@ -211,7 +210,7 @@ window.QDATA[7] = {
       "ul": [
         "Phải dành nguồn lực xử lý một vấn đề do bên khác đưa ra.",
         "Có ít thời gian chuẩn bị hơn, nhưng vẫn có thể chọn công cụ khác để thích ứng.",
-        "Xuất phát từ cấu trúc phụ thuộc lẫn nhau bất đối xứng, ràng buộc chính trị – kinh tế nội bộ và bài toán bảo vệ vị thế hệ thống."
+        "Xuất phát từ cấu trúc tuỳ thuộc lẫn nhau bất đối xứng, ràng buộc chính trị – kinh tế nội bộ và yêu cầu bảo vệ vị thế hệ thống."
       ]
     },
     {
@@ -229,7 +228,7 @@ window.QDATA[7] = {
         ],
         "rows": [
           [
-            "Phụ thuộc lẫn nhau bất đối xứng",
+            "Tuỳ thuộc lẫn nhau bất đối xứng",
             "Khơi mào xung đột dễ gây tổn hại ngược cho chính bên phát động; bên dễ tổn thương hơn (vulnerability) phải phản ứng dè dặt (Keohane & Nye; Hirschman).",
             "EU từng phụ thuộc khí đốt Nga; an ninh dựa vào Mỹ; công nghệ dựa vào bên ngoài."
           ],
@@ -352,7 +351,7 @@ window.QDATA[7] = {
     },
     {
       "q": "Siêu cường như Mỹ có bị động không?",
-      "a": "Có, theo hai nghịch lý. Nghịch lý bá quyền: chủ động mở rộng ảnh hưởng nên lợi ích trải khắp, dễ bị ảnh hưởng trước thay đổi của thời cuộc. Nghịch lý luật chơi: hệ thống do Mỹ dựng tạo ra phụ thuộc lẫn nhau, nên Mỹ cũng chịu ảnh hưởng và các chủ thể khác có thêm quyền lực. Vấn đề không nằm ở nguồn lực mà ở khả năng chuyển hóa."
+      "a": "Có, theo hai nghịch lý. Nghịch lý bá quyền: chủ động mở rộng ảnh hưởng nên lợi ích trải khắp, dễ bị ảnh hưởng trước thay đổi của thời cuộc. Nghịch lý luật chơi: hệ thống do Mỹ dựng tạo ra tuỳ thuộc lẫn nhau, nên Mỹ cũng chịu ảnh hưởng và các chủ thể khác có thêm quyền lực. Vấn đề không nằm ở nguồn lực mà ở khả năng chuyển hóa."
     },
     {
       "q": "Thế nào là “tính chủ động trong thế bị động”?",
@@ -382,8 +381,7 @@ window.QDATA[7] = {
   },
   "review": {
     "point": "Bị động, phụ thuộc và hạn chế sức mạnh khác nhau thế nào?",
-    "course": "Bài 4 · Ba giới hạn của Mỹ. Bài giảng ghi âm số 229",
-    "evidence": "Bị động trả lời câu hỏi ai đặt ra tình thế cần xử lý. Phụ thuộc cho biết chi phí khi quan hệ thay đổi. Giới hạn chuyển hóa cho biết vì sao nguồn lực lớn chưa đem lại kết quả mong muốn. Một sự kiện có thể bộc lộ cả ba, nhưng cần chứng cứ riêng cho từng kết luận.",
+    "evidence": "Bị động cho biết ai đặt ra tình thế cần xử lý. Phụ thuộc cho biết chi phí khi quan hệ thay đổi. Giới hạn chuyển hóa cho biết vì sao nguồn lực lớn chưa đem lại kết quả mong muốn. Một sự kiện có thể bộc lộ cả ba, nhưng cần chứng cứ riêng cho từng kết luận.",
     "reading": [
       [
         "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation",

@@ -1,8 +1,7 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[2] = {
   "short": "Phân tầng quyền lực",
-  "title": "Trình bày khái niệm Siêu cường, cường quốc, cường quốc khu vực, cường quốc lĩnh vực.",
-  "src": "Bài 1 — Phân loại nước lớn · Bài 4 — Sức mạnh của Mỹ, Nhật Bản, EU",
+  "title": "Phân biệt siêu cường, cường quốc, cường quốc khu vực và cường quốc lĩnh vực như thế nào?",
   "time": "5–7 phút",
   "tldr": "<b>Siêu cường</b> có năng lực tổng hợp và duy trì ảnh hưởng toàn cầu trên nhiều lĩnh vực. <b>Cường quốc</b> có trọng lượng ở cấp hệ thống nhưng tầm với hạn chế hơn. <b>Cường quốc khu vực</b> giữ vị trí nổi trội ở một không gian địa lý. <b>Cường quốc lĩnh vực</b> dẫn dắt trong một hoặc vài vấn đề chuyên biệt. So sánh độ rộng nguồn lực, phạm vi ảnh hưởng và khả năng định hình quy tắc. Mỹ vẫn đáp ứng tiêu chí siêu cường dù mức ảnh hưởng khác nhau giữa an ninh, tài chính và khí hậu.",
   "keywords": [
@@ -87,12 +86,12 @@ window.QDATA[2] = {
       "k": "issue",
       "n": "Cường quốc lĩnh vực",
       "en": "issue-area power",
-      "from": "Phân loại bổ sung theo chức năng trong câu hỏi của học phần. Không gán cả bốn loại cho Buzan và Wæver.",
+      "from": "Đây là cách phân loại bổ sung theo chức năng. Không gán cả bốn loại cho Buzan và Wæver.",
       "def": "Quốc gia sở hữu ưu thế nổi bật và tạo ra ảnh hưởng mang tính dẫn dắt trong một hoặc một vài lĩnh vực chuyên biệt như kinh tế, tài chính, công nghệ hay năng lượng.",
       "res": "Năng lực chuyên biệt, chẳng hạn vốn, tri thức hoặc công nghệ mà đối tác khó thay thế.",
       "scope": "Theo lĩnh vực (issue-area) — ảnh hưởng có thể là toàn cầu về kinh tế, công nghệ nhưng không tương ứng về an ninh.",
       "rule": "Có thể định hình tiêu chuẩn trong một ngành dù ảnh hưởng trên các lĩnh vực khác còn hạn chế.",
-      "ex": "Có thể phân tích vai trò chuyên biệt của Nhật trong một số ngành công nghệ. Ở cấp độ tổng hợp, học phần vẫn xếp Nhật vào nhóm nước lớn."
+      "ex": "Có thể phân tích vai trò chuyên biệt của Nhật trong một số ngành công nghệ. Ở cấp độ tổng hợp, có thể xếp Nhật vào nhóm nước lớn."
     }
   ],
   "scatter": [
@@ -259,10 +258,10 @@ window.QDATA[2] = {
       "h": "V. Kết luận"
     },
     {
-      "p": "Phân loại theo địa lý và theo lĩnh vực trả lời hai câu hỏi khác nhau. Một chủ thể có thể là cường quốc khu vực và đồng thời dẫn dắt một ngành trên toàn cầu."
+      "p": "Phân loại theo địa lý và theo lĩnh vực trả lời hai vấn đề khác nhau. Một chủ thể có thể là cường quốc khu vực và đồng thời dẫn dắt một ngành trên toàn cầu."
     },
     {
-      "callout": "Một nước có thể mang đặc điểm của nhiều tầng cùng lúc: Nhật Bản được tính đến ở tầm toàn cầu (Buzan & Wæver) nhưng cơ cấu sức mạnh thiên lệch — Bài 4 gọi đây là nghịch lý giữa nguồn lực và ảnh hưởng. Xem thêm Câu 3.",
+      "callout": "Một nước có thể mang đặc điểm của nhiều tầng cùng lúc: Nhật Bản được tính đến ở tầm toàn cầu (Buzan & Wæver) nhưng cơ cấu sức mạnh thiên lệch. Đây là nghịch lý giữa nguồn lực và ảnh hưởng. Xem thêm Vấn đề 3.",
       "amber": true
     },
     {
@@ -332,7 +331,7 @@ window.QDATA[2] = {
   "us": {
     "topic": "Mỹ và EU cùng có ảnh hưởng ở châu Âu theo cách nào?",
     "text": "Mỹ gắn cam kết an ninh trong NATO với năng lực tài chính và công nghệ toàn cầu. EU dùng quyền tiếp cận thị trường chung để tác động đến tiêu chuẩn sản phẩm. Một doanh nghiệp Mỹ có thể phải điều chỉnh sản phẩm theo quy định của EU.",
-    "limit": "Trong học phần, EU được phân tích như một chủ thể lớn. EU là liên minh có thẩm quyền khác nhau theo từng lĩnh vực. Đừng cộng cơ học mọi nguồn lực của các nước thành viên.",
+    "limit": "Ở đây, EU được phân tích như một chủ thể lớn. EU là liên minh có thẩm quyền khác nhau theo từng lĩnh vực. Đừng cộng cơ học mọi nguồn lực của các nước thành viên.",
     "refs": [
       "nato",
       "fed",
@@ -343,8 +342,7 @@ window.QDATA[2] = {
   },
   "review": {
     "point": "Vì sao bốn khái niệm không tạo thành một thang cố định?",
-    "course": "Bài 1 · Trường phái Copenhagen và phạm vi ảnh hưởng",
-    "evidence": "Buzan và Wæver phân biệt siêu cường, cường quốc và cường quốc khu vực. Khi trả lời khái niệm thứ tư, cường quốc lĩnh vực, đổi câu hỏi từ “ảnh hưởng ở đâu?” sang “ảnh hưởng về việc gì?”. Mô hình ba bàn cờ của Nye và Welch cũng cho thấy ưu thế trong an ninh có thể đi cùng thương lượng cân sức hơn trong kinh tế và ảnh hưởng phân tán ở các vấn đề xuyên quốc gia.",
+    "evidence": "Buzan và Wæver phân biệt siêu cường, cường quốc và cường quốc khu vực. Khi trả lời khái niệm thứ tư, cường quốc lĩnh vực, chuyển trọng tâm từ “ảnh hưởng ở đâu?” sang “ảnh hưởng về việc gì?”. Mô hình ba bàn cờ của Nye và Welch cũng cho thấy ưu thế trong an ninh có thể đi cùng thương lượng cân sức hơn trong kinh tế và ảnh hưởng phân tán ở các vấn đề xuyên quốc gia.",
     "reading": [
       [
         "Barry Buzan và Ole Wæver · Regions and Powers",

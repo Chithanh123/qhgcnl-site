@@ -5,34 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07100d">
 <title>QHGCNL · Quan hệ giữa các nước lớn sau Chiến tranh Lạnh</title>
-<meta name="description" content="Ôn thi vấn đáp IR.011.03 qua 10 câu hỏi, chuyên đề sức mạnh và quyền lực Mỹ, bản đồ chấm, phân tích 15 cặp quan hệ, tư liệu lịch sử và phòng thi thử.">
+<meta name="description" content="Tìm hiểu quan hệ giữa các nước lớn từ năm 1991 qua 10 vấn đề, bản đồ tương tác, số liệu và hai chuyên đề riêng về Mỹ và Trung Quốc.">
 <link rel="icon" href="assets/icon.svg">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="stylesheet" href="assets/css/study.css">
+<link rel="stylesheet" href="assets/css/reader.css">
 </head>
 <body>
 <header class="mast">
  <div class="shell nav-wrap">
   <a href="#home" class="brand" aria-label="QHGCNL, trang chủ"><img src="assets/icon.svg" alt="">QHGCNL</a>
   <nav class="main-nav" aria-label="Điều hướng chính">
-   <a href="#home" data-icon="book">Ôn tập</a>
+   <a href="#home" data-icon="book">Tổng quan</a>
    <a href="#map" data-icon="globe">Bản đồ</a>
-   <a href="#us" data-icon="flag">Chuyên đề Mỹ</a>
+   <a href="#us" data-icon="flag" aria-label="Chuyên đề Mỹ"><span>Chuyên đề </span>Mỹ</a>
+   <a href="#china" data-icon="flag" aria-label="Chuyên đề Trung Quốc"><span>Chuyên đề </span>Trung Quốc</a>
    <a href="#practice" data-icon="stack">Luyện tập</a>
   </nav>
   <button id="open-search" data-icon="search" aria-label="Tìm kiếm"><span>Tìm kiếm</span><kbd>/</kbd></button>
  </div>
 </header>
 <main id="main" tabindex="-1"></main>
-<footer class="shell"><span>QHGCNL &nbsp; / &nbsp; IR.011.03 &nbsp; · &nbsp; Tài liệu ôn tập độc lập</span><button id="source-btn">Nguồn tư liệu</button></footer>
+<footer class="shell"><span>Nội dung chỉ mang tính chất minh họa, người tạo website không chịu trách nhiệm về nội dung</span><button id="source-btn">Nguồn tư liệu</button></footer>
 <dialog id="finder" aria-label="Tìm kiếm học liệu">
- <div class="searchbox"><span data-icon="search"></span><input id="search" type="search" aria-label="Tìm kiếm" placeholder="Tìm câu hỏi, khái niệm, quốc gia…" autocomplete="off"><button data-close>Esc</button></div>
+ <div class="searchbox"><span data-icon="search"></span><input id="search" type="search" aria-label="Tìm kiếm" placeholder="Tìm vấn đề, khái niệm, quốc gia…" autocomplete="off"><button data-close>Esc</button></div>
  <div id="results" aria-live="polite"></div>
 </dialog>
 <dialog id="popup" aria-labelledby="pop-title"><button class="close" data-close data-icon="close" aria-label="Đóng"></button><div id="pop-content"></div></dialog>
 <button id="toTop" hidden>Về đầu trang</button>
-<noscript>Vui lòng bật JavaScript để mở câu hỏi và các bài luyện tập.</noscript>
+<noscript>Vui lòng bật JavaScript để xem nội dung và luyện tập.</noscript>
 <script src="assets/js/data/core.js"></script>
 <script src="assets/js/data/q1.js"></script>
 <script src="assets/js/data/q2.js"></script>
@@ -51,5 +53,8 @@
 <script src="assets/js/mapdata.js"></script>
 <script src="assets/js/widgets.js"></script>
 <script src="assets/js/exam.js"></script>
+<script src="assets/js/data/reading.js"></script>
+<script src="assets/js/data/evidence.js"></script>
+<script src="assets/js/reader.js"></script>
 <script src="assets/js/app.js"></script>
 </body></html>

@@ -1,10 +1,9 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[6] = {
   "short": "Hợp tác hay xung đột",
-  "title": "Trình bày và phân tích điều kiện dẫn đến lựa chọn xung đột hoặc hợp tác của nước lớn.",
-  "src": "Bài 10 — Sáu nhân tố chi phối · Bài 11 — Hợp tác và xung đột",
+  "title": "Điều gì khiến các nước lớn chọn xung đột hay hợp tác?",
   "time": "8–10 phút",
-  "tldr": "Bài 10 chia <b>sáu nhân tố</b> thành ba phạm vi. Bên trong quan hệ có tương quan sức mạnh, cấu trúc lợi ích và nhận thức về nhau. Bên ngoài có bên thứ ba và bối cảnh quốc tế. Trong mỗi nước, chính trị nội địa ảnh hưởng đến cách chuyển sức ép thành chính sách. Dịch chuyển sức mạnh dễ dẫn tới đối đầu hơn khi đi cùng bất mãn và nghi kỵ. Khi hai bên còn cần nhau, có thể kiểm tra việc thực hiện và dự kiến tiếp tục gặp nhau, hợp tác dễ duy trì hơn.",
+  "tldr": "Có thể chia <b>sáu nhân tố</b> thành ba phạm vi. Bên trong quan hệ có tương quan sức mạnh, cấu trúc lợi ích và nhận thức về nhau. Bên ngoài có bên thứ ba và bối cảnh quốc tế. Trong mỗi nước, chính trị nội địa ảnh hưởng đến cách chuyển sức ép thành chính sách. Dịch chuyển sức mạnh dễ dẫn tới đối đầu hơn khi đi cùng bất mãn và nghi kỵ. Khi hai bên còn cần nhau, có thể kiểm tra việc thực hiện và dự kiến tiếp tục gặp nhau, hợp tác dễ duy trì hơn.",
   "keywords": [
     "vùng thỏa thuận",
     "issue linkage",
@@ -49,7 +48,7 @@ window.QDATA[6] = {
     [
       "V. Kết luận",
       [
-        "Bài toán duy lý nhằm tối ưu hóa lợi ích và bảo toàn vị thế trong môi trường vô chính phủ.",
+        "Lựa chọn duy lý nhằm tối ưu hóa lợi ích và bảo toàn vị thế trong môi trường vô chính phủ.",
         "Trò chơi động cơ hỗn hợp: vừa hợp tác, vừa cạnh tranh và kiềm chế lẫn nhau.",
         "Liên hệ Mỹ · Trong công nghệ, lo ngại về chuyển dịch sức mạnh, cách nhìn về ý đồ của đối phương và sức ép bảo vệ ngành trong nước khiến Mỹ chọn hạn chế. Với khí hậu, hai nước đều chịu thiệt hại nếu không hành động. Tuyên bố Sunnylands năm 2023 xác lập các hướng phối hợp trước COP28."
       ]
@@ -67,7 +66,7 @@ window.QDATA[6] = {
       "no": "NT2",
       "n": "Lợi ích và phụ thuộc",
       "w": 18,
-      "c": "Vùng thỏa thuận rộng; phụ thuộc lẫn nhau",
+      "c": "Vùng thỏa thuận rộng; tuỳ thuộc lẫn nhau",
       "x": "Va chạm lợi ích cốt lõi; lo lợi ích tương đối"
     },
     {
@@ -193,7 +192,7 @@ window.QDATA[6] = {
     ],
     [
       "2. Cấu trúc lợi ích và mức độ phụ thuộc",
-      "Vùng thỏa thuận (lợi ích trùng hoặc bổ trợ); liên kết vấn đề; phụ thuộc lẫn nhau phức hợp.",
+      "Vùng thỏa thuận (lợi ích trùng hoặc bổ trợ); liên kết vấn đề; tuỳ thuộc lẫn nhau phức hợp.",
       "Va chạm lợi ích cốt lõi; lo lợi ích tương đối lấn át lợi ích tuyệt đối."
     ],
     [
@@ -288,7 +287,7 @@ window.QDATA[6] = {
           "NATO không kích Nam Tư; Nga tạm ngừng quan hệ với NATO"
         ]
       ],
-      "why": "NT1: Nga suy yếu, Mỹ không có đối trọng → Nga thích nghi và tìm hội nhập. NT2: Nga cần vốn và thể chế phương Tây. NT3: Kosovo và NATO mở rộng để lại nghi kỵ — Bài 7 gọi đây là nền cho suy nghĩ xét lại."
+      "why": "NT1: Nga suy yếu, Mỹ không có đối trọng → Nga thích nghi và tìm hội nhập. NT2: Nga cần vốn và thể chế phương Tây. NT3: Kosovo và NATO mở rộng để lại nghi kỵ — điều này đặt nền cho suy nghĩ xét lại."
     },
     {
       "t": "2001–2008: hợp tác rồi thất vọng",
@@ -319,7 +318,7 @@ window.QDATA[6] = {
         ],
         [
           "2/2007",
-          "Bài phát biểu Munich"
+          "Phát biểu tại Munich"
         ],
         [
           "4/2008",
@@ -483,7 +482,7 @@ window.QDATA[6] = {
       "h": "II. Sáu điều kiện — mô phỏng"
     },
     {
-      "p": "Chọn một tình huống có sẵn rồi thử thay đổi từng nhân tố. Trọng số và hai giới hạn là giả định của bài tập. Vị trí kim minh họa một cách lập luận, không dự báo xác suất chiến tranh."
+      "p": "Chọn một tình huống có sẵn rồi thử thay đổi từng nhân tố. Trọng số và hai giới hạn là giả định của tình huống. Vị trí kim minh họa một cách lập luận, không dự báo xác suất chiến tranh."
     },
     {
       "widget": "simulator"
@@ -590,7 +589,7 @@ window.QDATA[6] = {
       "a": "Trọng số thay đổi theo từng trường hợp. Dịch chuyển năng lực thường đáng lo hơn khi các bên nghi kỵ. Lợi ích chung có thể giúp các bên mở đàm phán nhưng thỏa thuận còn phụ thuộc cam kết, bên thứ ba và khả năng chấp thuận trong nước."
     },
     {
-      "q": "Vì sao phụ thuộc lẫn nhau đôi khi không ngăn được xung đột?",
+      "q": "Vì sao tuỳ thuộc lẫn nhau đôi khi không ngăn được xung đột?",
       "a": "Theo Copeland, chi phí cắt đứt quan hệ chỉ kiềm chế khi còn lòng tin tối thiểu và kỳ vọng thương mại thuận lợi. Khi kỳ vọng xấu đi, bên phụ thuộc hơn có động cơ hành động sớm trước khi bị cắt — ví dụ khí đốt Đức – Nga năm 2022. Nghi kỵ quyết định phụ thuộc vận hành theo chiều nào."
     },
     {
@@ -624,7 +623,6 @@ window.QDATA[6] = {
   },
   "review": {
     "point": "Thể chế quốc tế là nhân tố thứ bảy?",
-    "course": "Bài 10 · Sáu nhân tố, ba phạm vi. Bài 11 · Điều kiện hợp tác",
     "evidence": "Xếp thể chế vào bối cảnh quốc tế, phụ thuộc kinh tế vào lợi ích và vai trò cá nhân lãnh đạo vào chính trị trong nước. Theo Keohane, quy tắc và trao đổi thông tin giúp các bên theo dõi cam kết, giảm chi phí thỏa thuận và điều chỉnh chính sách ngay khi lợi ích còn khác nhau.",
     "reading": [
       [

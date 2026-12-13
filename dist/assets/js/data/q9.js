@@ -1,10 +1,9 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[9] = {
   "short": "Đặc điểm xung đột – hợp tác",
-  "title": "Trình bày và phân tích đặc điểm xung đột và hợp tác giữa các nước lớn sau Chiến tranh Lạnh.",
-  "src": "Bài 11 — Hợp tác và xung đột · Bài 12 — Tập hợp lực lượng đa tầng nấc",
+  "title": "Xung đột và hợp tác giữa các nước lớn đan xen ra sao sau Chiến tranh Lạnh?",
   "time": "8–10 phút",
-  "tldr": "Hợp tác và xung đột sau Chiến tranh Lạnh <b>đan xen theo vấn đề, mức cam kết và thời điểm</b>. Với cùng một rủi ro, hai nước có thể muốn tránh kết cục xấu nhưng vẫn tranh cãi ai phải chịu chi phí. Bài 11 gọi đây là trò chơi động cơ hỗn hợp. Nhiều đối tác ngại tiến tới liên minh vì sợ mất tự chủ. Các bên cạnh tranh cũng có lý do tránh chiến tranh trực tiếp quy mô lớn. Những giới hạn ấy giải thích vì sao xuất hiện nhiều hình thức liên kết linh hoạt và chồng lấn.",
+  "tldr": "Hợp tác và xung đột sau Chiến tranh Lạnh <b>đan xen theo vấn đề, mức cam kết và thời điểm</b>. Với cùng một rủi ro, hai nước có thể muốn tránh kết cục xấu nhưng vẫn tranh cãi ai phải chịu chi phí. Có thể gọi đây là trò chơi động cơ hỗn hợp. Trong sáu chủ thể được xét, các liên minh có từ trước vẫn tồn tại, song sau Chiến tranh Lạnh chưa hình thành liên minh phòng thủ chính thức mới giữa các nước lớn này. Các bên cạnh tranh cũng có lý do tránh chiến tranh trực tiếp quy mô lớn. Những giới hạn ấy giải thích vì sao xuất hiện nhiều hình thức liên kết linh hoạt và chồng lấn.",
   "keywords": [
     "hai ngưỡng",
     "lưỡng nan liên minh",
@@ -70,8 +69,8 @@ window.QDATA[9] = {
   "coopScale": [
     [
       "Liên minh",
-      "Cam kết quân sự ràng buộc pháp lý",
-      "NATO; Mỹ – Nhật Bản (1960)"
+      "Các bên có nghĩa vụ phòng thủ theo những điều kiện ghi trong hiệp ước.",
+      "NATO (1949) và liên minh Mỹ – Nhật Bản theo hiệp ước năm 1960."
     ],
     [
       "Liên kết",
@@ -122,7 +121,7 @@ window.QDATA[9] = {
       "Bất hòa là điều kiện của hợp tác: phải chủ động điều chỉnh chính sách để giảm bất hòa; thể chế ra đời để giảm chi phí cho những lần điều chỉnh đó."
     ],
     [
-      "Phụ thuộc lẫn nhau phức hợp — Keohane & Nye (1977)",
+      "Tuỳ thuộc lẫn nhau phức hợp — Keohane & Nye (1977)",
       "Nhiều kênh quan hệ, không có thứ bậc cố định giữa các vấn đề, vũ lực ít hữu dụng ⇒ cùng một cặp có thể hợp tác ở lĩnh vực này và xung đột ở lĩnh vực khác; các lĩnh vực được nối với nhau bằng chiến lược liên kết vấn đề."
     ]
   ],
@@ -194,10 +193,10 @@ window.QDATA[9] = {
   ],
   "blocks": [
     {
-      "h3": "Phân biệt câu 6, câu 8 và câu 9"
+      "h3": "Phân biệt vấn đề 6, vấn đề 8 và vấn đề 9"
     },
     {
-      "p": "Câu 6 hỏi yếu tố khiến một chính phủ chọn công cụ. Câu 8 hỏi lợi ích nào mâu thuẫn và mâu thuẫn biểu hiện ở mức nào. Câu 9 hỏi các hành vi xung đột và phối hợp kết hợp ra sao qua thời gian. Cùng ví dụ về bán dẫn, hãy lần lượt nói về nhận thức rủi ro, tranh chấp vị trí trong chuỗi giá trị và sự tương phản với phối hợp khí hậu."
+      "p": "Vấn đề 6 hỏi yếu tố khiến một chính phủ chọn công cụ. Vấn đề 8 hỏi lợi ích nào mâu thuẫn và mâu thuẫn biểu hiện ở mức nào. Vấn đề 9 hỏi các hành vi xung đột và phối hợp kết hợp ra sao qua thời gian. Cùng ví dụ về bán dẫn, hãy lần lượt nói về nhận thức rủi ro, tranh chấp vị trí trong chuỗi giá trị và sự tương phản với phối hợp khí hậu."
     },
     {
       "h": "I. Quan điểm của Đảng"
@@ -206,7 +205,7 @@ window.QDATA[9] = {
       "widget": "party"
     },
     {
-      "p": "Các ý trên tóm lược tài liệu ôn tập. Khi trình bày, hãy chỉ ra nét liên tục về hợp tác và thay đổi về cường độ cạnh tranh.",
+      "p": "Khi trình bày, hãy chỉ ra nét liên tục về hợp tác và thay đổi về cường độ cạnh tranh.",
       "cls": "muted small"
     },
     {
@@ -292,7 +291,7 @@ window.QDATA[9] = {
       "h": "IV. Sự chuyển hóa giữa hợp tác và xung đột"
     },
     {
-      "p": "Chọn một trong 15 cặp quan hệ rồi lần lượt xem ba giai đoạn để thấy quan hệ không đứng yên: hợp tác có thể chuyển thành xung đột và ngược lại. Mức độ mang tính minh họa, tổng hợp từ nội dung học phần."
+      "p": "Chọn một trong 15 cặp quan hệ rồi lần lượt xem ba giai đoạn để thấy quan hệ không đứng yên: hợp tác có thể chuyển thành xung đột và ngược lại. Mức độ mang tính minh họa."
     },
     {
       "widget": "pairs"
@@ -367,15 +366,15 @@ window.QDATA[9] = {
     },
     {
       "q": "Vì sao hợp tác giữa các nước lớn có tính theo vấn đề?",
-      "a": "Vì hợp tác dựa trên hội tụ lợi ích cụ thể chứ không phải tương đồng ý thức hệ như thời Chiến tranh Lạnh. Trong điều kiện phụ thuộc lẫn nhau phức hợp, mỗi lĩnh vực có cấu trúc quyền lực và lợi ích riêng: Mỹ và Nga hợp tác về kiểm soát vũ khí và trạm vũ trụ quốc tế (ISS) trong lúc đối đầu về NATO và Ukraine; Mỹ và EU là đồng minh nhưng kiện nhau tại WTO."
+      "a": "Vì hợp tác dựa trên hội tụ lợi ích cụ thể chứ không phải tương đồng ý thức hệ như thời Chiến tranh Lạnh. Trong điều kiện tuỳ thuộc lẫn nhau phức hợp, mỗi lĩnh vực có cấu trúc quyền lực và lợi ích riêng: Mỹ và Nga hợp tác về kiểm soát vũ khí và trạm vũ trụ quốc tế (ISS) trong lúc đối đầu về NATO và Ukraine; Mỹ và EU là đồng minh nhưng kiện nhau tại WTO."
     },
     {
       "q": "Tập hợp lực lượng sau Chiến tranh Lạnh khác thời Chiến tranh Lạnh thế nào?",
-      "a": "Năm điểm: chất kết dính là mối đe dọa và lợi ích chung thay cho hệ tư tưởng; cam kết cao ở tập hợp do Mỹ dẫn dắt nhưng lỏng ở các tập hợp khác; phụ thuộc chéo sâu sắc thay cho hai hệ thống kinh tế tách biệt; cấu trúc bên trong thay đổi theo từng tập hợp; thành viên chồng lấn — Ấn Độ ở cả Bộ Tứ và BRICS. Lý do: răn đe hạt nhân và phụ thuộc lẫn nhau khiến khối khép kín quá tốn kém."
+      "a": "Năm điểm: chất kết dính là mối đe dọa và lợi ích chung thay cho hệ tư tưởng; cam kết cao ở tập hợp do Mỹ dẫn dắt nhưng lỏng ở các tập hợp khác; phụ thuộc chéo sâu sắc thay cho hai hệ thống kinh tế tách biệt; cấu trúc bên trong thay đổi theo từng tập hợp; thành viên chồng lấn — Ấn Độ ở cả Bộ Tứ và BRICS. Lý do: răn đe hạt nhân và tuỳ thuộc lẫn nhau khiến khối khép kín quá tốn kém."
     },
     {
       "q": "Xu hướng hiện nay: hợp tác hay cạnh tranh chi phối?",
-      "a": "Cạnh tranh là trục chính, hợp tác theo từng lĩnh vực và kèm điều kiện. Theo nhận định trong tài liệu ôn tập, từ Đại hội XII đến XIV đều ghi nhận “vừa hợp tác vừa cạnh tranh” nhưng mức độ “gay gắt hơn”. Ba lý do: phần dư sức mạnh của Mỹ thu hẹp; khoảng cách sức mạnh thu hẹp nhanh làm bên dẫn đầu lo mất ưu thế; nghi kỵ tăng làm phụ thuộc trở thành công cụ cưỡng ép thay vì ràng buộc."
+      "a": "Cạnh tranh là trục chính, hợp tác theo từng lĩnh vực và kèm điều kiện. Từ Đại hội XII đến XIV đều ghi nhận “vừa hợp tác vừa cạnh tranh” nhưng mức độ “gay gắt hơn”. Ba lý do: phần dư sức mạnh của Mỹ thu hẹp; khoảng cách sức mạnh thu hẹp nhanh làm bên dẫn đầu lo mất ưu thế; nghi kỵ tăng làm phụ thuộc trở thành công cụ cưỡng ép thay vì ràng buộc."
     }
   ],
   "tip": "Có thể mở bằng diễn biến nhận định qua Đại hội XII, XIII và XIV. Dùng một cặp quan hệ, so sánh ít nhất hai lĩnh vực và chỉ rõ hành vi hợp tác, cạnh tranh theo thời gian.",
@@ -398,7 +397,6 @@ window.QDATA[9] = {
   },
   "review": {
     "point": "Có lợi ích chung đã đủ gọi là hợp tác chưa?",
-    "course": "Bài 11 · Phổ từ hài hòa tới chiến tranh và trò chơi động cơ hỗn hợp",
     "evidence": "Hãy chỉ ra hành vi điều chỉnh. Nếu hai bên tự theo đuổi mục tiêu mà vẫn thuận lợi cho nhau, đó có thể là hài hòa. Hợp tác thể hiện ở việc các bên phối hợp để xử lý sự khác biệt. Kiềm chế mô tả lựa chọn của một bên, còn hợp tác và xung đột mô tả quan hệ giữa các bên.",
     "reading": [
       [

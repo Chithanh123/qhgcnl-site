@@ -1,4 +1,3 @@
-/* IR.011.03 · Hệ thống hóa Bài 8 và liên hệ 10 câu vấn đáp. */
 window.CHINA = {
   title: "Trung Quốc và các nước lớn",
   intro: "Năm 2001, Trung Quốc gia nhập WTO. Mười lăm năm sau, Ngân hàng Đầu tư Cơ sở hạ tầng châu Á do Bắc Kinh đề xuất đi vào hoạt động. Điều gì giúp một nước từng cần vốn đầu tư từ bên ngoài trở thành bên khởi xướng một ngân hàng đa phương?",

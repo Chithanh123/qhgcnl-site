@@ -1,10 +1,9 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[3] = {
   "short": "Đặc trưng CSĐN",
-  "title": "Trình bày và phân tích những đặc trưng của chính sách đối ngoại các nước lớn.",
-  "src": "Bài 5 — Chính sách của Mỹ, EU, Nhật Bản · Bài 4 — Sức mạnh và quyền lực · Bài 7 — Từ chính sách đến quan hệ",
+  "title": "Chính sách đối ngoại của các nước lớn có những đặc trưng gì?",
   "time": "7–9 phút",
-  "tldr": "Sau khi đáp ứng nhu cầu an ninh cốt lõi, nước lớn thường còn <b>phần dư sức mạnh</b> để theo đuổi mục tiêu rộng hơn. Bài 5 nêu bốn đặc trưng. Về <b>mục tiêu</b>, họ muốn định hình trật tự khu vực hoặc thế giới. Về <b>công cụ</b>, họ có thể đặt và duy trì luật chơi. Trong <b>tương tác</b>, họ phải tính đến khả năng đối tác đáp trả. Về <b>nguồn gốc quyết định</b>, chính trị nội địa chi phối cách họ lựa chọn giữa các phương án khả thi. Mỹ ký rồi rút khỏi TPP cho thấy vai trò của thay đổi chính quyền.",
+  "tldr": "Sau khi đáp ứng nhu cầu an ninh cốt lõi, nước lớn thường còn <b>phần dư sức mạnh</b> để theo đuổi mục tiêu rộng hơn. Có bốn đặc trưng đáng chú ý. Về <b>mục tiêu</b>, họ muốn định hình trật tự khu vực hoặc thế giới. Về <b>công cụ</b>, họ có thể đặt và duy trì luật chơi. Trong <b>tương tác</b>, họ phải tính đến khả năng đối tác đáp trả. Về <b>nguồn gốc quyết định</b>, chính trị nội địa chi phối cách họ lựa chọn giữa các phương án khả thi. Mỹ ký rồi rút khỏi TPP cho thấy vai trò của thay đổi chính quyền.",
   "keywords": [
     "phần dư sức mạnh",
     "tư duy bá quyền",
@@ -36,7 +35,7 @@ window.QDATA[3] = {
       [
         "Nguồn gốc ở sức mạnh vượt trội và môi trường quốc tế vô chính phủ.",
         "Ba nghịch lý Nhật Bản – EU – Hoa Kỳ: nguồn lực không tự động sinh ra ảnh hưởng.",
-        "Phân biệt bốn dạng quyền lực của Barnett và Duvall với so sánh chi phí vận hành trong Bài 4."
+        "Phân biệt bốn dạng quyền lực của Barnett và Duvall với so sánh chi phí vận hành khi thực thi chính sách."
       ]
     ],
     [
@@ -125,7 +124,7 @@ window.QDATA[3] = {
       "who": "Hoa Kỳ",
       "res": "Ưu thế quân sự áp đảo.",
       "infl": "Nhiều lần không đạt mục tiêu chính trị đặt ra ban đầu.",
-      "why": "Vấn đề không nằm ở nguồn lực mà ở khả năng chuyển hóa (power conversion của Nye), cùng tính bị động và phụ thuộc lẫn nhau."
+      "why": "Vấn đề không nằm ở nguồn lực mà ở khả năng chuyển hóa (power conversion của Nye), cùng tính bị động và tuỳ thuộc lẫn nhau."
     }
   ],
   "blocks": [
@@ -191,13 +190,13 @@ window.QDATA[3] = {
       "h": "III. Nước lớn chuyển hóa sức mạnh thành quyền lực bằng cách nào?"
     },
     {
-      "p": "Barnett và Duvall (2005) đặt hai câu hỏi. Quyền lực vận hành qua tương tác giữa các chủ thể hay qua những quan hệ xã hội tạo nên vị trí và năng lực của họ? Quan hệ đó trực tiếp, cụ thể hay gián tiếp, lan tỏa? Bốn dạng quyền lực có thể cùng hiện diện trong một trường hợp."
+      "p": "Barnett và Duvall (2005) xem xét hai vấn đề. Quyền lực vận hành qua tương tác giữa các chủ thể hay qua những quan hệ xã hội tạo nên vị trí và năng lực của họ? Quan hệ đó trực tiếp, cụ thể hay gián tiếp, lan tỏa? Bốn dạng quyền lực có thể cùng hiện diện trong một trường hợp."
     },
     {
       "widget": "mechanisms"
     },
     {
-      "h3": "Chi phí vận hành theo ví dụ của Bài 4"
+      "h3": "Chi phí vận hành qua ví dụ thực tế"
     },
     {
       "table": {
@@ -238,7 +237,7 @@ window.QDATA[3] = {
       "h": "IV. Ba nghịch lý: nguồn lực không tự sinh ra ảnh hưởng"
     },
     {
-      "p": "Nếu nguồn lực tự động sinh ra ảnh hưởng thì cả ba trường hợp dưới đây đều là nghịch lý. Câu hỏi đúng là: nguồn lực được chuyển hóa thành ảnh hưởng bằng cơ chế nào, và vì sao cùng một loại nguồn lực tạo ra mức ảnh hưởng khác nhau ở những chủ thể khác nhau?"
+      "p": "Nếu nguồn lực tự động sinh ra ảnh hưởng thì cả ba trường hợp dưới đây đều là nghịch lý. Điều cần làm rõ là nguồn lực được chuyển hóa thành ảnh hưởng bằng cơ chế nào, và vì sao cùng một loại nguồn lực tạo ra mức ảnh hưởng khác nhau ở những chủ thể khác nhau?"
     },
     {
       "widget": "paradox"
@@ -287,7 +286,7 @@ window.QDATA[3] = {
   "follow": [
     {
       "q": "Có thể dùng mức chi phí để định nghĩa bốn dạng quyền lực của Barnett và Duvall không?",
-      "a": "Bài 4 dùng chi phí vận hành để so sánh các cơ chế trong ví dụ. Barnett và Duvall phân loại theo loại quan hệ xã hội và tính trực tiếp của tác động. Chi phí thực tế tùy hoàn cảnh, kể cả chi phí tạo lập và duy trì thể chế."
+      "a": "Có thể dùng chi phí vận hành để so sánh các cơ chế trong ví dụ. Barnett và Duvall phân loại theo loại quan hệ xã hội và tính trực tiếp của tác động. Chi phí thực tế tùy hoàn cảnh, kể cả chi phí tạo lập và duy trì thể chế."
     },
     {
       "q": "Có thể coi TPP là lợi ích cốt lõi của Mỹ không?",
@@ -314,7 +313,7 @@ window.QDATA[3] = {
       "a": "Vì nước lớn ít dễ bị tổn thương từ bên ngoài nên dư địa lựa chọn rộng hơn, và lựa chọn đó được quyết định bởi tương quan quyền lực nội bộ, nhóm lợi ích và chu kỳ chính trị (trò chơi hai cấp của Putnam). Ví dụ: ngày 20/2/2026 Tòa án Tối cao Mỹ phán quyết IEEPA không cho phép áp thuế quan; cùng ngày chính quyền chuyển sang thuế toàn cầu 10% theo Điều 122 — công cụ đổi, hướng cứng rắn giữ nguyên."
     }
   ],
-  "tip": "Mở bằng phần dư sức mạnh. Nêu bốn đặc trưng theo Bài 5, rồi dùng một trường hợp để nối mục tiêu, công cụ, phản ứng và tác động trong nước.",
+  "tip": "Mở bằng phần dư sức mạnh. Nêu bốn đặc trưng, rồi dùng một trường hợp để nối mục tiêu, công cụ, phản ứng và tác động trong nước.",
   "related": [
     1,
     4,
@@ -334,8 +333,7 @@ window.QDATA[3] = {
   },
   "review": {
     "point": "Phần dư sức mạnh nằm ở đâu trong lập luận?",
-    "course": "Bài 5 · Bốn đặc điểm chính sách nước lớn. Bài 4 · Cơ chế chuyển hóa",
-    "evidence": "Phần dư là điều kiện để lựa chọn mục tiêu, công cụ và cách hành động. Khi phân tích một chính sách, theo gợi ý của Baldwin trong Bài 4, hãy nêu bên chịu tác động, hành vi cần thay đổi, khả năng thay đổi, chi phí mỗi bên và phương tiện sử dụng. Tiềm lực chỉ cho biết một phần câu trả lời.",
+    "evidence": "Phần dư là điều kiện để lựa chọn mục tiêu, công cụ và cách hành động. Khi phân tích một chính sách, theo gợi ý của Baldwin, hãy nêu bên chịu tác động, hành vi cần thay đổi, khả năng thay đổi, chi phí mỗi bên và phương tiện sử dụng. Tiềm lực chỉ cho biết một phần câu trả lời.",
     "reading": [
       [
         "David Baldwin · Analyzing Power",

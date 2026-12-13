@@ -3,9 +3,9 @@
 const duration = 600000;
 const criteria = [
   ["Nội dung câu trả lời chính", 40, "Nêu đúng luận điểm, giải thích cơ chế và dùng dẫn chứng phù hợp."],
-  ["Trả lời câu hỏi phụ", 30, "Trả lời thẳng câu hỏi, rồi giải thích hoặc minh họa."],
-  ["Cách trình bày và dẫn dắt", 20, "Mở bài có luận điểm, các ý nối với nhau, kết luận gọn."],
-  ["Giao tiếp và ứng biến", 10, "Diễn đạt rõ, xử lý câu hỏi bất ngờ và quản lý thời gian."]
+  ["Phân tích vấn đề mở rộng", 30, "Đi thẳng vào trọng tâm, rồi giải thích hoặc minh họa."],
+  ["Cách trình bày và dẫn dắt", 20, "Mở đầu có luận điểm, các ý nối với nhau, kết luận gọn."],
+  ["Giao tiếp và ứng biến", 10, "Diễn đạt rõ, xử lý tình huống bất ngờ và quản lý thời gian."]
 ];
 const validScore = n => typeof n === "number" && Number.isFinite(n) && n >= 0 && n <= 10;
 function score(values) {

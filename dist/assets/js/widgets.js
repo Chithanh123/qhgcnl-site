@@ -186,7 +186,7 @@
   QH.resumeMaps = function () { QH.maps.forEach(function (m) { if (!document.hidden) m.start(); }); };
   QH.qlinks = function (arr) {
     if (!arr || !arr.length) return "";
-    return '<div class="tagrow">' + arr.map(function (n) { return '<a class="chip click" href="#q' + n + '">Câu ' + n + "</a>"; }).join("") + "</div>";
+    return '<div class="tagrow">' + arr.map(function (n) { return '<a class="chip click" href="#q' + n + '">Vấn đề ' + n + "</a>"; }).join("") + "</div>";
   };
   QH.mountMap = function (root, opts) {
     opts = opts || {};
@@ -300,7 +300,7 @@
       st.hs = i; st.sel = "none"; renderBase(); draw(0); markActive("hs", i);
       var h = window.MAPHOTSPOTS[i];
       panel.className = "map-panel active";
-      panel.innerHTML = "<h4 class='amber'>&#9670; " + esc(h.name) + "</h4><p class='small'>" + h.desc + "</p>" +
+      panel.innerHTML = "<h4 class='amber'>&#9670; " + esc(h.name) + "</h4><p class='small'>" + h.desc + (h.id==="ukraine"?QH.cite([...DOCUMENTS.ukraine, USA.refs.gar],"Văn kiện Liên Hợp Quốc"):"") + "</p>" +
         (h.img ? "<img class='map-img' src='" + window.IMG + h.img + "' alt='" + esc(h.name) + "'>" + QH.credit(h.img) : "") +
         (h.q && h.q.length ? "<div class='small muted' style='margin:6px 0'>Nội dung liên quan:</div>" + QH.qlinks(h.q) : "");
     }
@@ -309,8 +309,8 @@
       var i, dx, dy;
       for (i = 0; i < HOT.length; i++) { dx = HOT[i].x - x; dy = HOT[i].y - y; if (dx * dx + dy * dy < 121) return { hs: i }; }
       var best = null, bd = 169;
-      for (i = 0; i < D.dots.length; i++) { var d = D.dots[i]; if (d[2] === 0) continue; dx = d[0] - x; dy = d[1] - y; var q = dx * dx + dy * dy; if (q < bd) { bd = q; best = d; } }
-      return best ? { code: best[2] } : null;
+      for (i = 0; i < D.dots.length; i++) { var d = D.dots[i]; dx = d[0] - x; dy = d[1] - y; var q = dx * dx + dy * dy; if (q < bd) { bd = q; best = d; } }
+      return best && best[2] ? { code: best[2] } : null;
     }
     canvas.addEventListener("mousemove", function (e) {
       var p = pt(e), h = hit(p.x, p.y), html = "";
@@ -550,7 +550,7 @@
       wrap.appendChild(el("div", "bar-row", "<div class='bar-name'>" + s[0] + "</div><div class='bar'><div class='bar-fill' style='width:" + Math.round(s[1] / max * 100) + "%;background:" + col + "'></div></div><div class='bar-val'>" + s[1] + " tỷ USD <span class='muted'>(" + s[2] + ")</span></div>"));
     });
     root.appendChild(wrap);
-    root.appendChild(el("p", "muted small", "Nguồn: SIPRI Fact Sheet 4/2026 (số liệu năm 2025), qua slide Bài 10. Trung Quốc: số liệu ước tính của SIPRI."));
+    root.appendChild(el("p", "muted small", "Nguồn: SIPRI Fact Sheet 4/2026 (số liệu năm 2025). Trung Quốc: số liệu ước tính của SIPRI."));
   };
   W.matrix = function (root, qd) {
     var M = qd.matrix;
@@ -577,7 +577,7 @@
       '<div class="choke-mid"><div>&#8646;</div><p class="small">Mỗi bên nắm một điểm nghẽn<br><b class="hl">=&gt; phụ thuộc bất đối xứng thành đòn bẩy</b><br>=&gt; tạo động cơ đàm phán để hạ nhiệt căng thẳng</p></div>' +
       '<div class="choke-col right"><div class="choke-h">NÚT THẮT DO CÁC NƯỚC MỚI NỔI GIỮ</div><ul><li>Đất hiếm và khoáng sản chiến lược</li><li>Công đoạn chế biến, tinh luyện</li><li>Năng lực sản xuất và thị trường tiêu thụ</li><li>Hành lang năng lượng, vận tải</li></ul></div>';
     root.appendChild(g);
-    root.appendChild(el("p", "muted small", "Theo Bài 10: “Mỹ dễ tổn thương ở đất hiếm, Trung Quốc ở chip tiên tiến. Mỗi bên nắm một điểm nghẽn.”"));
+    root.appendChild(el("p", "muted small", "“Mỹ dễ tổn thương ở đất hiếm, Trung Quốc ở chip tiên tiến. Mỗi bên nắm một điểm nghẽn.”"));
   };
 
   /* ================= Q6 ================= */
@@ -664,7 +664,7 @@
     }), true));
     root.appendChild(el("h3", "sub", "Lợi ích và mục tiêu của từng chủ thể"));
     root.appendChild(QH.tbl(["Chủ thể", "Muốn", "Tránh"], c.actors, true));
-    root.appendChild(el("h3", "sub", "Ba bài rút ra"));
+    root.appendChild(el("h3", "sub", "Ba điều rút ra"));
     root.appendChild(QH.tbl(["", "Nội dung"], c.lessons, true));
   };
 
@@ -707,7 +707,7 @@
   };
 
   /* ================= Q8 ================= */
-  W["35years"] = function (root) { root.appendChild(QH.statRow([["35", "năm (1991 – 2026)", null], ["0", "cuộc chiến tranh trực tiếp quy mô lớn giữa sáu chủ thể của học phần", null], ["6", "nấc mâu thuẫn và xung đột", null], ["9", "điểm nóng trên bản đồ", null]])); };
+  W["35years"] = function (root) { root.appendChild(QH.statRow([["35", "năm (1991 – 2026)", null], ["0", "cuộc chiến tranh trực tiếp quy mô lớn giữa sáu chủ thể được xét", null], ["6", "nấc mâu thuẫn và xung đột", null], ["9", "điểm nóng trên bản đồ", null]])); };
   W["conflict-features"] = function (root, qd) {
     var g = el("div", "grid g2");
     qd.features.forEach(function (f) { g.appendChild(el("div", "card", '<div class="c-tag">' + f.tag + "</div><h4>" + f.n + "</h4>" + ul(f.pts))); });
@@ -759,7 +759,7 @@
       return b;
     }
     col.appendChild(el("div", "thr-line", "▲ NGƯỠNG LIÊN MINH · nhiều đối tác mới còn dè dặt"));
-    qd.coopScale.forEach(function (r, i) { btn(r[0], "coop", "<div class='sd-title'>" + r[0] + "</div><p class='small'>" + r[1] + "</p><div class='callout'><b>Ví dụ:</b> " + r[2] + "</div>"); });
+    qd.coopScale.forEach(function (r, i) { btn(r[0], "coop", "<div class='sd-title'>" + r[0] + "</div><p class='small'>" + r[1] + "</p><div class='callout'><b>Ví dụ:</b> " + r[2] + "</div>" + (i === 0 ? '<p class="alliance-note">Trong phạm vi sáu chủ thể đang xét, sau Chiến tranh Lạnh chưa hình thành liên minh phòng thủ chính thức mới giữa các nước lớn này. NATO mở rộng thành viên nhưng vẫn là liên minh có từ năm 1949. Bộ Tứ là cơ chế hợp tác. Điều 9 của hiệp ước Nga – Trung Quốc năm 2001 quy định tham vấn khi có đe dọa an ninh.' + QH.cite(DOCUMENTS.alliance,"Đối chiếu cam kết") + '</p>' : '')); });
     col.appendChild(el("div", "thr-mid", "VÙNG ĐAN XEN — nơi hầu hết các cặp quan hệ vận hành"));
     var conf = [["Cạnh tranh theo luật", "Kiện tụng trong khung luật chơi hiện hành.", "Mỹ và EU kiện nhau tại WTO (Boeing – Airbus)."],
                 ["Cưỡng ép phi quân sự", "Thuế quan, kiểm soát chip, trừng phạt.", "Trừng phạt Nga; thuế thép, nhôm 2018."],
@@ -783,7 +783,7 @@
     root.appendChild(QH.selectDetail(pairs, function (det, p) {
       det.innerHTML = "<div class='sd-title'>" + p.name + "</div><div class='grid g2'>" +
         "<div class='term-box'><h4 class='hl'>HỢP TÁC</h4>" + ul(p.coop) + "</div>" +
-        "<div class='term-box'><h4 class='amber'>MÂU THUẪN</h4>" + ul(p.conf) + "</div></div>";
+        "<div class='term-box'><h4 class='amber'>MÂU THUẪN</h4>" + ul(p.conf) + "</div></div>" + QH.pairEvidence(p,2);
     }, { cls: "sd-4" }));
   };
   W.tiers = function (root, qd) {
@@ -799,7 +799,7 @@
     root.appendChild(el("p", "muted small", "Từ trên xuống: toàn cầu &#8594; theo nhóm &#8594; khu vực &#8594; tiểu đa phương."));
   };
   W.pairs = function (root, options) {
-    var pairs = options?.focusPower ? window.PAIRS.filter(p=>p.a===options.focusPower||p.b===options.focusPower) : window.PAIRS, cur = 0, per = 0;
+    var pairs = options?.focusPower ? window.PAIRS.filter(p=>p.a===options.focusPower||p.b===options.focusPower) : window.PAIRS, cur = 0, per = 2;
     var PER = ["1991–2000", "2001–2008", "Từ 2008"];
     var NAME = { "-2": "XUNG ĐỘT CHI PHỐI", "-1": "THIÊN XUNG ĐỘT", "0": "VỪA HỢP TÁC VỪA XUNG ĐỘT", "1": "THIÊN HỢP TÁC", "2": "HỢP TÁC CHẶT" };
     var wrap = el("div", "pairx");
@@ -822,7 +822,7 @@
       var p = pairs[cur], sc = p.score[per];
       body.innerHTML = '<div class="thermo"><div class="thermo-track"><div class="thermo-pin ' + (sc >= 1 ? "ok" : sc <= -1 ? "no" : "") + '" style="left:' + ((2 - sc) * 25) + '%"></div></div><div class="thermo-lbl"><span>HỢP TÁC</span><span>ĐAN XEN</span><span>XUNG ĐỘT</span></div></div>' +
         '<div class="pair-verdict ' + (sc >= 1 ? "ok" : sc <= -1 ? "no" : "") + '">' + NAME[String(sc)] + "</div>" +
-        "<p class='small'>" + p.sum[per] + "</p>" +
+        "<p class='small'>" + p.sum[per] + QH.eventEvidence(p,per) + "</p>" + QH.pairEvidence(p,per) +
         '<div class="grid g2"><div class="term-box"><h4 class="hl">MẶT HỢP TÁC</h4>' + ul(p.coop) + '</div><div class="term-box"><h4 class="amber">MẶT MÂU THUẪN</h4>' + ul(p.conf) + "</div></div>";
     }
     root.appendChild(wrap);

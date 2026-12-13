@@ -1,10 +1,9 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[4] = {
   "short": "Thay đổi sức mạnh",
-  "title": "Trình bày và phân tích sự thay đổi về sức mạnh của nước lớn sau Chiến tranh Lạnh.",
-  "src": "Bài 4 — Sức mạnh của Mỹ, Nhật Bản, EU · Bài 7 và 8 — Mỹ và Trung Quốc qua ba giai đoạn",
+  "title": "Sức mạnh của các nước lớn đã thay đổi ra sao sau Chiến tranh Lạnh?",
   "time": "8–10 phút",
-  "tldr": "Sau Chiến tranh Lạnh, xem cả <b>cấu thành</b> và <b>phân bố</b> sức mạnh. Năng lực quân sự và nền tảng kinh tế vẫn quan trọng, còn tài chính, công nghệ, mạng lưới và tiêu chuẩn có thêm sức nặng. Theo Bài 7 và 8, <b>1991–2000</b> là thời kỳ hòa hoãn và thích nghi với ưu thế đơn cực của Mỹ. <b>2001–2008</b> chứng kiến toàn cầu hóa tăng tốc, Mỹ tập trung chống khủng bố và Trung Quốc hội nhập sâu hơn. <b>Từ bước ngoặt 2008</b>, các nước đa dạng hóa quan hệ, cạnh tranh tăng và phần dư sức mạnh của Mỹ thu hẹp tương đối.",
+  "tldr": "Sau Chiến tranh Lạnh, xem cả <b>cấu thành</b> và <b>phân bố</b> sức mạnh. Năng lực quân sự và nền tảng kinh tế vẫn quan trọng, còn tài chính, công nghệ, mạng lưới và tiêu chuẩn có thêm sức nặng. <b>1991–2000</b> là thời kỳ hòa hoãn và thích nghi với ưu thế đơn cực của Mỹ. <b>2001–2008</b> chứng kiến toàn cầu hóa tăng tốc, Mỹ tập trung chống khủng bố và Trung Quốc hội nhập sâu hơn. <b>Từ bước ngoặt 2008</b>, các nước đa dạng hóa quan hệ, cạnh tranh tăng và phần dư sức mạnh của Mỹ thu hẹp tương đối.",
   "keywords": [
     "khoảnh khắc đơn cực",
     "phần dư sức mạnh",
@@ -18,7 +17,7 @@ window.QDATA[4] = {
       "I. Khung đánh giá sự thay đổi sức mạnh",
       [
         "Phân biệt sức mạnh (nguồn lực) với quyền lực (khả năng chuyển hóa nguồn lực thành ảnh hưởng).",
-        "Theo Bài 7–8, ba kỳ là 1991–2000, 2001–2008 và từ bước ngoặt 2008 đến nay. Tiêu chí gồm trật tự quốc tế, toàn cầu hóa và quan hệ nước lớn.",
+        "Ba kỳ là 1991–2000, 2001–2008 và từ bước ngoặt 2008 đến nay. Tiêu chí gồm trật tự quốc tế, toàn cầu hóa và quan hệ nước lớn.",
         "Đo hai chiều. Cấu thành cho biết yếu tố nào được coi trọng. Phân bố cho biết khoảng cách giữa các chủ thể thay đổi ra sao."
       ]
     ],
@@ -351,7 +350,7 @@ window.QDATA[4] = {
       "h3": "Vì sao chọn bước ngoặt 2008?"
     },
     {
-      "p": "Bài 7 và 8 xem năm 2008 là mốc chuyển tiếp giữa hai thời kỳ. Khủng hoảng tài chính cho thấy cú sốc từ Mỹ có thể lan ra toàn cầu, còn chiến tranh Nga – Gruzia cho thấy căng thẳng an ninh ở châu Âu tăng trở lại. Mốc 2010 phản ánh thay đổi thứ hạng GDP danh nghĩa giữa Trung Quốc và Nhật. Chiến lược an ninh Mỹ năm 2017 làm rõ ưu tiên cạnh tranh trong thời kỳ thứ ba."
+      "p": "Có thể xem năm 2008 là mốc chuyển tiếp giữa hai thời kỳ. Khủng hoảng tài chính cho thấy cú sốc từ Mỹ có thể lan ra toàn cầu, còn chiến tranh Nga – Gruzia cho thấy căng thẳng an ninh ở châu Âu tăng trở lại. Mốc 2010 phản ánh thay đổi thứ hạng GDP danh nghĩa giữa Trung Quốc và Nhật. Chiến lược an ninh Mỹ năm 2017 làm rõ ưu tiên cạnh tranh trong thời kỳ thứ ba."
     },
     {
       "h": "I. Khung đánh giá sự thay đổi sức mạnh"
@@ -423,7 +422,7 @@ window.QDATA[4] = {
       "widget": "sipri-bars"
     },
     {
-      "p": "Tổng chi tiêu quân sự thế giới năm 2025 đạt 2.887 tỷ USD, tăng 2,9% — năm thứ 11 tăng liên tiếp (SIPRI Fact Sheet, 4/2026, qua slide Bài 10).",
+      "p": "Tổng chi tiêu quân sự thế giới năm 2025 đạt 2.887 tỷ USD, tăng 2,9% — năm thứ 11 tăng liên tiếp (SIPRI Fact Sheet, 4/2026).",
       "cls": "muted small"
     },
     {
@@ -510,7 +509,7 @@ window.QDATA[4] = {
       ]
     },
     {
-      "callout": "Ba kết luận của Bài 7: phần dư sức mạnh của Mỹ thu hẹp nên chính sách chuyển từ bao trùm sang lựa chọn; toàn cầu hóa vừa là nền hợp tác vừa tạo điều kiện cho cạnh tranh; chính sách của giai đoạn trước góp phần tạo ra quan hệ của giai đoạn sau.",
+      "callout": "Ba kết luận: phần dư sức mạnh của Mỹ thu hẹp nên chính sách chuyển từ bao trùm sang lựa chọn; toàn cầu hóa vừa là nền hợp tác vừa tạo điều kiện cho cạnh tranh; chính sách của giai đoạn trước góp phần tạo ra quan hệ của giai đoạn sau.",
       "amber": true
     },
     {
@@ -559,7 +558,7 @@ window.QDATA[4] = {
   "follow": [
     {
       "q": "Vì sao mốc 2010 không thay thế bước ngoặt 2008?",
-      "a": "Năm 2010 là lúc GDP danh nghĩa Trung Quốc vượt Nhật Bản. Đó là dấu hiệu dịch chuyển ở một chỉ báo. Phân kỳ của bài giảng còn căn cứ vào biến đổi của trật tự, toàn cầu hóa và quan hệ giữa các nước lớn."
+      "a": "Năm 2010 là lúc GDP danh nghĩa Trung Quốc vượt Nhật Bản. Đó là dấu hiệu dịch chuyển ở một chỉ báo. Cách phân kỳ này còn căn cứ vào biến đổi của trật tự, toàn cầu hóa và quan hệ giữa các nước lớn."
     },
     {
       "q": "Có thể kết luận Mỹ suy yếu tuyệt đối vì khoảng cách GDP thu hẹp?",
@@ -567,7 +566,7 @@ window.QDATA[4] = {
     },
     {
       "q": "Vì sao chia mốc 2008 chứ không phải 2014?",
-      "a": "Tiêu chí chia giai đoạn của học phần là trật tự thế giới, toàn cầu hóa ⇔ quan hệ giữa các nước lớn. Năm 2008 có cả khủng hoảng tài chính toàn cầu (trật tự kinh tế) và chiến tranh Nga – Gruzia (quan hệ nước lớn). Việc Nga sáp nhập Crimea năm 2014 và thương chiến Mỹ – Trung năm 2018 đánh dấu những bước leo thang trong giai đoạn ba."
+      "a": "Các mốc giai đoạn phản ánh thay đổi trong trật tự thế giới, toàn cầu hóa và quan hệ giữa các nước lớn. Năm 2008 có cả khủng hoảng tài chính toàn cầu (trật tự kinh tế) và chiến tranh Nga – Gruzia (quan hệ nước lớn). Việc Nga sáp nhập Crimea năm 2014 và thương chiến Mỹ – Trung năm 2018 đánh dấu những bước leo thang trong giai đoạn ba."
     },
     {
       "q": "Sức mạnh của Mỹ giảm tuyệt đối hay giảm tương đối?",
@@ -586,7 +585,7 @@ window.QDATA[4] = {
       "a": "Vị trí trong mạng lưới và công nghệ (Strange; Farrell & Newman). Ai kiểm soát nút thắt — tài chính, bán dẫn, đất hiếm, tiêu chuẩn — thì có quyền lực cấu trúc. Mỹ chi khoảng 33% tổng chi tiêu quân sự thế giới năm 2025. Cùng lúc, vai trò của đồng USD trong dự trữ ngoại hối toàn cầu và ảnh hưởng của Mỹ đối với chuỗi bán dẫn mở rộng ảnh hưởng sang lĩnh vực tài chính và công nghệ."
     }
   ],
-  "tip": "Dùng mốc chuyển tiếp 2008 của Bài 7 và 8. Nêu cùng một chỉ báo qua hai năm để phân biệt thay đổi tuyệt đối với thay đổi tương đối, rồi kiểm tra thêm một lĩnh vực khác.",
+  "tip": "Dùng mốc chuyển tiếp 2008. Nêu cùng một chỉ báo qua hai năm để phân biệt thay đổi tuyệt đối với thay đổi tương đối, rồi kiểm tra thêm một lĩnh vực khác.",
   "related": [
     3,
     5,
@@ -605,9 +604,8 @@ window.QDATA[4] = {
     ]
   },
   "review": {
-    "point": "Nói 2008 hay 2009 khi thi?",
-    "course": "Bài 7 và Bài 8 · Ba giai đoạn phân tích. Đề cương học phần · Mục 5",
-    "evidence": "Hai bộ slide dùng 2008 ở cả cuối kỳ hai và đầu kỳ ba. Mục 5 trong phần khái quát của đề cương dùng 2009 để bắt đầu kỳ ba. Nói “từ bước ngoặt 2008” khi phân tích và dùng 2009 nếu lập bảng từng năm không trùng lặp. Chiến tranh Nga – Gruzia và khủng hoảng tài chính cho thấy đồng thời biến động an ninh và kinh tế.",
+    "point": "Vì sao có hai mốc 2008 và 2009?",
+    "evidence": "Năm 2008 là điểm giao của hai giai đoạn. Khi lập bảng thống kê theo năm, có thể tính giai đoạn tiếp theo từ 2009 để mỗi năm chỉ xuất hiện một lần. Chiến tranh Nga – Gruzia và khủng hoảng tài chính cho thấy đồng thời biến động an ninh và kinh tế.",
     "reading": [
       [
         "Nhà Trắng · Chiến tranh Nga – Gruzia, 2008",

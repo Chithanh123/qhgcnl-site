@@ -1,10 +1,9 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[8] = {
   "short": "Mâu thuẫn 35 năm",
-  "title": "Trình bày và phân tích đặc điểm mâu thuẫn giữa các nước lớn trong 35 năm qua.",
-  "src": "Bài 7 — Ba giai đoạn phân tích · Bài 11 — Phổ cạnh tranh, xung đột · Bài 12 — Tập hợp lực lượng",
+  "title": "Mâu thuẫn giữa các nước lớn có đặc điểm gì trong giai đoạn 1991–2026?",
   "time": "7–9 phút",
-  "tldr": "Trong <b>35 năm 1991–2026</b>, sáu chủ thể của học phần chưa trải qua chiến tranh trực tiếp quy mô lớn với nhau. Chi phí đối đầu, nguy cơ leo thang, răn đe và phụ thuộc lẫn nhau góp phần giải thích giới hạn đó. Mâu thuẫn vẫn biểu hiện qua sức ép kinh tế, đụng độ trực tiếp có giới hạn và cạnh tranh tại nước thứ ba. Chúng trải rộng nhiều lĩnh vực, tồn tại cả giữa đồng minh và thay đổi trọng tâm theo từng giai đoạn, từ bất đồng về cách sử dụng ưu thế tới tranh chấp vị thế, công nghệ và quy tắc.",
+  "tldr": "Trong <b>35 năm 1991–2026</b>, sáu chủ thể được xét chưa trải qua chiến tranh trực tiếp quy mô lớn với nhau. Chi phí đối đầu, nguy cơ leo thang, răn đe và tuỳ thuộc lẫn nhau góp phần giải thích giới hạn đó. Mâu thuẫn vẫn biểu hiện qua sức ép kinh tế, đụng độ trực tiếp có giới hạn và cạnh tranh tại nước thứ ba. Chúng trải rộng nhiều lĩnh vực, tồn tại cả giữa đồng minh và thay đổi trọng tâm theo từng giai đoạn, từ bất đồng về cách sử dụng ưu thế tới tranh chấp vị thế, công nghệ và quy tắc.",
   "keywords": [
     "dưới ngưỡng chiến tranh",
     "chiến tranh ủy nhiệm",
@@ -18,13 +17,13 @@ window.QDATA[8] = {
       "I. Làm rõ khái niệm và phạm vi",
       [
         "Mâu thuẫn là sự không tương thích về lợi ích hoặc mục tiêu, có thể tồn tại trước khi bộc lộ thành hành vi xung đột.",
-        "Xét sáu chủ thể của học phần trong 35 năm, từ 1991 đến 2026."
+        "Xét sáu chủ thể trong 35 năm, từ 1991 đến 2026."
       ]
     ],
     [
       "II. Đặc điểm bao trùm",
       [
-        "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể của học phần. Vẫn có đụng độ như Galwan năm 2020."
+        "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể được xét. Vẫn có đụng độ như Galwan năm 2020."
       ]
     ],
     [
@@ -48,7 +47,7 @@ window.QDATA[8] = {
       [
         "Cạnh tranh cấu trúc đa lĩnh vực; nhận định của Văn kiện Đại hội XIV.",
         "Yêu cầu duy trì cơ chế quản trị khủng hoảng để ngăn ngừa tính toán sai lầm.",
-        "Liên hệ Mỹ · Chiến lược an ninh của Mỹ năm 2017 nhấn mạnh cạnh tranh. Tranh chấp tiếp diễn qua thuế quan năm 2018 và kiểm soát công nghệ năm 2022. Ở tầng sâu hơn là câu hỏi ai giữ ưu thế công nghệ và có tiếng nói quyết định trong thiết lập quy tắc."
+        "Liên hệ Mỹ · Chiến lược an ninh của Mỹ năm 2017 nhấn mạnh cạnh tranh. Tranh chấp tiếp diễn qua thuế quan năm 2018 và kiểm soát công nghệ năm 2022. Ở tầng sâu hơn là vấn đề ai giữ ưu thế công nghệ và có tiếng nói quyết định trong thiết lập quy tắc."
       ]
     ]
   ],
@@ -127,7 +126,7 @@ window.QDATA[8] = {
     {
       "n": "Chiến tranh trực tiếp",
       "d": "Bạo lực có tổ chức, quy mô lớn giữa hai nhà nước.",
-      "ex": "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể của học phần. Vẫn có đụng độ như Galwan năm 2020.",
+      "ex": "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể được xét. Vẫn có đụng độ như Galwan năm 2020.",
       "stop": true
     }
   ],
@@ -234,7 +233,7 @@ window.QDATA[8] = {
       "h3": "Bản đồ điểm nóng"
     },
     {
-      "p": "Mâu thuẫn nước lớn tập trung ở những địa bàn nơi lợi ích cốt lõi chạm nhau. Bấm vào một điểm nóng để xem mô tả và những câu liên quan."
+      "p": "Mâu thuẫn nước lớn tập trung ở những địa bàn nơi lợi ích cốt lõi chạm nhau. Bấm vào một điểm nóng để xem mô tả và những vấn đề liên quan."
     },
     {
       "widget": "map-hotspots"
@@ -350,7 +349,7 @@ window.QDATA[8] = {
       "a": "Vì toàn cầu hóa làm vị trí trong mạng lưới trở thành nguồn sức mạnh, và kinh tế bị an ninh hóa từ sau 2008. Khi cạnh tranh công nghệ quyết định vị thế dài hạn, chip, đất hiếm, chuỗi cung ứng, tiêu chuẩn trở thành địa bàn tranh giành. Nhật siết xuất khẩu vật liệu bán dẫn sang Hàn Quốc năm 2019 là một ví dụ về công cụ kinh tế được dùng trong mâu thuẫn."
     }
   ],
-  "tip": "Giới hạn phạm vi ở sáu chủ thể của học phần. Phân biệt một cuộc đụng độ như Galwan với chiến tranh quy mô lớn. Khi dùng ví dụ có bên thứ ba, hãy nêu mục tiêu của chính bên đó.",
+  "tip": "Giới hạn phạm vi ở sáu chủ thể được xét. Phân biệt một cuộc đụng độ như Galwan với chiến tranh quy mô lớn. Khi dùng ví dụ có bên thứ ba, hãy nêu mục tiêu của chính bên đó.",
   "related": [
     6,
     9,
@@ -358,7 +357,7 @@ window.QDATA[8] = {
   ],
   "us": {
     "topic": "Vì sao gọi mâu thuẫn Mỹ – Trung là mâu thuẫn cấu trúc?",
-    "text": "Chiến lược an ninh của Mỹ năm 2017 nhấn mạnh cạnh tranh. Tranh chấp tiếp diễn qua thuế quan năm 2018 và kiểm soát công nghệ năm 2022. Ở tầng sâu hơn là câu hỏi ai giữ ưu thế công nghệ và có tiếng nói quyết định trong thiết lập quy tắc.",
+    "text": "Chiến lược an ninh của Mỹ năm 2017 nhấn mạnh cạnh tranh. Tranh chấp tiếp diễn qua thuế quan năm 2018 và kiểm soát công nghệ năm 2022. Ở tầng sâu hơn là vấn đề ai giữ ưu thế công nghệ và có tiếng nói quyết định trong thiết lập quy tắc.",
     "limit": "Một văn kiện chỉ phản ánh cách nhìn của bên ban hành. Cần kiểm tra thêm hành động, phản ứng và các lĩnh vực còn hợp tác. Cạnh tranh kéo dài chưa đủ chứng minh chiến tranh là tất yếu.",
     "refs": [
       "ga2017",
@@ -370,7 +369,6 @@ window.QDATA[8] = {
   },
   "review": {
     "point": "Mâu thuẫn về trật tự có thể xuất hiện ngay khi các nước cùng lập thể chế?",
-    "course": "Bài 7 · Chuyển dịch tương quan. Bài 11 · Các mức xung đột",
     "evidence": "Theo Lascurettes, các nước có thể thiết kế quy tắc chung để hạn chế ảnh hưởng của chủ thể mà họ coi là đối thủ. Hợp tác trong một nhóm vì thế có thể đi kèm cạnh tranh với bên ngoài. Muốn chứng minh ý đồ loại trừ, hãy kiểm tra điều kiện tham gia, quyền biểu quyết và mục tiêu khi lập thể chế.",
     "reading": [
       [

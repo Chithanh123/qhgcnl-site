@@ -1,6 +1,10 @@
 # QHGCNL · Quan hệ giữa các nước lớn sau Chiến tranh Lạnh
 
-Vietnamese oral-exam study site for IR.011.03. It covers ten questions, a U.S. power module, China case studies, an interactive map, bilateral relationships and timed practice.
+An independent Vietnamese resource on major-power relations since the Cold War. Explore ten topics, dedicated U.S. and China sections, a world map and economic indicators for 15 bilateral relationships.
+
+Nội dung chỉ mang tính chất minh họa, người tạo website không chịu trách nhiệm về nội dung
+
+Select **Chỉ văn bản** on any topic for a continuous sample presentation. For example, `#q9-read` opens the reading view for topic 9. Select text to highlight it or attach a note. Annotations and progress stay in the current browser and origin. Hover over a source label, focus it with the keyboard or tap it to see the references.
 
 ## Preview and check
 
@@ -42,6 +46,6 @@ See [GitHub’s guide to choosing a publishing source](https://docs.github.com/e
 
 - Edit the files in `dist/` directly. GitHub Actions checks pull requests to `main` and deploys only `dist/` after a successful push or manual run on `main`.
 - Keep asset paths relative to the document or stylesheet so the site also works under a repository name. Hash links support direct navigation without server rewrites.
-- The ten answers live in `dist/assets/js/data/q1.js` through `q10.js`. The country modules are `us.js` and `china.js`. Edit `practice.js` for the general practice bank.
+- The ten interactive topics live in `dist/assets/js/data/q1.js` through `q10.js`. The country modules are `us.js` and `china.js`. Edit `reading.js` for spoken versions, `evidence.js` for bilateral indicators and `practice.js` for the general practice bank.
 - Run `node check.cjs` before pushing. It checks content consistency, scoring, timer behavior and project-relative assets, including filename case.
 - Keep image credits in `dist/assets/js/credits.js` and font licenses in `dist/assets/fonts/`. The **Nguồn tư liệu** dialog lists sources. Videos and linked readings use external services.

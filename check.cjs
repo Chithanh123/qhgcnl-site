@@ -49,7 +49,7 @@ for(const {n} of QLIST){
  assert(q.title&&q.tldr&&q.follow.length&&q.outline.length);
  assert(q.blocks.some(b=>b.china));
  assert(q.us.topic && q.us.text && q.us.limit && q.us.refs.every(k=>USA.refs[k]));
- assert(q.review.point && q.review.course && q.review.evidence && q.review.reading.length>=2);
+ assert(q.review.point && q.review.evidence && q.review.reading.length>=2);
  for(const [name,url] of q.review.reading)assert(name&&new URL(url).protocol==="https:");
  assert(q.follow.every(f=>f.q&&f.a));
  for(const key of ["us","china","review"]) {
@@ -87,6 +87,32 @@ for (const [type,key] of media) {
 }
 for(const k of fs.readdirSync(join(base,"assets/img")))assert(CREDITS[k]?.author&&CREDITS[k].url,k);
 assert(CHINA.gdp.length===35&&CHINA.sources.every(s=>s[1].startsWith("https://")));
+const {READINGS,PAIR_FACTS,DOCUMENTS}=ctx.window;
+for(const {n} of QLIST){
+  assert(READINGS[n].length>=4 && READINGS[n].every(x=>typeof x==='string' && !x.includes('<')));
+  assert(READINGS[n].join(' ').split(/\s+/).length>=150);
+}
+for(const {id} of PAIRS){
+  const f=PAIR_FACTS[id];
+  assert(f && f.note && new URL(f.ref[1]).protocol==='https:',id);
+  if(f.rows) assert(f.rows.length===3 && f.rows.every(r=>r.length===3 && r.every(Number.isFinite)));
+  else assert(f.label && f.value && f.year);
+}
+const mix=PAIR_FACTS['us-eu'].goods;
+assert.equal(mix.shares.reduce((n,r)=>n+Math.round(r[1]*10),0),521);
+for(const refs of Object.values(DOCUMENTS)) for(const [title,url] of refs) assert(title && new URL(url).protocol==='https:');
+assert.equal(MAP_DATA.dots.find(([x,y])=>x===585.1 && y===173)?.[2],0);
+assert(QDATA[9].tldr.includes('chưa hình thành liên minh phòng thủ chính thức mới'));
+assert(html.includes('href="#china"') && html.includes('Nội dung chỉ mang tính chất minh họa, người tạo website không chịu trách nhiệm về nội dung'));
+for(const {n} of QLIST) assert(QH.chinaEvidence(n).includes('href="https://'));
+for(const country of [USA,CHINA]){
+ country.stages.forEach((_,i)=>assert(QH.stageEvidence(country===USA,i).includes('href="https://')));
+ country.cases.forEach((_,i)=>assert(QH.caseEvidence(country===USA,i).includes('href="https://')));
+}
+for(const pair of PAIRS) for(let period=0;period<3;period++){
+ const card=QH.pairEvidence(pair,period)+QH.eventEvidence(pair,period);
+ assert(card.includes('href="https://')&&!/undefined|NaN/.test(card),pair.id);
+}
 const oral=ctx.window.QHEXAM;
 assert.equal(oral.criteria.reduce((total, row)=>total+row[1],0),100);
 assert.equal(oral.score([8,7,9,10]),8.1);

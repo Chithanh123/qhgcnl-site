@@ -1,10 +1,4 @@
-/* ============================================================
-   QHGCNL TERMINAL — CORE DATA
-   Học phần IR.011.03 · Quan hệ giữa các nước lớn sau CTL
-   Nguồn: Đề cương học phần (2026) · Đề vấn đáp 10 câu (HK1 2026-27)
-          · Slide bài giảng B1, B4, B7, B8, B10, B11, B12
-          · Lê Thị Ngọc Hân (cb, 2022), QH giữa các nước lớn sau CTL
-   ============================================================ */
+/* Quan hệ giữa các nước lớn sau Chiến tranh Lạnh */
 window.IMG = "assets/img/";
 
 /* Video đã xác minh tồn tại qua YouTube oEmbed (HTTP 200) */
@@ -41,7 +35,7 @@ window.VIDEO = {
   china_tariff:{ id: "Fr_8cZRFI6M", t: "Tháng 4/2025 · Trung Quốc thông báo mức thuế bổ sung 84% với hàng Mỹ", s: "ABC News (Australia)" },
 };
 
-/* ---------------- DANH SÁCH 10 CÂU ---------------- */
+/* ---------------- DANH SÁCH 10 VẤN ĐỀ ---------------- */
 window.QLIST = [
   { n: 1,  short: "Khái niệm nước lớn" },
   { n: 2,  short: "Phân tầng quyền lực" },
@@ -55,14 +49,6 @@ window.QLIST = [
   { n: 10, short: "Tác động tới QHQT" },
 ];
 
-/* ---------------- THÔNG TIN ĐỀ THI ---------------- */
-window.EXAMINFO = {
-  title: "ĐỀ THI VẤN ĐÁP KẾT THÚC HỌC PHẦN",
-  sub: "Quan hệ giữa các nước lớn sau Chiến tranh Lạnh · IR.011.03",
-  term: "Học kỳ I · Năm học 2026-2027 · Khóa K51 · Ngành QHQT",
-  rule: "Thí sinh bốc 01 trong 10 câu để trả lời. Không được sử dụng tài liệu.",
-  weight: "Vấn đáp cuối kỳ chiếm 60% điểm học phần.",
-};
 
 /* ---------------- BẢN ĐỒ: NƯỚC LỚN ---------------- */
 window.MAPPOWERS = {
@@ -83,9 +69,9 @@ window.MAPPOWERS = {
 /* ---------------- BẢN ĐỒ: ĐIỂM NÓNG ---------------- */
 window.MAPHOTSPOTS = [
   { id: "ukraine", name: "Ukraine", lon: 31.2, lat: 49.0, q: [6, 7, 8, 10], img: "ukraine-2022-tank.jpg",
-    desc: "Từ Crimea (2014) đến chiến dịch quân sự toàn diện (24/2/2022): rạn nứt sâu nhất giữa Nga và phương Tây sau Chiến tranh Lạnh; trừng phạt quy mô chưa từng có, NATO kết nạp Phần Lan (2023) và Thụy Điển (2024)." },
+    desc: "Năm 2014, Nga sáp nhập Crimea. Nghị quyết 68/262 của Đại hội đồng Liên Hợp Quốc khẳng định toàn vẹn lãnh thổ của Ukraine và kêu gọi không công nhận thay đổi quy chế của Crimea và Sevastopol. Cuộc xâm lược toàn diện của Nga từ tháng 2/2022 làm quan hệ Nga với phương Tây rạn nứt sâu sắc." },
   { id: "georgia", name: "Gruzia (Nam Ossetia)", lon: 43.9, lat: 42.2, q: [4, 6, 8],
-    desc: "Chiến tranh 8/2008 giữa Nga và Gruzia: xung đột xoay quanh Nam Ossetia và Abkhazia làm căng thẳng quan hệ Nga với phương Tây, đánh dấu bước ngoặt năm 2008 trong bài giảng." },
+    desc: "Chiến tranh 8/2008 giữa Nga và Gruzia: xung đột xoay quanh Nam Ossetia và Abkhazia làm căng thẳng quan hệ Nga với phương Tây, đánh dấu bước ngoặt năm 2008." },
   { id: "kosovo", name: "Kosovo (Balkan)", lon: 20.9, lat: 42.6, q: [4, 6, 8],
     desc: "NATO không kích Nam Tư (3–6/1999) không có ủy quyền HĐBA: Nga tạm ngừng quan hệ với NATO, gieo nghi kỵ kéo dài; Kosovo tuyên bố độc lập 2/2008." },
   { id: "mideast", name: "Trung Đông", lon: 43.5, lat: 33.2, q: [8, 10], img: "",
@@ -93,7 +79,7 @@ window.MAPHOTSPOTS = [
   { id: "hormuz", name: "Eo biển Hormuz", lon: 56.5, lat: 26.6, q: [5, 10],
     desc: "Nút thắt năng lượng toàn cầu — ví dụ về sự lan truyền qua mạng lưới: biến động tại Hormuz → giá dầu → dầu Nga → quan hệ Mỹ – Ấn (nhân tố bên thứ ba)." },
   { id: "korea", name: "Bán đảo Triều Tiên", lon: 127.2, lat: 39.0, q: [6, 8, 9],
-    desc: "Đàm phán 6 bên (2003–2008): case study của Bài 11 về hợp tác – xung đột đan xen giữa các nước lớn; 2018–2019: thượng đỉnh Mỹ – Triều (Singapore, Hà Nội)." },
+    desc: "Đàm phán 6 bên (2003–2008): ví dụ về hợp tác – xung đột đan xen giữa các nước lớn; 2018–2019: thượng đỉnh Mỹ – Triều (Singapore, Hà Nội)." },
   { id: "taiwan", name: "Eo biển Đài Loan", lon: 119.5, lat: 24.0, q: [3, 6, 8, 9],
     desc: "Bắc Kinh đặt mục tiêu thống nhất, còn Đài Loan duy trì chính quyền tự quản. Washington giữ quan hệ không chính thức với Đài Bắc. Khủng hoảng 1995–1996 cho thấy một động thái mà bên này coi là răn đe có thể làm bên kia lo ngại và phản ứng mạnh hơn." },
   { id: "scs", name: "Biển Đông", lon: 114.0, lat: 12.0, q: [3, 8, 10], img: "great-wall-of-sand.jpg",
@@ -138,13 +124,13 @@ window.PAIRS = [
   { id: "us-ru", a: 1, b: 3, name: "Mỹ – Nga", score: [1, 0, -2],
     sum: ["Nga định hướng Đại Tây Dương (Kozyrev), START II (1993), Đạo luật sáng lập NATO – Nga (1997); nhưng NATO mở rộng và Kosovo (1999) gieo nghi kỵ.",
           "Hợp tác chống khủng bố sau 11/9, SORT (2002), Hội đồng NATO – Nga (2002) → Iraq (2003), cách mạng màu, Munich (2007), chiến tranh Gruzia (8/2008).",
-          "“Tái thiết lập” (2009) và New START (2010) ngắn ngủi → Crimea (2014) → chiến dịch quân sự toàn diện tại Ukraine (2022) → trừng phạt toàn diện; New START hết hạn 5/2/2026."],
+          "“Tái thiết lập” (2009) và New START (2010) ngắn ngủi → Crimea (2014) → Nga xâm lược toàn diện Ukraine (2022) → trừng phạt toàn diện; New START hết hạn 5/2/2026."],
     coop: ["Kiểm soát vũ khí: START I/II, SORT, New START (2010–2026)", "Chống khủng bố sau 11/9/2001; Afghanistan", "Trạm vũ trụ quốc tế (ISS)", "Thỏa thuận hạt nhân Iran (JCPOA, 2015) trong khuôn khổ P5+1"],
     conf: ["NATO mở rộng sang Đông Âu (1999, 2004)", "Kosovo (1999), Gruzia (2008), Ukraine (2014, 2022)", "Trừng phạt kinh tế, đóng băng dự trữ, loại khỏi SWIFT", "An ninh mạng, can thiệp bầu cử (cáo buộc), Syria"] },
   { id: "us-eu", a: 1, b: 6, name: "Mỹ – EU", score: [2, 1, 1],
     sum: ["Liên minh xuyên Đại Tây Dương được tái định nghĩa: Chương trình nghị sự xuyên Đại Tây Dương mới (1995); EU gắn với Mỹ và tìm vai trò riêng (đồng euro 1999).",
           "NATO viện dẫn Điều 5 sau 11/9, nhưng chiến tranh Iraq (2003) chia rẽ: Pháp, Đức phản đối; nhiều nước thành viên ủng hộ Washington.",
-          "Gắn kết an ninh sau 2022 (Ukraine) song hành mâu thuẫn thương mại: thuế thép – nhôm (2018), đạo luật IRA (2022), từ 2025 Mỹ gây sức ép cả với đồng minh về thuế và chi tiêu quốc phòng."],
+          "Mỹ và EU phối hợp hỗ trợ Ukraine từ năm 2022 nhưng vẫn bất đồng về thương mại. Trong tuyên bố chung ngày 21/8/2025, hai bên nêu khuôn khổ thuế quan với mức 15% cho nhiều mặt hàng EU bán sang Mỹ, có ngoại lệ theo nhóm hàng."],
     coop: ["NATO: cam kết phòng thủ tập thể", "Viện trợ và trừng phạt phối hợp sau 2/2022", "Thương mại – đầu tư hai chiều lớn nhất thế giới", "Tiêu chuẩn, khí hậu, chế tài"],
     conf: ["Boeing – Airbus: kiện nhau tại WTO suốt 16 năm", "Thuế thép, nhôm (2018) và thuế trả đũa của EU", "Đạo luật IRA (2022): trợ cấp công nghiệp Mỹ", "Chia sẻ gánh nặng quốc phòng; tự chủ chiến lược của EU"] },
   { id: "us-jp", a: 1, b: 4, name: "Mỹ – Nhật", score: [1, 2, 2],
@@ -162,7 +148,7 @@ window.PAIRS = [
   { id: "ru-eu", a: 3, b: 6, name: "Nga – EU", score: [1, 0, -2],
     sum: ["Hiệp định Đối tác và Hợp tác (ký 1994, hiệu lực 1997); đối thoại năng lượng; nhưng NATO mở rộng và Kosovo (1999) tạo rạn nứt đầu tiên.",
           "Bốn không gian chung (2005) song hành khủng hoảng khí đốt (2006, 2009), Munich (2007), chiến tranh Gruzia (2008).",
-          "Crimea (2014) và chiến dịch quân sự tại Ukraine (2022): nhiều gói trừng phạt, EU cắt giảm phụ thuộc năng lượng Nga; Phần Lan, Thụy Điển gia nhập NATO."],
+          "Crimea (2014) và cuộc xâm lược toàn diện của Nga vào Ukraine (2022): nhiều gói trừng phạt, EU cắt giảm phụ thuộc năng lượng Nga; Phần Lan, Thụy Điển gia nhập NATO."],
     coop: ["Hiệp định Đối tác và Hợp tác (1997)", "Năng lượng: khí đốt đường ống sang châu Âu", "Bốn không gian chung (2005)", "Thương mại và đầu tư trước 2014"],
     conf: ["NATO và EU mở rộng sang phía Đông", "Gruzia (2008), Crimea (2014), Ukraine (2022)", "Trừng phạt và phụ thuộc năng lượng", "Nghi kỵ: “Nga coi phương Tây là mối đe dọa”"] },
   { id: "ru-jp", a: 3, b: 4, name: "Nga – Nhật", score: [1, 1, -1],
@@ -192,7 +178,7 @@ window.PAIRS = [
   { id: "eu-in", a: 6, b: 5, name: "EU – Ấn Độ", score: [1, 1, 1],
     sum: ["Thỏa thuận hợp tác và phát triển (1994) đặt nền quan hệ hậu Chiến tranh Lạnh.",
           "Đối tác chiến lược (2004); đàm phán hiệp định thương mại tự do từ 2007 nhưng đình trệ (2013).",
-          "Tái khởi động đàm phán FTA (2022), hành lang kinh tế Ấn Độ – Trung Đông – châu Âu (2023); khác biệt về Nga vẫn tồn tại."],
+          "EU và Ấn Độ nối lại đàm phán thương mại tự do năm 2022 và kết thúc đàm phán ngày 27/1/2026. Hai bên vẫn khác nhau về cách ứng xử với Nga."],
     coop: ["Đối tác chiến lược EU – Ấn (2004)", "Thương mại hàng hóa và dịch vụ lớn", "Hành lang IMEC (2023)", "Chuyển đổi xanh và kết nối"],
     conf: ["Đàm phán FTA kéo dài, đình trệ 2013", "Thuế, tiêu chuẩn, quyền sở hữu trí tuệ", "Quan điểm khác nhau về Nga", "Nhạy cảm về nông nghiệp và di chuyển lao động"] },
 ];

@@ -122,7 +122,7 @@ window.QUIZ = [
   },
   {
     "n": 1,
-    "t": "Theo bài giảng, hai câu hỏi của khái niệm nước lớn là:",
+    "t": "Hai khía cạnh cần làm rõ của khái niệm nước lớn là:",
     "a": [
       "Lớn về cái gì? Lớn so với ai?",
       "Giàu hay nghèo? Mạnh hay yếu?",
@@ -173,7 +173,7 @@ window.QUIZ = [
       "Ghế thường trực HĐBA · vũ khí hạt nhân · nền kinh tế lớn",
       "Quân sự mạnh · quyền lực mềm · nhiều đồng minh"
     ],
-    "why": "Đây là ba điều kiện trong bài giảng. Lãnh thổ, dân số, tài nguyên chỉ là nhóm tiêu chí nền tảng, mang tính hỗ trợ."
+    "why": "Đây là ba điều kiện trong cách phân tích này. Lãnh thổ, dân số, tài nguyên chỉ là nhóm tiêu chí nền tảng, mang tính hỗ trợ."
   },
   {
     "n": 1,
@@ -199,7 +199,7 @@ window.QUIZ = [
   },
   {
     "n": 2,
-    "t": "Hai trục của đồ thị phân loại ở câu 2 là gì?",
+    "t": "Hai trục của đồ thị phân loại ở vấn đề 2 là gì?",
     "a": [
       "Cấu trúc nguồn lực và phạm vi ảnh hưởng",
       "Số dân và diện tích",
@@ -243,7 +243,7 @@ window.QUIZ = [
   },
   {
     "n": 2,
-    "t": "Theo bài giảng, ví dụ về nguồn lực kinh tế – công nghệ hàng đầu nhưng ảnh hưởng an ninh khu vực khiêm tốn:",
+    "t": "Ví dụ về nguồn lực kinh tế – công nghệ hàng đầu nhưng ảnh hưởng an ninh khu vực khiêm tốn:",
     "a": [
       "Nhật Bản",
       "Hoa Kỳ",
@@ -298,7 +298,7 @@ window.QUIZ = [
   },
   {
     "n": 3,
-    "t": "Theo Bài 5, đâu là biểu hiện của đặc trưng về nguồn gốc quyết định?",
+    "t": "Đâu là biểu hiện của đặc trưng về nguồn gốc quyết định?",
     "a": [
       "Chính trị trong nước ảnh hưởng đến việc chọn phương án đối ngoại",
       "Một chính phủ lập đề án về trật tự khu vực",
@@ -309,7 +309,7 @@ window.QUIZ = [
   },
   {
     "n": 3,
-    "t": "Nghịch lý của Nhật Bản được nêu trong bài giảng là:",
+    "t": "Nghịch lý của Nhật Bản được nêu ở đây là:",
     "a": [
       "Nguồn lực kinh tế và công nghệ hàng đầu nhưng ảnh hưởng an ninh khu vực khiêm tốn",
       "Ưu thế quân sự áp đảo nhưng không đạt mục tiêu chính trị",
@@ -342,14 +342,14 @@ window.QUIZ = [
   },
   {
     "n": 4,
-    "t": "Theo cách trình bày trên slide Bài 7 và Bài 8, ba giai đoạn phân tích là gì?",
+    "t": "Ba giai đoạn phân tích là gì?",
     "a": [
       "1991–2000, 2001–2008, từ bước ngoặt 2008",
       "1945–1991, 1991–2008, từ 2009",
       "1991–2008, 2009–2014, từ 2015",
       "1991–2001, 2001–2016, từ 2017"
     ],
-    "why": "Hai slide dùng 2008 là năm chuyển tiếp. Mục 5 trong phần khái quát của đề cương ghi kỳ cuối từ 2009 khi chia các năm không trùng nhau."
+    "why": "Năm 2008 đánh dấu bước ngoặt. Khi thống kê từng năm, có thể bắt đầu giai đoạn cuối từ 2009 để tránh đếm hai lần."
   },
   {
     "n": 4,
@@ -426,7 +426,7 @@ window.QUIZ = [
       "Sự mở rộng của các công ty đa quốc gia",
       "Sự thống nhất chính trị toàn thế giới"
     ],
-    "why": "Định nghĩa trong đề cương ôn tập."
+    "why": "Điểm cốt lõi là các hoạt động và dòng trao đổi vượt ra ngoài biên giới quốc gia."
   },
   {
     "n": 5,
@@ -452,7 +452,7 @@ window.QUIZ = [
   },
   {
     "n": 5,
-    "t": "Theo bài giảng, từ sau năm 2008:",
+    "t": "Từ sau năm 2008:",
     "a": [
       "Kinh tế bị an ninh hóa và không nước lớn nào còn hội nhập vô điều kiện",
       "Toàn cầu hóa dừng lại hoàn toàn",
@@ -463,18 +463,18 @@ window.QUIZ = [
   },
   {
     "n": 5,
-    "t": "Theo Bài 7, quan hệ giữa toàn cầu hóa với cạnh tranh nước lớn là:",
+    "t": "Quan hệ giữa toàn cầu hóa với cạnh tranh nước lớn là:",
     "a": [
       "Vừa là nền hợp tác, vừa tạo điều kiện cho cạnh tranh",
       "Chỉ thúc đẩy hợp tác",
       "Chỉ gây ra xung đột",
       "Không liên quan"
     ],
-    "why": "Phụ thuộc lẫn nhau kiềm chế leo thang nhưng cũng tạo đòn bẩy cưỡng ép."
+    "why": "Tuỳ thuộc lẫn nhau kiềm chế leo thang nhưng cũng tạo đòn bẩy cưỡng ép."
   },
   {
     "n": 5,
-    "t": "Điều kiện của Copeland về phụ thuộc lẫn nhau:",
+    "t": "Điều kiện của Copeland về tuỳ thuộc lẫn nhau:",
     "a": [
       "Chi phí cắt đứt chỉ kiềm chế khi còn lòng tin tối thiểu và kỳ vọng thương mại thuận lợi",
       "Phụ thuộc càng cao thì xung đột càng khó tránh",
@@ -575,16 +575,16 @@ window.QUIZ = [
     "n": 7,
     "t": "Ba nguyên nhân khiến nước lớn rơi vào thế bị động:",
     "a": [
-      "Phụ thuộc lẫn nhau bất đối xứng · ràng buộc nội bộ · tính toán vị thế và hình ảnh",
+      "Tuỳ thuộc lẫn nhau bất đối xứng · ràng buộc nội bộ · tính toán vị thế và hình ảnh",
       "Thiếu tài nguyên · thiếu dân số · thiếu lãnh thổ",
       "Cấm vận · chiến tranh · khủng hoảng",
       "Dân chủ hóa · toàn cầu hóa · khu vực hóa"
     ],
-    "why": "Thêm hai lý do từ bài giảng: nghịch lý bá quyền và vòng hành động – phản ứng."
+    "why": "Hai nguyên nhân khác: nghịch lý bá quyền và vòng hành động – phản ứng."
   },
   {
     "n": 7,
-    "t": "Nghịch lý bá quyền của Mỹ theo bài giảng là:",
+    "t": "Nghịch lý bá quyền của Mỹ là:",
     "a": [
       "Chủ động mở rộng ảnh hưởng nhưng chính vì vậy bị động, lợi ích bị ảnh hưởng trước sự thay đổi của thời cuộc",
       "Càng cho viện trợ càng nghèo đi",
@@ -595,7 +595,7 @@ window.QUIZ = [
   },
   {
     "n": 7,
-    "t": "Đâu là hai ví dụ EU chủ động đề xuất chính sách trong bài tập?",
+    "t": "Đâu là hai ví dụ EU chủ động đề xuất chính sách trong tình huống này?",
     "a": [
       "Mở rộng thành viên và xây dựng quy chuẩn",
       "Quốc phòng",
@@ -628,14 +628,14 @@ window.QUIZ = [
   },
   {
     "n": 8,
-    "t": "Nhận định nào đúng trong nhóm sáu chủ thể của học phần từ 1991 đến 2026?",
+    "t": "Nhận định nào đúng trong nhóm sáu chủ thể được xét từ 1991 đến 2026?",
     "a": [
       "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai bên trong nhóm",
       "Chiến tranh xảy ra thường xuyên",
       "Không có mâu thuẫn",
       "Mâu thuẫn chỉ về ý thức hệ"
     ],
-    "why": "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể của học phần. Vẫn có đụng độ như Galwan năm 2020."
+    "why": "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể được xét. Vẫn có đụng độ như Galwan năm 2020."
   },
   {
     "n": 8,
@@ -694,7 +694,7 @@ window.QUIZ = [
   },
   {
     "n": 9,
-    "t": "Theo Văn kiện Đại hội XIII của Đảng (qua tài liệu ôn tập):",
+    "t": "Theo Văn kiện Đại hội XIII của Đảng:",
     "a": [
       "Các nước lớn vẫn hợp tác, thỏa hiệp, nhưng đấu tranh, kiềm chế lẫn nhau gay gắt hơn",
       "Các nước lớn đã giải thể mọi liên minh",
@@ -745,7 +745,7 @@ window.QUIZ = [
       "Vì các nước lớn không có ý thức hệ",
       "Vì bị Liên hợp quốc ép buộc"
     ],
-    "why": "Mỗi lĩnh vực có cấu trúc quyền lực riêng — phụ thuộc lẫn nhau phức hợp (Keohane & Nye)."
+    "why": "Mỗi lĩnh vực có cấu trúc quyền lực riêng — tuỳ thuộc lẫn nhau phức hợp (Keohane & Nye)."
   },
   {
     "n": 9,
@@ -822,7 +822,7 @@ window.QUIZ = [
       "Các nước nhỏ có nhiều lựa chọn hơn",
       "Thể chế quốc tế mạnh lên"
     ],
-    "why": "Đây là luận điểm kết của Câu 10."
+    "why": "Đây là luận điểm kết của Vấn đề 10."
   },
   {
     "n": 10,
@@ -958,14 +958,14 @@ window.QUIZ = [
   {
     "n": 1,
     "review": true,
-    "t": "Theo Bài 1, yếu tố nào thể hiện ý định của chủ thể?",
+    "t": "Yếu tố nào thể hiện ý định của chủ thể?",
     "a": [
       "Tư duy bá quyền trong chính sách đối ngoại",
       "Mức chi tiêu quốc phòng",
       "Diện tích lãnh thổ",
       "Tỷ trọng trong GDP thế giới"
     ],
-    "why": "Tách ý định định hình trật tự khỏi nguồn lực sẵn có và ảnh hưởng thực tế. Đây là tiêu chí trong khung tổng hợp của học phần."
+    "why": "Tách ý định định hình trật tự khỏi nguồn lực sẵn có và ảnh hưởng thực tế. Đây là tiêu chí trong khung tổng hợp được xét."
   },
   {
     "n": 2,
@@ -994,7 +994,7 @@ window.QUIZ = [
   {
     "n": 4,
     "review": true,
-    "t": "Vì sao slide dùng 2008 ở cả hai giai đoạn?",
+    "t": "Vì sao có thể dùng 2008 ở cả hai giai đoạn?",
     "a": [
       "Năm này có những biến động đánh dấu chuyển tiếp về cả kinh tế lẫn an ninh",
       "Trung Quốc vượt Nhật về GDP danh nghĩa trong năm đó",
@@ -1018,7 +1018,7 @@ window.QUIZ = [
   {
     "n": 6,
     "review": true,
-    "t": "Trong khung Bài 10, xếp quy tắc của tổ chức quốc tế vào đâu?",
+    "t": "Trong sáu nhân tố, xếp quy tắc của tổ chức quốc tế vào đâu?",
     "a": [
       "Bối cảnh quốc tế",
       "Chính trị trong nước",
@@ -1223,7 +1223,7 @@ window.CARDS = [
     "n": 4,
     "f": "Ba giai đoạn sau Chiến tranh Lạnh",
     "e": "1991–2000 · 2001–2008 · Từ 2008",
-    "b": "Bài 7 và 8 xem 2008 là năm chuyển tiếp từ toàn cầu hóa tăng tốc sang đa dạng hóa và cạnh tranh nước lớn. Mục 5 của đề cương tách các năm nên ghi từ 2009."
+    "b": "Có thể xem 2008 là năm chuyển tiếp từ toàn cầu hóa tăng tốc sang đa dạng hóa và cạnh tranh nước lớn. Có thể bắt đầu từ 2009 khi cần tách các năm."
   },
   {
     "n": 4,
@@ -1319,7 +1319,7 @@ window.CARDS = [
     "n": 8,
     "f": "Dưới ngưỡng chiến tranh",
     "e": "below the threshold of war",
-    "b": "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể của học phần. Vẫn có đụng độ như Galwan năm 2020."
+    "b": "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể được xét. Vẫn có đụng độ như Galwan năm 2020."
   },
   {
     "n": 8,
@@ -1367,7 +1367,7 @@ window.CARDS = [
     "n": 10,
     "f": "Nền hòa bình dài",
     "e": "long peace",
-    "b": "Trong phạm vi học phần, sáu chủ thể chưa có chiến tranh trực tiếp quy mô lớn với nhau từ 1991. Xung đột ở những cấp độ khác vẫn diễn ra."
+    "b": "Trong phạm vi phân tích, sáu chủ thể chưa có chiến tranh trực tiếp quy mô lớn với nhau từ 1991. Xung đột ở những cấp độ khác vẫn diễn ra."
   },
   {
     "n": 10,
@@ -1455,70 +1455,70 @@ window.CARDS = [
     "n": 1,
     "review": true,
     "f": "Nhận diện nước lớn",
-    "e": "Câu 1 · Điểm dễ nhầm",
-    "b": "Tách ý định định hình trật tự khỏi nguồn lực sẵn có và ảnh hưởng thực tế. Đây là tiêu chí trong khung tổng hợp của học phần."
+    "e": "Vấn đề 1 · Điểm dễ nhầm",
+    "b": "Tách ý định định hình trật tự khỏi nguồn lực sẵn có và ảnh hưởng thực tế. Đây là tiêu chí trong khung tổng hợp được xét."
   },
   {
     "n": 2,
     "review": true,
     "f": "Phạm vi và lĩnh vực",
-    "e": "Câu 2 · Điểm dễ nhầm",
+    "e": "Vấn đề 2 · Điểm dễ nhầm",
     "b": "Ảnh hưởng tập trung trong một khu vực có thể đi cùng khả năng đặt tiêu chuẩn toàn cầu trong một ngành."
   },
   {
     "n": 3,
     "review": true,
-    "f": "Bốn đặc trưng của Bài 5",
-    "e": "Câu 3 · Điểm dễ nhầm",
+    "f": "Bốn đặc trưng của chính sách đối ngoại nước lớn",
+    "e": "Vấn đề 3 · Điểm dễ nhầm",
     "b": "Bốn đặc trưng là mục tiêu định hình trật tự, công cụ đặt và giữ luật chơi, khả năng bị đáp trả và ảnh hưởng của chính trị nội địa."
   },
   {
     "n": 4,
     "review": true,
     "f": "Năm chuyển tiếp",
-    "e": "Câu 4 · Điểm dễ nhầm",
+    "e": "Vấn đề 4 · Điểm dễ nhầm",
     "b": "Khủng hoảng tài chính và chiến tranh Nga – Gruzia là hai biến động của năm 2008. Bảng đếm theo năm riêng biệt có thể bắt đầu giai đoạn sau từ 2009."
   },
   {
     "n": 5,
     "review": true,
     "f": "Độ nhạy và mức dễ tổn thương",
-    "e": "Câu 5 · Điểm dễ nhầm",
+    "e": "Vấn đề 5 · Điểm dễ nhầm",
     "b": "Độ nhạy xét tác động khi chính sách chưa đổi. Mức dễ tổn thương xét chi phí còn lại khi đã áp dụng giải pháp thay thế."
   },
   {
     "n": 6,
     "review": true,
     "f": "Sáu nhân tố",
-    "e": "Câu 6 · Điểm dễ nhầm",
+    "e": "Vấn đề 6 · Điểm dễ nhầm",
     "b": "Thể chế thuộc bối cảnh quốc tế. Quy tắc, thông tin và tương tác lặp lại có thể giúp các bên theo dõi cam kết."
   },
   {
     "n": 7,
     "review": true,
     "f": "Tình thế và chiến lược",
-    "e": "Câu 7 · Điểm dễ nhầm",
+    "e": "Vấn đề 7 · Điểm dễ nhầm",
     "b": "Xác định điều gì buộc bên đó phản ứng rồi xem họ còn những lựa chọn nào. Muốn kết luận kiềm chế cần thêm bằng chứng về ý định."
   },
   {
     "n": 8,
     "review": true,
     "f": "Trật tự và loại trừ",
-    "e": "Câu 8 · Điểm dễ nhầm",
+    "e": "Vấn đề 8 · Điểm dễ nhầm",
     "b": "Hợp tác trong nhóm có thể đi cùng cạnh tranh với bên ngoài. Quy mô nhóm tự nó chưa chứng minh chủ đích loại trừ."
   },
   {
     "n": 9,
     "review": true,
     "f": "Hài hòa hay hợp tác",
-    "e": "Câu 9 · Điểm dễ nhầm",
+    "e": "Vấn đề 9 · Điểm dễ nhầm",
     "b": "Hợp tác đòi hỏi điều chỉnh chính sách để xử lý bất đồng thực tế hoặc dự kiến. Cùng được lợi chưa đủ để chứng minh hợp tác."
   },
   {
     "n": 10,
     "review": true,
     "f": "Tiếng nói của nước nhỏ",
-    "e": "Câu 10 · Điểm dễ nhầm",
+    "e": "Vấn đề 10 · Điểm dễ nhầm",
     "b": "Phân biệt khả năng góp phần định hình một điều khoản với khả năng quyết định toàn bộ kết quả và bảo đảm việc thực thi."
   }
 ];

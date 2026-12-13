@@ -1,10 +1,9 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[1] = {
   "short": "Khái niệm nước lớn",
-  "title": "Trình bày khái niệm nước lớn.",
-  "src": "Bài 1 — Nhập môn quan hệ giữa các nước lớn sau Chiến tranh Lạnh",
+  "title": "Thế nào là một nước lớn?",
   "time": "5–7 phút",
-  "tldr": "“Nước lớn” là khái niệm <b>tương quan</b>. Cần nói rõ lớn về mặt nào, so với ai và ở thời điểm nào. Theo Bài 1, có ba tiêu chí. Chủ thể sở hữu <b>sức mạnh vượt trội</b>, sử dụng sức mạnh đó để theo đuổi chính sách đối ngoại mang <b>tư duy bá quyền</b> và chủ động <b>kiến tạo ảnh hưởng ở cấp hệ thống</b>. Waltz nhìn vào phân bố năng lực. Bull còn xét năng lực quân sự hàng đầu và sự thừa nhận của các nước khác về quyền và trách nhiệm đặc biệt đối với trật tự quốc tế.",
+  "tldr": "“Nước lớn” là khái niệm <b>tương quan</b>. Cần nói rõ lớn về mặt nào, so với ai và ở thời điểm nào. Có ba tiêu chí. Chủ thể sở hữu <b>sức mạnh vượt trội</b>, sử dụng sức mạnh đó để theo đuổi chính sách đối ngoại mang <b>tư duy bá quyền</b> và chủ động <b>kiến tạo ảnh hưởng ở cấp hệ thống</b>. Waltz nhìn vào phân bố năng lực. Bull còn xét năng lực quân sự hàng đầu và sự thừa nhận của các nước khác về quyền và trách nhiệm đặc biệt đối với trật tự quốc tế.",
   "keywords": [
     "major power",
     "sức mạnh tổng hợp",
@@ -251,7 +250,7 @@ window.QDATA[1] = {
       "h3": "Ba cách kiểm tra cùng một trường hợp"
     },
     {
-      "p": "Trong cách tiếp cận của Waltz, cần so sánh năng lực tổng hợp giữa các nước. Theo Bull, còn phải xem các bên có thừa nhận vai trò đặc biệt của nhau trong quản lý trật tự hay không. Học phần bổ sung câu hỏi về tham vọng và cách một nước chủ động tạo ảnh hưởng. Ba cách hỏi này giúp tách tiềm lực, ý định và kết quả."
+      "p": "Trong cách tiếp cận của Waltz, cần so sánh năng lực tổng hợp giữa các nước. Theo Bull, còn phải xem các bên có thừa nhận vai trò đặc biệt của nhau trong quản lý trật tự hay không. Một cách tiếp cận khác xét thêm tham vọng và cách một nước chủ động tạo ảnh hưởng. Ba cách hỏi này giúp tách tiềm lực, ý định và kết quả."
     },
     {
       "h": "I. Tiếp cận: chữ “lớn” trong từ điển và trong quan hệ quốc tế"
@@ -344,7 +343,7 @@ window.QDATA[1] = {
       }
     },
     {
-      "callout": "<b>Đừng gán cùng một danh sách cho mọi học giả.</b> Học phần xét Mỹ, Trung Quốc, Nga, Nhật Bản, Ấn Độ và EU. Nếu dùng một tiêu chí hẹp về năng lực quân sự độc lập, kết quả phân loại có thể thay đổi.",
+      "callout": "<b>Đừng gán cùng một danh sách cho mọi học giả.</b> Phạm vi ở đây gồm Mỹ, Trung Quốc, Nga, Nhật Bản, Ấn Độ và EU. Nếu dùng một tiêu chí hẹp về năng lực quân sự độc lập, kết quả phân loại có thể thay đổi.",
       "amber": true
     },
     {
@@ -357,7 +356,7 @@ window.QDATA[1] = {
       "h": "VII. Nước lớn ở đâu? — bản đồ chấm"
     },
     {
-      "p": "Bấm vào một nước lớn trên bản đồ để xem nước đó minh họa cho khái niệm ra sao và xuất hiện ở những câu nào."
+      "p": "Bấm vào một nước lớn trên bản đồ để xem nước đó minh họa cho khái niệm ra sao và xuất hiện ở những vấn đề nào."
     },
     {
       "widget": "map-powers"
@@ -369,7 +368,7 @@ window.QDATA[1] = {
       "p": "Tư cách nước lớn là kết quả của sự hội tụ nhiều điều kiện, cả nguồn lực vật chất lẫn năng lực định hình trật tự quốc tế; chỉ đáp ứng một hoặc vài tiêu chí đơn lẻ là chưa đủ. Sau Chiến tranh Lạnh, thước đo vị thế nước lớn ngày càng dịch chuyển từ sức mạnh quân sự truyền thống sang sức mạnh tổng hợp gắn với khoa học công nghệ, kinh tế và quyền lực mềm."
     },
     {
-      "callout": "Câu hỏi mở rộng của bài giảng: <b>nếu thiếu một trong ba tiêu chí (a), (b), (c) thì một nước còn được coi là nước lớn?</b> Dùng bảng “ai đạt tiêu chí nào” ở mục IV để lập luận.",
+      "callout": "Mở rộng suy nghĩ · <b>nếu thiếu một trong ba tiêu chí (a), (b), (c) thì một nước còn được coi là nước lớn?</b> Dùng bảng “ai đạt tiêu chí nào” ở mục IV để lập luận.",
       "amber": true
     },
     {
@@ -454,8 +453,7 @@ window.QDATA[1] = {
   },
   "review": {
     "point": "Tư duy bá quyền có phải điều kiện bắt buộc?",
-    "course": "Bài 1 · Nhập môn, phần Điều gì làm nên một nước lớn",
-    "evidence": "Khi trả lời theo bài giảng, hãy nêu đủ ba tiêu chí và dùng đúng cụm “tư duy bá quyền”. Khi so sánh học giả, cần nói rõ đây là cách tổng hợp của học phần. Không thể suy từ vị trí cao trong phân bố năng lực của Waltz rằng mọi nước lớn đều muốn thống trị toàn cầu.",
+    "evidence": "Cách tiếp cận này sử dụng ba tiêu chí và dùng đúng cụm “tư duy bá quyền”. Khi so sánh học giả, cần nói rõ đây là cách tổng hợp được xét. Không thể suy từ vị trí cao trong phân bố năng lực của Waltz rằng mọi nước lớn đều muốn thống trị toàn cầu.",
     "reading": [
       [
         "Hedley Bull · The Anarchical Society, chương về nước lớn và trật tự quốc tế",

@@ -1,8 +1,7 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[10] = {
   "short": "Tác động tới QHQT",
-  "title": "Trình bày và phân tích tác động của quan hệ giữa các nước lớn đến các vấn đề như an ninh, phát triển, luật chơi trong quan hệ quốc tế.",
-  "src": "Bài 14 — Tác động của quan hệ giữa các nước lớn tới quan hệ quốc tế · Bài 12 — Tập hợp lực lượng",
+  "title": "Quan hệ giữa các nước lớn tác động thế nào đến an ninh, phát triển và luật chơi quốc tế?",
   "time": "8–10 phút",
   "tldr": "Quan hệ nước lớn tác động hai chiều trên ba mặt. Về <b>an ninh</b>, phối hợp giúp quản lý khủng hoảng, còn đối đầu có thể làm Hội đồng Bảo an bế tắc. Về <b>phát triển</b>, các nước lớn cung cấp vốn, thị trường và công nghệ, nhưng cạnh tranh cũng làm tăng chi phí chuyển đổi và phân hóa lợi ích. Về <b>luật chơi</b>, đồng thuận giúp thiết lập quy tắc, bất đồng có thể dẫn tới cạnh tranh giữa các thể chế. Nước nhỏ vẫn có thể tập hợp theo vấn đề để tác động đến nội dung quy tắc.",
   "keywords": [
@@ -266,7 +265,7 @@ window.QDATA[10] = {
       }
     },
     {
-      "callout": "Tác động của quan hệ nước lớn phản ánh sự đan xen giữa <b>logic quyền lực</b> (chủ nghĩa hiện thực) và <b>nhu cầu hợp tác</b> trong thế giới phụ thuộc lẫn nhau (chủ nghĩa tự do).",
+      "callout": "Tác động của quan hệ nước lớn phản ánh sự đan xen giữa <b>logic quyền lực</b> (chủ nghĩa hiện thực) và <b>nhu cầu hợp tác</b> trong thế giới tuỳ thuộc lẫn nhau (chủ nghĩa tự do).",
       "amber": true
     },
     {
@@ -291,7 +290,7 @@ window.QDATA[10] = {
       "h": "VI. Kết luận"
     },
     {
-      "p": "Quan hệ giữa các nước lớn sau Chiến tranh Lạnh vừa cung cấp hàng hóa công cho một nền hòa bình dài, vừa sản sinh bất ổn ở các nấc dưới ngưỡng chiến tranh. Cục diện này đặt ra cho mỗi nước — lớn hay nhỏ — bài toán tận dụng mặt tích cực và hóa giải thách thức: với nước lớn là quản trị khủng hoảng; với nước vừa và nhỏ là tự chủ chiến lược, cân bằng linh hoạt và đa dạng hóa."
+      "p": "Quan hệ giữa các nước lớn sau Chiến tranh Lạnh vừa cung cấp hàng hóa công cho một nền hòa bình dài, vừa sản sinh bất ổn ở các nấc dưới ngưỡng chiến tranh. Cục diện này đặt ra cho mỗi nước — lớn hay nhỏ — việc tận dụng mặt tích cực và hóa giải thách thức: với nước lớn là quản trị khủng hoảng; với nước vừa và nhỏ là tự chủ chiến lược, cân bằng linh hoạt và đa dạng hóa."
     },
     {
       "h": "Tư liệu hình ảnh và video"
@@ -388,7 +387,6 @@ window.QDATA[10] = {
   },
   "review": {
     "point": "Nước nhỏ có thể thay đổi nội dung của một quy tắc bằng cách nào?",
-    "course": "Bài 14 · Tác động của quan hệ nước lớn. Nguyễn Vũ Tùng · Sống chung với nước láng giềng lớn hơn",
     "evidence": "Các nước nhỏ có thể tập hợp quanh một yêu cầu cụ thể. Tại Paris năm 2015, Liên minh các quốc đảo nhỏ (AOSIS) vận động cho mục tiêu 1,5°C. Điều 2 của Thỏa thuận Paris ghi nhận nỗ lực giới hạn mức tăng nhiệt độ ở 1,5°C so với thời kỳ tiền công nghiệp. Đây là bằng chứng đề xuất có mặt trong kết quả chung. Nhiều bên cùng góp phần vào kết quả ấy.",
     "reading": [
       [

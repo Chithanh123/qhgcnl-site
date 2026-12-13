@@ -1,8 +1,7 @@
 window.QDATA = window.QDATA || {};
 window.QDATA[5] = {
   "short": "Toàn cầu hóa",
-  "title": "Trình bày và phân tích tác động của toàn cầu hóa đến chính sách đối ngoại của nước lớn.",
-  "src": "Bài 10 — Sáu nhân tố chi phối · Bài 7 — Toàn cầu hóa bùng nổ",
+  "title": "Toàn cầu hóa tác động thế nào đến chính sách đối ngoại của các nước lớn?",
   "time": "6–8 phút",
   "tldr": "Toàn cầu hóa làm vốn, hàng hóa, công nghệ và thông tin lưu chuyển qua biên giới. Nước lớn vừa có lợi ích giữ thị trường mở, vừa phải quản lý rủi ro phụ thuộc. Theo Keohane và Nye, hãy tách <b>độ nhạy</b> trước cú sốc khi chính sách chưa đổi với <b>mức dễ tổn thương</b> sau khi đã tìm cách thích ứng. Bên chịu chi phí thay thế thấp hơn thường có lợi thế mặc cả. Vì vậy chính sách đối ngoại có thể đồng thời thúc đẩy hợp tác, đa dạng hóa nguồn cung và hạn chế tiếp cận một số công nghệ.",
   "keywords": [
@@ -102,13 +101,13 @@ window.QDATA[5] = {
       "h3": "Vì sao liên kết có thể tạo cả hợp tác lẫn sức ép?"
     },
     {
-      "p": "Keohane và Nye mô tả mô hình phụ thuộc lẫn nhau phức hợp với nhiều kênh liên hệ, thứ tự ưu tiên thay đổi theo vấn đề và vai trò hạn chế của vũ lực trong một số quan hệ. Phân biệt độ nhạy trước cú sốc ban đầu với tổn thương còn lại sau khi điều chỉnh. Farrell và Newman lưu ý rằng một nước có thẩm quyền đối với nút trung tâm và đủ năng lực quản lý có thể khai thác vị trí đó. Chi phí tìm nhà cung cấp khác quyết định mức lệ thuộc còn lại."
+      "p": "Keohane và Nye mô tả mô hình tuỳ thuộc lẫn nhau phức hợp với nhiều kênh liên hệ, thứ tự ưu tiên thay đổi theo vấn đề và vai trò hạn chế của vũ lực trong một số quan hệ. Phân biệt độ nhạy trước cú sốc ban đầu với tổn thương còn lại sau khi điều chỉnh. Farrell và Newman lưu ý rằng một nước có thẩm quyền đối với nút trung tâm và đủ năng lực quản lý có thể khai thác vị trí đó. Chi phí tìm nhà cung cấp khác quyết định mức lệ thuộc còn lại."
     },
     {
       "table": {
         "head": [
           "Bước kiểm tra",
-          "Câu hỏi về chính sách",
+          "Vấn đề chính sách",
           "Ví dụ giả định"
         ],
         "rows": [
@@ -211,7 +210,7 @@ window.QDATA[5] = {
         ],
         "rows": [
           [
-            "Phụ thuộc lẫn nhau làm chi phí xung đột tăng → kiềm chế leo thang",
+            "Tuỳ thuộc lẫn nhau làm chi phí xung đột tăng → kiềm chế leo thang",
             "Phụ thuộc bất đối xứng thành đòn bẩy cưỡng ép"
           ],
           [
@@ -231,7 +230,7 @@ window.QDATA[5] = {
       }
     },
     {
-      "callout": "Kết luận của Bài 7: <b>toàn cầu hóa vừa là nền hợp tác, vừa tạo điều kiện cho cạnh tranh</b>.",
+      "callout": "Nhận xét · <b>toàn cầu hóa vừa là nền hợp tác, vừa tạo điều kiện cho cạnh tranh</b>.",
       "amber": true
     },
     {
@@ -300,7 +299,7 @@ window.QDATA[5] = {
     },
     {
       "q": "Toàn cầu hóa tác động thế nào tới tập hợp lực lượng?",
-      "a": "Răn đe hạt nhân và phụ thuộc lẫn nhau khiến khối khép kín quá tốn kém; ý thức hệ suy giảm nên chất kết dính là mối đe dọa và lợi ích, đổi theo vấn đề; không có mối đe dọa chung rõ ràng. Kết quả: tập hợp mở, thành viên chồng lấn, đa tầng nấc — Ấn Độ ở cả Bộ Tứ và BRICS."
+      "a": "Răn đe hạt nhân và tuỳ thuộc lẫn nhau khiến khối khép kín quá tốn kém; ý thức hệ suy giảm nên chất kết dính là mối đe dọa và lợi ích, đổi theo vấn đề; không có mối đe dọa chung rõ ràng. Kết quả: tập hợp mở, thành viên chồng lấn, đa tầng nấc — Ấn Độ ở cả Bộ Tứ và BRICS."
     }
   ],
   "tip": "Đi từ cú sốc ban đầu tới chi phí còn lại sau điều chỉnh. Sau đó giải thích vì sao một chính phủ muốn phối hợp và khi nào họ chuyển sang hạn chế có chọn lọc.",
@@ -325,7 +324,6 @@ window.QDATA[5] = {
   },
   "review": {
     "point": "Một cú sốc lớn có đồng nghĩa với lệ thuộc lâu dài?",
-    "course": "Bài 10 · Lợi ích, phụ thuộc và tác động của mạng lưới",
     "evidence": "Đừng dừng ở giá trị nhập khẩu. Một nước có thể chịu thiệt hại ngay lập tức nhưng nhanh chóng đổi nguồn cung. Nước khác có thể bị ảnh hưởng chậm hơn mà vẫn chịu chi phí chuyển đổi lớn trong nhiều năm. Quyền mặc cả tùy vào phương án thay thế của cả hai bên.",
     "reading": [
       [

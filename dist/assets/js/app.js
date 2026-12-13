@@ -26,7 +26,7 @@ QH.setBest=(n,value)=>{best[n]=Math.max(best[n]||0,value); QH.store(STORE.best,b
 QH.setDone=(n,value)=>{
   value?done.add(n):done.delete(n);
   QH.store(STORE.done,[...done]);
-  if($("#mark")) $("#mark").innerHTML=icon("check")+(value?"Đã ôn · Bỏ đánh dấu":"Đánh dấu đã ôn");
+  if($("#mark")) $("#mark").innerHTML=icon("check")+(value?"Đã đọc · Bỏ đánh dấu":"Đánh dấu đã đọc");
   if($("#cards")) drawCards();
 };
 const covers=[
@@ -49,13 +49,13 @@ function drawCards(){
  $("#toggle-list").innerHTML=icon(compact?"grid":"list");
  $("#toggle-list").title=compact?"Xem dạng lưới":"Xem dạng danh sách";
  $("#toggle-list").setAttribute("aria-label",$("#toggle-list").title);
- $("#progress").innerHTML='<span>Đã ôn <b>'+done.size+'/10</b></span><div class="segments">'+QLIST.map((_,i)=>'<i class="'+(i<done.size?"lit":"")+'"></i>').join("")+'</div>';
+ $("#progress").innerHTML='<span>Đã đọc <b>'+done.size+'/10</b></span><div class="segments">'+QLIST.map((_,i)=>'<i class="'+(i<done.size?"lit":"")+'"></i>').join("")+'</div>';
  covers.forEach(([title,sub,image],i)=>{
    const n=i+1, learned=done.has(n);
    const card=el("article","topic"+(learned?" done":""));
-   const a=el("a","",'<div class="photo"><img alt="" src="assets/img/'+image+'.jpg"></div><div class="topic-text"><span class="label">CÂU '+fmt(n)+'</span><h3>'+title+'</h3><div class="topic-desc">'+sub+'</div></div>');
+   const a=el("a","",'<div class="photo"><img alt="" src="assets/img/'+image+'.jpg"></div><div class="topic-text"><span class="label">VẤN ĐỀ '+fmt(n)+'</span><h3>'+title+'</h3><div class="topic-desc">'+sub+'</div></div>');
    a.href="#q"+n;
-   let label=(learned?"Bỏ đánh dấu":"Đánh dấu đã ôn")+" câu "+n;
+   let label=(learned?"Bỏ đánh dấu":"Đánh dấu đã đọc")+" vấn đề "+n;
    const mark=el("button","mark",icon("check"));mark.title=label;
    mark.setAttribute("aria-pressed",String(learned));mark.setAttribute("aria-label",label);
    mark.onclick=()=>{QH.setDone(n,!learned); $$(".mark")[i].focus({preventScroll:true})};
@@ -91,12 +91,12 @@ function home(){
   document.title=BASE_TITLE;
   main.innerHTML=`
    <section class="hero"><div class="shell hero-in">
-    <div class="intro"><div class="eyebrow"><span>IR.011.03</span><i></i> HỌC VIỆN NGOẠI GIAO</div>
+    <div class="intro"><div class="eyebrow"><span>1991–2026</span><i></i> QUAN HỆ QUỐC TẾ</div>
     <h1>Quan hệ giữa các nước lớn<br><em>sau Chiến tranh Lạnh</em><span class="cursor"></span></h1>
-    <div class="actions"><button class="primary" id="draw">${icon("shuffle")}Bốc câu ngẫu nhiên</button><button id="info">${icon("info")}Thông tin kỳ thi</button></div></div>
+    <div class="actions"><button class="primary" id="draw">${icon("shuffle")}Chọn ngẫu nhiên</button><button id="info">${icon("info")}Giới thiệu về website</button></div></div>
     <a class="world" href="#map" aria-label="Mở bản đồ tương tác"><canvas id="atlas" aria-hidden="true"></canvas><span>${icon("expand")}Mở bản đồ</span></a>
    </div></section>
-   <section class="shell syllabus"><div class="section-head"><h2>Câu hỏi vấn đáp</h2><div id="progress" aria-live="polite"></div><button id="toggle-list"></button></div><div id="cards"></div></section>`;
+   <section class="shell syllabus"><div class="section-head"><h2>Vấn đề tìm hiểu</h2><div id="progress" aria-live="polite"></div><button id="toggle-list"></button></div><div id="cards"></div></section>`;
   heroMap();drawCards();
   $("#toggle-list").onclick=()=>{ compact=!compact; QH.store('qhgcnl_list',compact); drawCards() };
   $("#info").onclick=examInfo;
@@ -106,11 +106,12 @@ const popup=$("#popup"), body=$("#pop-content");
 let timer;
 function modal(html){ clearInterval(timer); body.innerHTML=html; if(!popup.open)popup.showModal();popup.scrollTop=0 }
 function examInfo(){
- modal(`<div class="sec-tag">K51 · HỌC KỲ I · 2026–2027</div><h2 id="pop-title">Vấn đáp cuối kỳ</h2>
- <p>Bốc một trong mười câu và trả lời trong <b>10 phút</b>. Không sử dụng tài liệu. Điểm vấn đáp chiếm 60% điểm học phần.</p>
- <h3>Tiêu chí chấm điểm</h3>${rubric()}
- <p class="muted">Mỗi câu có bài nói mẫu 60 giây, dàn ý, phân tích, tư liệu, câu hỏi phụ và bài tự kiểm tra. Tiến độ lưu trên trình duyệt này.</p>
- <button class="primary" id="start">${icon("shuffle")} Bốc câu ngẫu nhiên</button>`);
+ modal(`<div class="sec-tag">QHGCNL</div><h2 id="pop-title">Giới thiệu về website</h2>
+ <p>Đây là website tự học độc lập về quan hệ giữa các nước lớn sau Chiến tranh Lạnh. Các nhận định và thang so sánh do người biên soạn lựa chọn. Website không đại diện cho bất kỳ cơ sở đào tạo nào.</p>
+ <p>Chọn một trong mười vấn đề để xem phân tích hoặc chuyển sang văn bản đọc thành tiếng. Bôi chọn một đoạn để tô sáng hoặc ghi chú. Dữ liệu cá nhân chỉ lưu trong trình duyệt trên trang này.</p>
+ <p>Bạn có thể luyện trình bày trong 10 phút và tự đánh giá bằng các tiêu chí gợi ý dưới đây.</p>
+ ${rubric()}<p class="muted">Nội dung chỉ mang tính chất minh họa, người tạo website không chịu trách nhiệm về nội dung</p>
+ <button class="primary" id="start">${icon("shuffle")} Chọn ngẫu nhiên</button>`);
  $("#start").onclick=()=>drawExam();
 }
 const oral = QHEXAM;
@@ -126,27 +127,27 @@ function examHistory(){
    const date=new Date(entry.at);
    const when=date.toLocaleString("vi-VN",{dateStyle:"short",timeStyle:"short"});
    const breakdown=oral.criteria.map(([name],i)=>'<li>'+esc(name)+': <b>'+scoreText(entry.values[i])+'/10</b></li>').join("");
-   return `<details class="oral-entry"><summary><span>Câu ${fmt(entry.n)} · ${esc(QDATA[entry.n].short)}</span> <b>${scoreText(oral.score(entry.values))}/10</b></summary>
+   return `<details class="oral-entry"><summary><span>Vấn đề ${fmt(entry.n)} · ${esc(QDATA[entry.n].short)}</span> <b>${scoreText(oral.score(entry.values))}/10</b></summary>
    <p class="small muted"><time datetime="${date.toISOString()}">${esc(when)}</time> · Thời gian nói: ${timeText(entry.seconds)}</p>
-   <ul>${breakdown}</ul><a class="tool" href="#q${entry.n}">Ôn lại câu ${entry.n}</a></details>`;
+   <ul>${breakdown}</ul><a class="tool" href="#q${entry.n}">Xem lại vấn đề ${entry.n}</a></details>`;
  }).join("");
  const seen=new Set(log.map(entry=>entry.n));
  const missed=QLIST.filter(({n})=>!seen.has(n)).map(({n})=>n);
- modal(`<div class="sec-tag">LUYỆN VẤN ĐÁP</div><h2 id="pop-title">Nhật ký thi thử</h2>
- <p class="muted">Tối đa 20 lượt tự chấm gần nhất, chỉ lưu trên trình duyệt này. Điểm này không phải điểm thi chính thức.</p>
- ${log.length?`<p>Đã tự chấm <b>${seen.size}/10 câu</b> trong các lượt lưu gần đây.</p>`+rows:'<p>Chưa có lượt tự chấm. Hãy thi thử một câu để bắt đầu.</p>'}
- <div class="actions"><button type="button" class="primary" id="history-start">${icon("shuffle")}${missed.length&&log.length?"Bốc câu chưa tự chấm":"Bốc câu thi thử"}</button></div>`);
+ modal(`<div class="sec-tag">LUYỆN TRÌNH BÀY</div><h2 id="pop-title">Nhật ký luyện nói</h2>
+ <p class="muted">Tối đa 20 lượt tự chấm gần nhất, chỉ lưu trên trình duyệt này. Điểm chỉ dùng để tự đánh giá.</p>
+ ${log.length?`<p>Đã tự chấm <b>${seen.size}/10 vấn đề</b> trong các lượt lưu gần đây.</p>`+rows:'<p>Chưa có lượt tự chấm. Hãy chọn một chủ đề để bắt đầu.</p>'}
+ <div class="actions"><button type="button" class="primary" id="history-start">${icon("shuffle")}${missed.length&&log.length?"Chọn chủ đề chưa tự chấm":"Chọn chủ đề"}</button></div>`);
  $("#history-start").onclick=()=>drawExam(0,log.length&&missed.length?shuffle(missed)[0]:0);
 }
 function drawExam(prev, chosen){
  const n=chosen||shuffle(QLIST.filter(q=>q.n!==prev))[0].n, q=QDATA[n], f=shuffle(q.follow)[0];
- modal(`<div class="sec-tag">THI THỬ · CÂU ${fmt(n)}</div><h2 id="pop-title">${q.title}</h2>
- <p class="muted">Trả lời thành tiếng. Mở câu hỏi phụ khi đã trình bày xong ý chính; đáp án chỉ hiện sau khi kết thúc.</p>
+ modal(`<div class="sec-tag">LUYỆN NÓI · VẤN ĐỀ ${fmt(n)}</div><h2 id="pop-title">${q.title}</h2>
+ <p class="muted">Trả lời thành tiếng. Mở vấn đề mở rộng khi đã trình bày xong ý chính. Gợi ý chỉ hiện sau khi kết thúc.</p>
  <div class="actions"><b id="timer" role="timer" aria-label="Thời gian còn lại">10:00</b>
  <button type="button" class="primary" id="tick">Bắt đầu</button><button type="button" id="finish-exam" disabled>Kết thúc lượt</button>
- <button type="button" id="again">${icon("shuffle")}Bốc lại</button></div>
+ <button type="button" id="again">${icon("shuffle")}Đổi chủ đề</button></div>
  <p id="exam-status" class="small muted" role="status"></p>
- <details><summary>Câu hỏi phụ</summary><p>${f.q}</p></details>
+ <details><summary>Vấn đề mở rộng</summary><p>${f.q}</p></details>
  <div id="exam-review" hidden></div>`);
  const clock=oral.clock();
  const tick=$("#tick"), finish=$("#finish-exam"), again=$("#again"), status=$("#exam-status"), display=$("#timer"), review=$("#exam-review");
@@ -164,17 +165,17 @@ function drawExam(prev, chosen){
    tick.disabled=true;
    finish.disabled=true;
    status.textContent=expired?"Hết giờ. Bạn có thể đối chiếu và tự chấm.":"Đã kết thúc. Bạn có thể đối chiếu và tự chấm.";
-   review.innerHTML=`<details><summary>Đối chiếu đáp án câu chính</summary><p>${q.tldr}</p>${outline(q.outline).outerHTML}</details>${reviewNote(q)}
-   <details><summary>Gợi ý trả lời câu hỏi phụ</summary><p>${f.a}</p></details>
+   review.innerHTML=`<details><summary>Đối chiếu ý chính</summary><p>${q.tldr}</p>${outline(q.outline).outerHTML}</details>${reviewNote(q)}
+   <details><summary>Gợi ý trả lời vấn đề mở rộng</summary><p>${f.a}</p></details>
    <form id="oral-score" class="oral-score">
-    <fieldset><legend>Tự chấm theo thang điểm vấn đáp</legend>
+    <fieldset><legend>Tự chấm theo tiêu chí gợi ý</legend>
     <p class="small muted">Chọn từ 0 đến 10 cho từng tiêu chí. Điểm tổng tính theo trọng số 40% · 30% · 20% · 10%.</p>
     ${oral.criteria.map(([name,weight,hint],i)=>`<div class="oral-criterion"><label for="oral-criterion-${i}"><b>${esc(name)} · ${weight}%</b><span id="oral-hint-${i}" class="small muted">${esc(hint)}</span></label>
       <select required id="oral-criterion-${i}" name="c${i}" aria-describedby="oral-hint-${i}"><option value="">Chọn điểm</option>${Array.from({length:11},(_,j)=>`<option value="${j}">${j}/10</option>`).join("")}</select></div>`).join("")}
     </fieldset>
-    <div class="actions"><button type="submit" class="primary">Lưu điểm tự chấm</button><button type="button" id="review-history">Nhật ký thi thử</button></div>
+    <div class="actions"><button type="submit" class="primary">Lưu điểm tự chấm</button><button type="button" id="review-history">Nhật ký luyện nói</button></div>
     <p id="oral-result" role="status"></p>
-   </form><a class="tool" href="#q${n}">Ôn chi tiết câu ${n}</a>`;
+   </form><a class="tool" href="#q${n}">Tìm hiểu vấn đề ${n}</a>`;
    review.hidden=false;
    $("#review-history").onclick=examHistory;
    const form=$("#oral-score");
@@ -214,27 +215,28 @@ function drawExam(prev, chosen){
  };
  finish.onclick=()=>showReview();
  again.onclick=()=>{
-   if(started&&!ended&&!window.confirm("Bỏ lượt đang làm và bốc câu khác?"))return;
+   if(started&&!ended&&!window.confirm("Bỏ lượt đang làm và chọn chủ đề khác?"))return;
    drawExam(n);
  };
 }
 popup.addEventListener("close",()=>clearInterval(timer));
 function sources(){
- modal(`<div class="sec-tag">IR.011.03</div><h2 id="pop-title">Nguồn tư liệu</h2>
- <p>Đề cương học phần, đề vấn đáp và bảng tiêu chí chấm K51, học kỳ I năm học 2026–2027. Bài giảng 1, 4, 7, 8, 10, 11, 12 và bài tổng hợp của Học viện Ngoại giao.</p>
+ modal(`<div class="sec-tag">THƯ MỤC</div><h2 id="pop-title">Nguồn tư liệu</h2>
+ <p>Nội dung chỉ mang tính chất minh họa, người tạo website không chịu trách nhiệm về nội dung</p>
  <p>Lê Thị Ngọc Hân (chủ biên, 2022), <i>Quan hệ giữa các nước lớn sau Chiến tranh Lạnh</i>, NXB Thế giới.</p>
  <p>Bản đồ chấm dùng dữ liệu Natural Earth 1:110m qua World Atlas. Vị trí hiển thị ở mức khái quát và không xác định chủ quyền. Thang so sánh quan hệ là nhận định để thảo luận.</p>
- <p><a href="https://www.consilium.europa.eu/en/council-eu/how-does-the-council-vote/unanimity/" target="_blank" rel="noopener">Hội đồng EU · Các quyết định cần đồng thuận</a></p><h3>Đọc theo câu hỏi</h3>
- <p>Trong mỗi câu, mở “Điểm dễ nhầm” để xem căn cứ từ bài giảng và tài liệu đối chiếu.</p>
- <details><summary>Tài liệu học thuật theo 10 câu</summary>${QLIST.map(({n})=>'<h4>Câu '+n+' · '+esc(QDATA[n].short)+'</h4><p>'+esc(QDATA[n].review.course)+'</p>'+sourceLinks(QDATA[n].review.reading)).join('')}</details>
+ <p><a href="https://www.consilium.europa.eu/en/council-eu/how-does-the-council-vote/unanimity/" target="_blank" rel="noopener">Hội đồng EU · Các quyết định cần đồng thuận</a></p><h3>Đọc theo chủ đề</h3>
+ <p>Mở “Điểm dễ nhầm” ở mỗi vấn đề để xem phần giải thích và tài liệu đối chiếu.</p>
+ <details><summary>Tài liệu học thuật theo 10 vấn đề</summary>${QLIST.map(({n})=>'<h4>Vấn đề '+n+' · '+esc(QDATA[n].short)+'</h4>'+sourceLinks(QDATA[n].review.reading)).join('')}</details>
  <h3>Chuyên đề Mỹ và lý thuyết</h3>${sourceLinks(USA.sources)}<h3>Tài liệu về Trung Quốc</h3>${sourceLinks(CHINA.sources)}
+ <details><summary>Số liệu về 15 cặp quan hệ</summary>${PAIRS.map(p=>'<h4>'+esc(p.name)+'</h4>'+sourceLinks([PAIR_FACTS[p.id].ref,...(PAIR_FACTS[p.id].goods?[PAIR_FACTS[p.id].goods.ref]:[])])).join('')}</details>
  <h3>Ảnh tư liệu</h3><p>Ảnh từ Wikimedia Commons. Ảnh bìa đã cắt khung và phủ tông xanh. Chọn tên tác giả để xem bản gốc.</p>${Object.keys(window.CREDITS||{}).map(k=>'<div class="attribution"><img alt="" loading="lazy" src="assets/img/'+k+'">'+QH.credit(k)+'</div>').join("")}`);
 }
 function reviewNote(q){
  const r=q.review;
  return `<details class="lecture-note"><summary><span>Điểm dễ nhầm</span><strong>${esc(r.point)}</strong></summary>
- <div><p>${esc(r.evidence)}</p><p class="small muted">${esc(r.course)}</p>${sourceLinks(r.reading)}
- <a class="review-link" href="#practice-13">Ôn 10 điểm dễ nhầm →</a></div></details>`;
+ <div><p>${esc(r.evidence)}</p>${sourceLinks(r.reading)}
+ <a class="review-link" href="#practice-13">Xem 10 điểm dễ nhầm →</a></div></details>`;
 }
 function sourceLinks(sources){return '<ul>'+sources.map(([name,url])=>'<li><a href="'+url+'" target="_blank" rel="noopener">'+esc(name)+'</a></li>').join("")+'</ul>'}
 $("#source-btn").onclick=sources;
@@ -254,7 +256,7 @@ $("#source-btn").onclick=sources;
         catch (err) { w.innerHTML = "<p class='red'>[Lỗi widget " + esc(b.widget) + ": " + esc(err.message) + "]</p>"; if (window.console) console.error(err); }
       }
       else if (b.media) (mediaRoot || root).appendChild(QH.mediaGrid(b.media));
-      else if (b.china) root.appendChild(QH.chinaBox(b.china));
+      else if (b.china) root.appendChild(QH.chinaBox(b.china+QH.chinaEvidence(QLIST.find(({n})=>QDATA[n]===qd).n)));
     });
   }
   function outline(items) {
@@ -274,9 +276,9 @@ $("#source-btn").onclick=sources;
     var S = { deck: shuffle(pool), i: 0, right: 0, lives: opts.nolives ? Infinity : 3, streak: 0 };
     var shell = el("div", "quiz-shell" + (opts.inline ? " inline" : ""));
     shell.innerHTML =
-      '<div class="quiz-head"><div class="quiz-stat">' + (opts.inline ? "" : 'ĐIỂM <b data-s="score">0</b> · CHUỖI <b data-s="streak">0</b> · <span class="lives" data-s="lives"></span> · ') + 'CÂU <b data-s="idx">1</b>/<b data-s="total">' + S.deck.length + "</b></div></div>" +
+      '<div class="quiz-head"><div class="quiz-stat">' + (opts.inline ? "" : 'ĐIỂM <b data-s="score">0</b> · CHUỖI <b data-s="streak">0</b> · <span class="lives" data-s="lives"></span> · ') + 'MỤC <b data-s="idx">1</b>/<b data-s="total">' + S.deck.length + "</b></div></div>" +
       '<div class="quiz-q" data-s="q"></div><div class="answers" data-s="a"></div><div class="quiz-msg" role="status" data-s="msg"></div>' +
-      '<button class="quiz-next" data-s="next">Câu tiếp theo</button><div class="quiz-complete" data-s="done"></div>';
+      '<button class="quiz-next" data-s="next">Tiếp theo</button><div class="quiz-complete" data-s="done"></div>';
     root.appendChild(shell);
     function g(k) { return $('[data-s="' + k + '"]', shell); }
     function stats() {
@@ -288,7 +290,7 @@ $("#source-btn").onclick=sources;
     function show() {
       if (S.i >= S.deck.length || S.lives <= 0) return finish();
       var q = S.deck[S.i], locked = false;
-      g("q").innerHTML = '<span class="cat">[ CÂU ' + q.n + " ]</span>" + q.t;
+      g("q").innerHTML = '<span class="cat">[ VẤN ĐỀ ' + q.n + " ]</span>" + q.t;
       g("msg").textContent = ""; g("msg").className = "quiz-msg"; g("next").style.display = "none";
       g("a").innerHTML = "";
       shuffle(q.a.map(function (t, j) { return { t: t, ok: j === 0 }; })).forEach(function (o) {
@@ -299,7 +301,7 @@ $("#source-btn").onclick=sources;
           if (o.ok) { S.right++; S.streak++; g("msg").innerHTML = "Đúng — <span class='muted'>" + q.why + "</span>"; g("msg").classList.add("granted"); }
           else { b.classList.remove("right"); b.classList.add("wrong"); S.streak = 0; S.lives--; g("msg").innerHTML = "Chưa đúng — <span class='muted'>" + q.why + "</span>"; g("msg").classList.add("denied"); }
           $$(".ans", g("a")).forEach(function (x) { if (!x.classList.contains("right") && !x.classList.contains("wrong")) x.classList.add("dim"); });
-          stats(); g("next").style.display = "inline-block"; g("next").textContent=S.i+1>=S.deck.length||S.lives<=0?"Xem kết quả":"Câu tiếp theo"; g("next").focus({preventScroll:true});
+          stats(); g("next").style.display = "inline-block"; g("next").textContent=S.i+1>=S.deck.length||S.lives<=0?"Xem kết quả":"Tiếp theo"; g("next").focus({preventScroll:true});
         });
         g("a").appendChild(b);
       });
@@ -321,17 +323,25 @@ $("#source-btn").onclick=sources;
   }
 
 
+function reading(n){
+ const title=QDATA[n].title;
+ document.title="Văn bản · "+QDATA[n].short+" | QHGCNL";
+ main.innerHTML=`<div class="read-controls"><a class="tool" href="#q${n}">Xem bản tương tác</a></div>`;
+ const article=el("article","speech");
+ article.append(el("h1","",esc(title)),...READINGS[n].map(text=>el("p","",esc(text))));
+ main.append(article);
+}
 function question(n){
  const qd=QDATA[n];
- document.title="Câu "+n+" · "+qd.short+" | QHGCNL";
+ document.title="Vấn đề "+n+" · "+qd.short+" | QHGCNL";
  const box=main;
- box.innerHTML=`<div class="sec-tag"><a href="#home">ÔN TẬP</a> &nbsp; / &nbsp; CÂU ${fmt(n)} / 10</div>
- <h1>${qd.title}</h1><p class="muted">${qd.src} · Gợi ý trình bày trong ${qd.time}</p>
- <div class="actions"><button id="mark" class="primary">${icon("check")}${done.has(n)?"Đã ôn · Bỏ đánh dấu":"Đánh dấu đã ôn"}</button><button id="print">${icon("print")}In câu này</button><button id="choose">${icon("list")}Chọn câu</button><button id="exam-this">${icon("clock")}Thi thử câu này</button></div>`;
+ box.innerHTML=`<div class="sec-tag"><a href="#home">TỔNG QUAN</a> &nbsp; / &nbsp; VẤN ĐỀ ${fmt(n)} / 10</div>
+ <h1>${qd.title}</h1><p class="muted">${qd.short}</p>
+ <div class="actions"><a class="primary" href="#q${n}-read">${icon("book")}Chỉ văn bản</a><button id="mark">${icon("check")}${done.has(n)?"Đã đọc · Bỏ đánh dấu":"Đánh dấu đã đọc"}</button><button id="print">${icon("print")}In</button><button id="choose">${icon("list")}Chọn vấn đề</button><button id="exam-this">${icon("clock")}Luyện nói</button></div>`;
  $("#mark").onclick=()=>QH.setDone(n,!done.has(n));
  $("#print").onclick=()=>window.print();
  $("#exam-this").onclick=()=>drawExam(0,n);
- $("#choose").onclick=()=>{modal('<h2 id="pop-title">Câu hỏi vấn đáp</h2>'+covers.map(([title],i)=>'<a class="hit" href="#q'+(i+1)+'"><b>'+fmt(i+1)+'</b> '+title+'</a>').join(''))};
+ $("#choose").onclick=()=>{modal('<h2 id="pop-title">Vấn đề tìm hiểu</h2>'+covers.map(([title],i)=>'<a class="hit" href="#q'+(i+1)+'"><b>'+fmt(i+1)+'</b> '+title+'</a>').join(''))};
     var sub = el("nav", "q-subnav");
     [["q-quick", "Trả lời nhanh"], ["q-outline", "Dàn ý"], ["q-analysis", "Phân tích"], ["q-media", "Tư liệu"], ["q-follow", "Hỏi thêm"], ["q-check", "Tự kiểm tra"]].forEach(function (s) {
       var a = el("a", "", s[1]); a.href = "#q" + n + "-" + s[0]; sub.appendChild(a);
@@ -340,14 +350,14 @@ function question(n){
 
     var quick = el("div", "panel bright"); quick.id = "q-quick";
     quick.appendChild(el("div", "panel-title", "TRẢ LỜI TRONG 60 GIÂY"));
-    quick.appendChild(el("div", "tldr", qd.tldr));
+    quick.appendChild(el("div", "tldr", qd.tldr+QH.cite(qd.review.reading,"Tài liệu lý thuyết")));
     var kw = el("div", "tagrow");
     qd.keywords.forEach(function (k) { kw.appendChild(el("span", "chip", k)); });
     quick.appendChild(kw);
     box.appendChild(quick);
     box.insertAdjacentHTML("beforeend",reviewNote(qd));
     const example = el("aside","us-example");
-    example.append(el("a","","Chuyên đề Mỹ  ↗"),el("h3","",qd.us.topic),el("p","",qd.us.text),
+    example.append(el("a","","Chuyên đề Mỹ  ↗"),el("h3","",qd.us.topic),el("p","",qd.us.text+QH.cite(qd.us.refs.map(k=>USA.refs[k]))),
         el("details","", "<summary>Chứng cứ và giới hạn</summary><p>"+qd.us.limit+"</p>"+sourceLinks(qd.us.refs.map(k=>USA.refs[k]))));
     example.firstChild.href="#us";
     box.append(example);
@@ -367,33 +377,33 @@ function question(n){
     if (med.children.length > 1) box.appendChild(med);
 
     var fo = el("div"); fo.id = "q-follow";
-    fo.appendChild(el("h2", "block", "GIẢNG VIÊN CÓ THỂ HỎI THÊM"));
+    fo.appendChild(el("h2", "block", "VẤN ĐỀ MỞ RỘNG"));
     fo.appendChild(QH.accordion(qd.follow.map(function (f) { return { tag: "?", t: f.q, build: function (b) { b.appendChild(el("p", "small", f.a)); } }; }), false));
-    fo.appendChild(QH.callout("<b>Mẹo trình bày:</b> " + qd.tip, true));
+    fo.appendChild(QH.callout("<b>Bí quyết trình bày về chủ đề</b><br>" + qd.tip, true));
     box.appendChild(fo);
 
     var ck = el("div"); ck.id = "q-check";
-    ck.appendChild(el("h2", "block", "TỰ KIỂM TRA NHANH — 4 CÂU"));
+    ck.appendChild(el("h2", "block", "TỰ KIỂM TRA NHANH"));
     var pool = window.QUIZ.filter(function (q) { return q.n === n; });
     quizUI(ck, shuffle(pool).slice(0, 4), { inline: true, nolives: true, onFinish: function (doneBox, pct) {
       QH.setBest(n, pct);
-      var m = el("button", "mini-btn", "Đánh dấu đã ôn");
+      var m = el("button", "mini-btn", "Đánh dấu đã đọc");
       m.style.marginLeft = "10px";
       m.addEventListener("click", function () { QH.setDone(n, true); m.textContent="Đã đánh dấu"; });
       doneBox.appendChild(m);
     } });
-    var more = el("a", "small", "Luyện thêm câu " + n + "");
+    var more = el("a", "small", "Luyện thêm về vấn đề " + n + "");
     more.href = "#practice-" + n;
     var pm = el("p"); pm.appendChild(more); ck.appendChild(pm);
     box.appendChild(ck);
 
 
- box.appendChild(el("div","q-nav",'<a class="tool" href="#home">Tất cả câu hỏi</a>'+(n>1?'<a class="tool" href="#q'+(n-1)+'">Ôn câu '+(n-1)+'</a>':'')+(n<10?'<a class="tool" href="#q'+(n+1)+'">Ôn câu '+(n+1)+'</a>':'<a class="tool" href="#practice">Luyện tập</a>')));
+ box.appendChild(el("div","q-nav",'<a class="tool" href="#home">Tất cả vấn đề</a>'+(n>1?'<a class="tool" href="#q'+(n-1)+'">Vấn đề '+(n-1)+'</a>':'')+(n<10?'<a class="tool" href="#q'+(n+1)+'">Vấn đề '+(n+1)+'</a>':'<a class="tool" href="#practice">Luyện tập</a>')));
 }
 function practice(presetN){
  document.title="Luyện tập | QHGCNL";
  const box=main;
- box.innerHTML=`<div class="sec-tag">IR.011.03 &nbsp; / &nbsp; ÔN THI</div><h1>Luyện tập</h1><p>Chọn một chủ đề hoặc ôn toàn bộ ${QUIZ.length} câu trắc nghiệm và ${CARDS.length} thẻ ghi nhớ. Mỗi lượt trắc nghiệm kết thúc khi bạn trả lời hết câu hỏi hoặc sai ba lần.</p><div class="actions"><button id="exam" class="primary">${icon("clock")} Thi thử 10 phút</button><button id="exam-history">${icon("list")} Nhật ký thi thử</button></div>`;
+ box.innerHTML=`<div class="sec-tag">TỰ ĐÁNH GIÁ</div><h1>Luyện tập</h1><p>Chọn một chủ đề hoặc ôn toàn bộ ${QUIZ.length} mục trắc nghiệm và ${CARDS.length} thẻ ghi nhớ. Mỗi lượt trắc nghiệm kết thúc khi bạn hoàn thành tất cả các mục hoặc sai ba lần.</p><div class="actions"><button id="exam" class="primary">${icon("clock")} Luyện nói 10 phút</button><button id="exam-history">${icon("list")} Nhật ký luyện nói</button></div>`;
  $("#exam").onclick=()=>drawExam();
  $("#exam-history").onclick=examHistory;
     function poolFor(items,n){
@@ -403,7 +413,7 @@ function practice(presetN){
     }
     function filterChips(onPick, active) {
       var c = el("div", "chips");
-      [{ n: 0, label: "Tất cả" }, {n:13,label:"Điểm dễ nhầm"}, {n:12,label:"Hoa Kỳ"}, {n:11,label:"Trung Quốc"}].concat(window.QLIST.map(function (q) { return { n: q.n, label: "Câu " + q.n }; })).forEach(function (o) {
+      [{ n: 0, label: "Tất cả" }, {n:13,label:"Điểm dễ nhầm"}, {n:12,label:"Hoa Kỳ"}, {n:11,label:"Trung Quốc"}].concat(window.QLIST.map(function (q) { return { n: q.n, label: "Vấn đề " + q.n }; })).forEach(function (o) {
         var b = el("button", "chip click" + (o.n === active ? " on" : ""), o.label);
         b.dataset.n = o.n;
         b.addEventListener("click", function () { $$(".chip", c).forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on"); onPick(o.n); });
@@ -421,7 +431,7 @@ function practice(presetN){
 
       qHolder.innerHTML = "";
       var pool = poolFor(window.QUIZ,n);
-      quizUI(qHolder, pool, { lives: 3, onFinish: function (doneBox, pct, dead) { if (n && n<=10 && !dead) { QH.setBest(n, pct); } if (n && n<=10 && !dead) { var m = el("p", "small muted", "&#10003; Điểm tốt nhất của câu " + n + ": " + best[n] + "%. "); doneBox.appendChild(m); } } });
+      quizUI(qHolder, pool, { lives: 3, onFinish: function (doneBox, pct, dead) { if (n && n<=10 && !dead) { QH.setBest(n, pct); } if (n && n<=10 && !dead) { var m = el("p", "small muted", "&#10003; Điểm tốt nhất của vấn đề " + n + ": " + best[n] + "%. "); doneBox.appendChild(m); } } });
     }
     startQuiz(presetN);
 
@@ -453,9 +463,9 @@ function practice(presetN){
 
 function mapPage(){
  document.title="Bản đồ quan hệ | QHGCNL";
- main.innerHTML='<div class="sec-tag">ĐỊA CHÍNH TRỊ &nbsp; / &nbsp; 1991–2026</div><h1>Bản đồ quan hệ</h1><p>Chọn một chủ thể hoặc điểm nóng trên bản đồ để xem phân tích và câu hỏi liên quan.</p><div class="atlas-detail"></div>';
+ main.innerHTML='<div class="sec-tag">ĐỊA CHÍNH TRỊ &nbsp; / &nbsp; 1991–2026</div><h1>Bản đồ quan hệ</h1><p>Chọn một chủ thể hoặc điểm nóng trên bản đồ để xem phân tích và vấn đề liên quan.</p><div class="atlas-detail"></div>';
  QH.mountMap($(".atlas-detail"),{mode:"hotspots"});
- main.append(el("h2","block","15 cặp quan hệ"),el("p","muted","Chọn một cặp và giai đoạn để so sánh. Thang đo minh họa xu hướng chính. Các ví dụ bên dưới bao quát cả ba giai đoạn."));
+ main.append(el("h2","block","15 cặp quan hệ"),el("p","muted","Chọn một cặp và giai đoạn để so sánh. Thang đo thể hiện nhận định định tính. Số liệu ghi rõ năm quan sát. Hai cột ví dụ bao quát cả ba giai đoạn."));
  QH.W.pairs(main);
  main.append(el("p","muted","Nguồn bản đồ nền · Natural Earth. Các chấm minh họa vị trí địa lý ở tỷ lệ nhỏ, không thể hiện ranh giới chủ quyền."));
 }
@@ -464,7 +474,7 @@ function country(us){
  document.title=name+" | QHGCNL";
  main.innerHTML=`<div class="sec-tag">CHUYÊN ĐỀ &nbsp; / &nbsp; ${name.toUpperCase()}</div><h1>${c.title}</h1><p class="lead">${c.intro}</p><div class="actions"><a class="primary" href="#practice-${us?12:11}">Luyện tập chuyên đề</a><a class="tool" href="#q4-q-analysis">So sánh sức mạnh</a><a class="tool" href="${us?"#china":"#us"}">${us?"Chuyên đề Trung Quốc":"Chuyên đề Mỹ"}</a></div>`;
  if(us){
-   const jump=el("button","tool","Vận dụng vào 10 câu");
+   const jump=el("button","tool","Vận dụng vào 10 vấn đề");
    jump.onclick=()=>{const title=$("#applications");title.focus({preventScroll:true});title.scrollIntoView({block:"start"})};
    $(".actions",main).insertBefore(jump,$(".actions",main).children[1]);
    main.append(QH.statRow([
@@ -472,16 +482,16 @@ function country(us){
      ["954","tỷ USD","Chi quân sự · 2025"],
      ["56,77%","Tỷ trọng USD","Dự trữ ngoại hối · Q4/2025"],
      ["21%","Hình mẫu dân chủ","Trung vị 34 nước · 2024"]
-   ]),el("p","small muted","Nguồn số liệu lần lượt từ World Bank, SIPRI, IMF và Pew Research Center. Chọn Kinh tế, An ninh hoặc Giá trị để xem cách đọc từng chỉ báo."));
+   ]),el("p","small muted","Nguồn số liệu lần lượt từ World Bank, SIPRI, IMF và Pew Research Center. Chọn Kinh tế, An ninh hoặc Giá trị để xem cách đọc từng chỉ báo."+QH.cite(["gdp","sipri","dollar","pew"].map(k=>USA.refs[k]))));
    main.append(el("h2","block","Từ nguồn lực đến quyền lực"),el("p","",c.base),
      QH.tabs(c.channels.map(([label,title,body,limit,refs])=>({label,build:target=>{
-       target.append(el("h3","",title),el("p","",body),el("p","",'<b class="hl">Giới hạn</b> · '+limit),
+       target.append(el("h3","",title),el("p","",body+QH.cite(refs.map(k=>c.refs[k]))),el("p","",'<b class="hl">Giới hạn</b> · '+limit),
          el("details","references",'<summary>Nguồn đối chiếu</summary>'+sourceLinks(refs.map(k=>c.refs[k]))));
      }}))));
  }
  main.append(el("h2","block","Ba giai đoạn"),
-   el("p","small muted",'Bài 7 và 8 dùng năm 2008 làm mốc chuyển tiếp giữa hai giai đoạn. <a href="#q4">Xem cách phân kỳ ở câu 4</a>.'));
- main.append(QH.tabs(c.stages.map(([label,title,text])=>({label,build:target=>target.append(el("h3","",title),el("p","",text))}))));
+   el("p","small muted",'Ở đây, năm 2008 được dùng làm mốc chuyển tiếp giữa hai giai đoạn. <a href="#q4">Xem cách phân kỳ ở vấn đề 4</a>.'));
+ main.append(QH.tabs(c.stages.map(([label,title,text],i)=>({label,build:target=>target.append(el("h3","",title),el("p","",text+QH.stageEvidence(us,i)))}))));
  if(c.gdp?.length){
    main.append(el("h2","block","Tương quan kinh tế"),el("p","muted","GDP danh nghĩa, nghìn tỷ USD theo giá hiện hành. Chọn năm để so sánh quy mô của ba nền kinh tế."));
    const max=Math.max(...c.gdp.flatMap(row=>row.slice(1)));
@@ -500,12 +510,12 @@ function country(us){
  }
  main.append(el("h2","block","Quan hệ với năm nước lớn"),el("p","muted","Thang đo là nhận định định tính theo giai đoạn. Ví dụ ở hai cột bao quát toàn bộ thời kỳ."));
  QH.W.pairs(main,{focusPower:us?1:2});
- main.append(el("h2","block","Tình huống vấn đáp"), QH.accordion(c.cases.map(item=>({t:item.title,build:p=>{
-   p.append(el("p","",item.text),el("details","",'<summary>'+item.question+'</summary><p>'+item.answer+'</p>'));
- }})),true),el("h2","block","Tư liệu"),QH.mediaGrid(c.media),el("h2","block","Vận dụng vào 10 câu hỏi"));
+ main.append(el("h2","block","Tình huống thảo luận"), QH.accordion(c.cases.map((item,i)=>({t:item.title,build:p=>{
+   p.append(el("p","",item.text+QH.caseEvidence(us,i)),el("details","",'<summary>'+item.question+'</summary><p>'+item.answer+'</p>'));
+ }})),true),el("h2","block","Tư liệu"),QH.mediaGrid(c.media),el("h2","block","Vận dụng vào 10 vấn đề"));
  main.lastChild.id="applications";main.lastChild.tabIndex=-1;
- main.append(QH.accordion(QLIST.map(({n})=>({t:covers[n-1][0],tag:"Câu "+n,build:p=>{
-   p.append(el("p","",us?"<b>"+QDATA[n].us.topic+"</b><br>"+QDATA[n].us.text:QDATA[n].blocks.find(b=>b.china)?.china||QDATA[n].tldr),el("a","", "Ôn câu "+n));p.lastChild.href="#q"+n;
+ main.append(QH.accordion(QLIST.map(({n})=>({t:covers[n-1][0],tag:"Vấn đề "+n,build:p=>{
+   p.append(el("p","",us?"<b>"+QDATA[n].us.topic+"</b><br>"+QDATA[n].us.text+QH.cite(QDATA[n].us.refs.map(k=>USA.refs[k])):(QDATA[n].blocks.find(b=>b.china)?.china||QDATA[n].tldr)+QH.chinaEvidence(n)),el("a","", "Vấn đề "+n));p.lastChild.href="#q"+n;
    if(us) p.insertAdjacentHTML("beforeend",reviewNote(QDATA[n]));
  }}))));
  main.append(el("h2","block","Đọc thêm"),el("div","references",sourceLinks(c.sources)));
@@ -520,12 +530,12 @@ function plain(o){
 let index;
 function search(){
  if(!index)index=[
-   ...QLIST.map(({n})=>["q"+n,"Câu "+n+" · "+covers[n-1][0],plain(QDATA[n])]),
+   ...QLIST.map(({n})=>["q"+n,"Vấn đề "+n+" · "+covers[n-1][0],plain([QDATA[n],READINGS[n]])]),
    ["us","Chuyên đề Mỹ · Hoa Kỳ",plain([USA.title,USA.intro,USA.base,USA.channels,USA.stages,USA.cases])],
    ["china","Chuyên đề Trung Quốc",plain([CHINA.title,CHINA.intro,CHINA.cases,CHINA.stages])],
-   ["map","Bản đồ và 15 cặp quan hệ",plain([MAPPOWERS,MAPHOTSPOTS,PAIRS])],
-   ["practice-13","Ôn 10 điểm dễ nhầm","Bài giảng và tài liệu đối chiếu · Trắc nghiệm và thẻ ghi nhớ"],
-   ["practice","Luyện tập","Trắc nghiệm · Thẻ ghi nhớ · Thi thử · Nhật ký thi thử · Tự chấm vấn đáp"]
+   ["map","Bản đồ và 15 cặp quan hệ",plain([MAPPOWERS,MAPHOTSPOTS,PAIRS,PAIR_FACTS])],
+   ["practice-13","Xem 10 điểm dễ nhầm","Tài liệu đối chiếu · Trắc nghiệm và thẻ ghi nhớ"],
+   ["practice","Luyện tập","Trắc nghiệm · Thẻ ghi nhớ · Luyện nói · Nhật ký luyện nói · Tự đánh giá"]
  ];
  const q=norm(input.value.trim());
  results.replaceChildren();
@@ -542,20 +552,21 @@ function search(){
 }
 $("#open-search").onclick=()=>{input.value="";search();finder.showModal();input.focus()};
 input.oninput=search;input.onkeydown=e=>{if(e.key==="Enter")$(".hit",results)?.click()};
-document.addEventListener("keydown",e=>{if(e.key==="/"&&!$("dialog[open]")&&!e.metaKey&&!e.ctrlKey){e.preventDefault();$("#open-search").click()}});
+document.addEventListener("keydown",e=>{if(!e.target.matches("input,textarea,[contenteditable]")&&e.key==="/"&&!$("dialog[open]")&&!e.metaKey&&!e.ctrlKey){e.preventDefault();$("#open-search").click()}});
 $$("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target.closest("a,[data-close]")||e.target===d&&(e.clientX<d.getBoundingClientRect().left || e.clientX>d.getBoundingClientRect().right || e.clientY<d.getBoundingClientRect().top || e.clientY>d.getBoundingClientRect().bottom))d.close()}));
 let current="";
 function route(){
  const hash=location.hash.slice(1);
- const q=/^q(10|[1-9])(?:-(q-[a-z]+))?$/.exec(hash), pr=/^practice(?:-(13|12|11|10|[1-9]))?$/.exec(hash);
- const page=q?"question":pr?"practice":["us","china","map"].includes(hash)?hash:"home";
+ const q=/^q(10|[1-9])(?:-(q-[a-z]+|read))?$/.exec(hash), pr=/^practice(?:-(13|12|11|10|[1-9]))?$/.exec(hash);
+ const page=q?(q[2]==="read"?"reading":"question"):pr?"practice":["us","china","map"].includes(hash)?hash:"home";
  const n=Number(q?.[1]||pr?.[1]||0), key=page+n;
  $$("dialog[open]").forEach(d=>d.close());
  if(current!==key){
    main.replaceChildren();QH.pauseMaps(); main.className=page==="home"?"":"study shell "+page;
-   ({home,question,practice,map:mapPage,china:()=>country(false),us:()=>country(true)})[page](n);
+   ({home,question,reading,practice,map:mapPage,china:()=>country(false),us:()=>country(true)})[page](n);
+   QH.mountReader(main,page,n);
    current=key;
-   $$(".main-nav a").forEach(a=>{if(a.hash==="#"+(q?"home":page==="china"?"us":page))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+   $$(".main-nav a").forEach(a=>{if(a.hash==="#"+(q?"home":page))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
    main.focus({preventScroll:true});
  }
  if(q?.[2]&&document.getElementById(q[2]))document.getElementById(q[2]).scrollIntoView({block:"start"});

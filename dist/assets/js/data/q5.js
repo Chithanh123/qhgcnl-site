@@ -334,6 +334,18 @@ window.QDATA[5] = {
       [
         "Farrell và Newman · Sự phụ thuộc trong các mạng lưới",
         "https://mitpress.mit.edu/new-research-published-in-international-security-illuminates-how-economic-interdependence-is-weaponized-in-the-globalized-economy/"
+      ],
+      [
+        "Trung Quốc · Quan hệ giữa hai thị trường trong chiến lược tuần hoàn kép",
+        "https://english.scio.gov.cn/m/topnews/2020-11/13/content_76906525.htm"
+      ],
+      [
+        "Bộ Thương mại Mỹ · Hỗ trợ đầu tư sản xuất bán dẫn",
+        "https://www.commerce.gov/sites/default/files/2023-07/Commerce-at-a-Glance.pdf#page=3"
+      ],
+      [
+        "Hà Lan · Kiểm soát xuất khẩu thiết bị sản xuất bán dẫn năm 2023",
+        "https://www.government.nl/binaries/government/documenten/reports/2024/11/22/dutch-export-policy-on-strategic-goods-in-2023/dutch-export-control-policy-on-strategic-goods-in-2023.pdf#page=29"
       ]
     ]
   }

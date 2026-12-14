@@ -379,6 +379,26 @@ window.QDATA[8] = {
       [
         "Julia Morse và Robert Keohane · Contested Multilateralism",
         "https://link.springer.com/article/10.1007/s11558-014-9188-2"
+      ],
+      [
+        "Bộ Quốc phòng Nhật Bản · Thông báo về vụ việc ngày 6/12/2025",
+        "https://www.mod.go.jp/en/article/2025/12/90c1af84b1ccce0dc35f51c768601d6921647ce5.html"
+      ],
+      [
+        "Bộ Ngoại giao Trung Quốc · Phản hồi ngày 7/12/2025",
+        "https://www.mfa.gov.cn/eng/xw/fyrbt/202512/t20251207_11768175.html"
+      ],
+      [
+        "Mỹ · An ninh kinh tế trong chiến lược năm 2017",
+        "https://trumpwhitehouse.archives.gov/wp-content/uploads/2017/12/NSS-Final-12-18-2017-0905.pdf#page=27"
+      ],
+      [
+        "Trung Quốc · Cuộc gặp Woodside năm 2023",
+        "https://www.fmprc.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202311/t20231116_11181442.html"
+      ],
+      [
+        "Nhà Trắng · Cuộc gặp Busan ngày 30/10/2025",
+        "https://www.whitehouse.gov/gallery/president-donald-trump-participates-in-a-bilateral-meeting-with-chinese-president-xi-jinping/"
       ]
     ]
   }

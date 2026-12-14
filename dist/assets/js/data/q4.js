@@ -615,6 +615,34 @@ window.QDATA[4] = {
       [
         "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation",
         "https://www.pearson.com/en-us/subject-catalog/p/understanding-global-conflict-and-cooperation-an-introduction-to-theory-and-history/P200000003002/9780135571439"
+      ],
+      [
+        "Bộ Ngoại giao Mỹ · Cam kết răn đe mở rộng với Nhật Bản",
+        "https://2021-2025.state.gov/government-of-the-united-states-of-america-government-of-japan-guidelines-for-extended-deterrence"
+      ],
+      [
+        "Christopher Layne · Tranh luận về trật tự đơn cực, 1993",
+        "https://users.metu.edu.tr/utuba/Layne.pdf#page=2"
+      ],
+      [
+        "Mỹ · Chiến lược An ninh quốc gia 2017",
+        "https://trumpwhitehouse.archives.gov/wp-content/uploads/2017/12/NSS-Final-12-18-2017-0905.pdf#page=27"
+      ],
+      [
+        "Ngân hàng Thế giới · GDP của Mỹ",
+        "https://data.worldbank.org/country/united-states"
+      ],
+      [
+        "Ngân hàng Thế giới · GDP của Trung Quốc",
+        "https://data.worldbank.org/country/china"
+      ],
+      [
+        "Ngân hàng Thế giới · So sánh sức mua tương đương năm 2021",
+        "https://thedocs.worldbank.org/en/doc/0274411350395ce53ccd3e91a431e924-0050022024/original/FINAL-ICP-2021-Global-and-regional-highlights.pdf#page=2"
+      ],
+      [
+        "Graham Allison · Cạnh tranh giữa cường quốc đang lên và cường quốc giữ ưu thế",
+        "https://www.belfercenter.org/publication/destined-war-can-america-and-china-escape-thucydidess-trap"
       ]
     ]
   }

@@ -356,6 +356,18 @@ window.QDATA[2] = {
       [
         "Brantly Womack · Quan hệ bất đối xứng",
         "https://www.cambridge.org/core/books/abs/asymmetry-and-international-relationships/basic-structure-of-asymmetric-relationships/D037FE4336CD545EE79D9D8F71D391B7"
+      ],
+      [
+        "Christopher Layne · Triển vọng xuất hiện các cường quốc mới, 1993",
+        "https://users.metu.edu.tr/utuba/Layne.pdf#page=2"
+      ],
+      [
+        "Ngân hàng Thế giới · GDP của Mỹ theo giá hiện hành",
+        "https://data.worldbank.org/country/united-states"
+      ],
+      [
+        "IMF · Cơ cấu dự trữ ngoại hối quý IV/2025, công bố tháng 3/2026",
+        "https://data.imf.org/news/imf%20data%20brief%20march%2027"
       ]
     ]
   }

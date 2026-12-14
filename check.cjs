@@ -88,12 +88,28 @@ for (const [type,key] of media) {
 for(const k of fs.readdirSync(join(base,"assets/img")))assert(CREDITS[k]?.author&&CREDITS[k].url,k);
 assert(CHINA.gdp.length===35&&CHINA.sources.every(s=>s[1].startsWith("https://")));
 const {READINGS,PAIR_FACTS,DOCUMENTS}=ctx.window;
+// Check key examples as well as length so an expanded answer cannot silently lose them.
+const readingTopics=[
+  [],
+  ["tư duy bá quyền","Hedley Bull","Robert Gilpin","Brand Finance"],
+  ["cường quốc lĩnh vực","Brantly Womack","Christopher Layne"],
+  ["phần dư sức mạnh","What Does China Want?","chính trị nội bộ"],
+  ["sức mua tương đương","bẫy Thucydides","năm 2008"],
+  ["tuần hoàn kép","độ nhạy","Hà Lan"],
+  ["Nhân tố thứ sáu","liên kết vấn đề","Sunnylands"],
+  ["Điều 232","Điều 301","128 dòng","106 mặt hàng","818 dòng","đậu tương"],
+  ["nghịch lý ổn định","Galwan","Busan"],
+  ["lưỡng nan liên minh","chưa hình thành liên minh phòng thủ chính thức mới","AUKUS"],
+  ["Oslo","Ottawa","Nghị quyết 1718","Kazan","hạn ngạch"],
+];
 for(const {n} of QLIST){
   assert(QDATA[n].prompt.startsWith(n <= 2 ? "Trình bày " : "Trình bày và phân tích ") && QDATA[n].prompt!==QDATA[n].title);
   assert(READINGS[n].length>=9 && READINGS[n].every(x=>typeof x==='string' && !x.includes('<')));
   const answer=READINGS[n].join(' ');
   const minimum=[0,689,890,795,921,625,1018,859,697,694,840];
   assert(answer.split(/\s+/).length>=minimum[n],"Incomplete spoken answer "+n);
+  for(const topic of readingTopics[n]) assert(answer.includes(topic),"Missing from reading "+n+" — "+topic);
+  assert(!/phụ thuộc lẫn nhau|xâm lược toàn diện|Câu \d+:/i.test(answer));
   assert(!answer.includes("undefined"));
 }
 for(const {id} of PAIRS){

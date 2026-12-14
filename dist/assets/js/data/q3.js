@@ -347,6 +347,18 @@ window.QDATA[3] = {
       [
         "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation",
         "https://www.pearson.com/en-us/subject-catalog/p/understanding-global-conflict-and-cooperation-an-introduction-to-theory-and-history/P200000003002/9780135571439"
+      ],
+      [
+        "Kevin Rudd · Mười vòng tròn lợi ích của Trung Quốc, 2022",
+        "https://www.prcleader.org/post/clm-insights-interview-with-kevin-rudd"
+      ],
+      [
+        "Kang, Wong và Chan · What Does China Want?, 2025",
+        "https://www.belfercenter.org/research-analysis/what-does-china-want"
+      ],
+      [
+        "John Mearsheimer · Cạnh tranh an ninh tại châu Á",
+        "https://www.mearsheimer.com/wp-content/uploads/2019/07/ChinaRival.pdf#page=1"
       ]
     ]
   }

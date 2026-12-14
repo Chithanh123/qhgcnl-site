@@ -391,6 +391,42 @@ window.QDATA[7] = {
       [
         "Robert Keohane và Joseph Nye · Power and Interdependence",
         "https://books.google.com/books/about/Power_and_interdependence.html?hl=en&id=WQa5AAAAIAAJ"
+      ],
+      [
+        "Mỹ · Bản ghi nhớ ngày 22/3/2018",
+        "https://trumpwhitehouse.archives.gov/presidential-actions/presidential-memorandum-actions-united-states-related-section-301-investigation/"
+      ],
+      [
+        "Bộ Thương mại Trung Quốc · Họp báo ngày 29/3/2018",
+        "https://english.mofcom.gov.cn/PressConferenceinYears/2018/art/2018/art_119d478b0a4844798afcdcaa5e36810e.html"
+      ],
+      [
+        "Bộ Nông nghiệp Mỹ · Phản ứng ngày 2/4 về thép và nhôm",
+        "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=China+Imposes+Additional+Tariffs+on+Selected+U.S.-Origin+Products_Beijing_China+-+Peoples+Republic+of_4-2-2018#page=2"
+      ],
+      [
+        "WTO · Hồ sơ DS558 về 128 dòng hàng",
+        "https://www.wto.org/english/tratop_e/dispu_e/558r_a_e.pdf#page=35"
+      ],
+      [
+        "USTR · Danh mục đề xuất ngày 3/4 và các đợt áp thuế",
+        "https://ustr.gov/about-us/policy-offices/press-office/fact-sheets/2018/june/section-301-product-list-fact-sheet"
+      ],
+      [
+        "Trung Quốc · Phương án ngày 4/4 với 106 mặt hàng",
+        "https://english.www.gov.cn/state_council/ministries/2018/04/04/content_281476101320014.htm"
+      ],
+      [
+        "Mỹ · Đề nghị xem xét bổ sung ngày 5/4",
+        "https://trumpwhitehouse.archives.gov/briefings-statements/statement-president-donald-j-trump-additional-proposed-section-301-remedies/"
+      ],
+      [
+        "USTR · Đợt áp thuế thứ hai từ ngày 23/8",
+        "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/august/ustr-finalizes-second-tranche"
+      ],
+      [
+        "USTR · Hai đợt thuế đáp lại của Trung Quốc",
+        "https://ustr.gov/sites/default/files/2018-USTR-Report-to-Congress-on-China%27s-WTO-Compliance.pdf#page=62"
       ]
     ]
   }

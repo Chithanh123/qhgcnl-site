@@ -401,6 +401,50 @@ window.QDATA[10] = {
       [
         "Julia Morse và Robert Keohane · Contested Multilateralism",
         "https://link.springer.com/article/10.1007/s11558-014-9188-2"
+      ],
+      [
+        "Đàm phán sáu bên · Tuyên bố chung ngày 19/9/2005",
+        "https://2001-2009.state.gov/r/pa/prs/ps/2005/53490.htm"
+      ],
+      [
+        "Hội đồng Bảo an · Nghị quyết 1718 năm 2006",
+        "https://documents.un.org/doc/undoc/gen/n06/572/07/pdf/n0657207.pdf#page=2"
+      ],
+      [
+        "Liên Hợp Quốc · Biểu quyết về Gaza ngày 8/12/2023",
+        "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-resolution-demanding-immediate-humanitarian-ceasefire-in-gaza-on-account-of-veto-by-united-states-un-press-release"
+      ],
+      [
+        "Liên Hợp Quốc · Tiến trình Oslo và Ottawa năm 1997",
+        "https://legal.un.org/avl/pdf/ha/cpusptam/cpusptam_ph_e.pdf#page=2"
+      ],
+      [
+        "Liên Hợp Quốc · Vai trò của Hội đồng Bảo an trong gìn giữ hòa bình",
+        "https://peacekeeping.un.org/en/role-of-the-security-council"
+      ],
+      [
+        "Chính phủ Anh · Hội nghị G20 tại Luân Đôn năm 2009",
+        "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/229029/7656.pdf#page=28"
+      ],
+      [
+        "IMF · Cải cách hạn ngạch năm 2016",
+        "https://www.imf.org/external/pubs/ft/ar/2016/eng/pdf/ar16_eng.pdf#page=11"
+      ],
+      [
+        "USTR · Quan điểm của Mỹ về Cơ quan Phúc thẩm WTO",
+        "https://ustr.gov/sites/default/files/files/Press/Releases/2026/2026%20Trade%20Policy%20Agenda%202025%20Annual%20Report.pdf#page=118"
+      ],
+      [
+        "Ngân hàng Thế giới · Đồng tài trợ cùng AIIB",
+        "https://documents.worldbank.org/curated/en/902781575573489712/pdf/China-Country-Partnership-Framework-for-the-Period-FY2020-2025.pdf#page=74"
+      ],
+      [
+        "BRICS · Tuyên bố Kazan năm 2024 về hợp tác thanh toán",
+        "https://brics.br/pt-br/documentos/acervo-de-presidencias-anteriores/leaders-declarations/2024-xvi-brics-summit-kazan-declaration.pdf/%40%40download/file#page=17"
+      ],
+      [
+        "ASEAN · Thỏa thuận về chuỗi cung ứng trong IPEF",
+        "https://asean.org/wp-content/uploads/2025/10/AIR2025_rev17-Okt.pdf#page=216"
       ]
     ]
   }

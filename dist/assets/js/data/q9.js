@@ -401,12 +401,28 @@ window.QDATA[9] = {
     "evidence": "Hãy chỉ ra hành vi điều chỉnh. Nếu hai bên tự theo đuổi mục tiêu mà vẫn thuận lợi cho nhau, đó có thể là hài hòa. Hợp tác thể hiện ở việc các bên phối hợp để xử lý sự khác biệt. Kiềm chế mô tả lựa chọn của một bên, còn hợp tác và xung đột mô tả quan hệ giữa các bên.",
     "reading": [
       [
+        "Báo cáo chính trị tại Đại hội XII · Điều chỉnh chiến lược và tập hợp lực lượng",
+        "https://daihoidangtoanquoc.vn/bao-cao-chinh-tri-cua-ban-chap-hanh-trung-uong-dang-khoa-xi-tai-dai-hoi-dai-bieu-toan-quoc-lan-thu-xii-cua-dang-post1582.html"
+      ],
+      [
+        "Báo cáo chính trị tại Đại hội XIII · Cục diện đa cực, đa trung tâm",
+        "https://daihoidangtoanquoc.vn/bao-cao-chinh-tri-cua-ban-chap-hanh-trung-uong-dang-khoa-xii-tai-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiii-cua-dang-post1433.html"
+      ],
+      [
         "Robert Keohane · After Hegemony, chương 4 và 6",
         "https://www.jstor.org/stable/j.ctt7sq9s"
       ],
       [
         "Julia Morse và Robert Keohane · Contested Multilateralism",
         "https://link.springer.com/article/10.1007/s11558-014-9188-2"
+      ],
+      [
+        "Chính phủ Anh · Tuyên bố thành lập quan hệ đối tác AUKUS",
+        "https://www.gov.uk/government/news/uk-us-and-australia-launch-new-security-partnership"
+      ],
+      [
+        "ASEAN · Hợp tác qua các cơ chế do ASEAN dẫn dắt",
+        "https://asean.org/wp-content/uploads/2024/10/3-Final_ALD-on-the-AOIP-for-the-Future-Ready-ASEAN-and-ASEAN-Centered-Regional-Architecture.pdf#page=2"
       ]
     ]
   }

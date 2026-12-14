@@ -463,6 +463,26 @@ window.QDATA[1] = {
       [
         "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation",
         "https://www.pearson.com/en-us/subject-catalog/p/understanding-global-conflict-and-cooperation-an-introduction-to-theory-and-history/P200000003002/9780135571439"
+      ],
+      [
+        "Robert Gilpin · Chi phí và lợi ích của việc thay đổi trật tự",
+        "https://www.cambridge.org/core/books/abs/war-and-change-in-world-politics/stability-and-change/D2DE7E5C971B9806493A666D2E25A350"
+      ],
+      [
+        "Liên Hợp Quốc · Dân số thế giới năm 2024",
+        "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_wpp_2024_advance_unedited_0.pdf#page=52"
+      ],
+      [
+        "EIA · Sản lượng dầu thô năm 2025",
+        "https://www.eia.gov/TODAYinEnergy/detail.php?id=67844"
+      ],
+      [
+        "Ngân hàng Thế giới · Hội nghị Bretton Woods",
+        "https://www.worldbank.org/en/archive/history/exhibits/Bretton-Woods-and-the-Birth-of-the-World-Bank"
+      ],
+      [
+        "Brand Finance · Chỉ số sức mạnh mềm năm 2025",
+        "https://brandfinance.com/press-releases/brand-finance-global-soft-power-index-2025-china-overtakes-uk-for-the-first-time-us-remains-top-ranked-nation-brand"
       ]
     ]
   }

@@ -633,6 +633,18 @@ window.QDATA[6] = {
       [
         "Robert Keohane và Joseph Nye · Power and Interdependence",
         "https://books.google.com/books/about/Power_and_interdependence.html?hl=en&id=WQa5AAAAIAAJ"
+      ],
+      [
+        "Dale Copeland · Kỳ vọng về thương mại và nguy cơ xung đột",
+        "https://doi.org/10.1162/isec.20.4.5"
+      ],
+      [
+        "USTR · Thỏa thuận thương mại giai đoạn một năm 2020",
+        "https://ustr.gov/sites/default/files/files/agreements/phase%20one%20agreement/US_China_Agreement_Fact_Sheet.pdf#page=1"
+      ],
+      [
+        "Bộ Ngoại giao Trung Quốc · Kết quả cuộc gặp Woodside năm 2023",
+        "https://www.fmprc.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202311/t20231116_11181442.html"
       ]
     ]
   }

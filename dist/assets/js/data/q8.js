@@ -4,7 +4,7 @@ window.QDATA[8] = {
   "short": "Mâu thuẫn 35 năm",
   "title": "Mâu thuẫn giữa các nước lớn có đặc điểm gì trong giai đoạn 1991–2026?",
   "time": "7–9 phút",
-  "tldr": "Trong <b>35 năm 1991–2026</b>, sáu chủ thể được xét chưa trải qua chiến tranh trực tiếp quy mô lớn với nhau. Chi phí đối đầu, nguy cơ leo thang, răn đe và tuỳ thuộc lẫn nhau góp phần giải thích giới hạn đó. Mâu thuẫn vẫn biểu hiện qua sức ép kinh tế, đụng độ trực tiếp có giới hạn và cạnh tranh tại nước thứ ba. Chúng trải rộng nhiều lĩnh vực, tồn tại cả giữa đồng minh và thay đổi trọng tâm theo từng giai đoạn, từ bất đồng về cách sử dụng ưu thế tới tranh chấp vị thế, công nghệ và quy tắc.",
+  "tldr": "Trong <b>35 năm từ 1991 đến 2026</b>, giữa Mỹ, Trung Quốc, Nga, Nhật Bản, Ấn Độ và EU chưa xảy ra chiến tranh trực tiếp quy mô lớn. Răn đe, nguy cơ leo thang và chi phí gián đoạn quan hệ góp phần lý giải giới hạn đó. Mâu thuẫn vẫn có năm đặc điểm. Chúng biểu hiện trực tiếp hoặc qua vấn đề liên quan bên thứ ba, có nhiều mức độ, trải rộng trên nhiều lĩnh vực, vượt qua ranh giới đồng minh và đối tác, đồng thời thay đổi trọng tâm theo tương quan sức mạnh. Đụng độ ở Galwan năm 2020 cho thấy giới hạn của răn đe. Trong quan hệ Mỹ – Trung Quốc, cạnh tranh công nghệ đi cùng nhu cầu duy trì đối thoại để giảm nguy cơ tính toán sai.",
   "keywords": [
     "dưới ngưỡng chiến tranh",
     "chiến tranh ủy nhiệm",
@@ -15,41 +15,38 @@ window.QDATA[8] = {
   ],
   "outline": [
     [
-      "I. Làm rõ khái niệm và phạm vi",
+      "I. Phạm vi và đặc điểm bao trùm",
       [
-        "Mâu thuẫn là sự không tương thích về lợi ích hoặc mục tiêu, có thể tồn tại trước khi bộc lộ thành hành vi xung đột.",
-        "Xét sáu chủ thể trong 35 năm, từ 1991 đến 2026."
-      ]
+        "Phân biệt khác biệt lợi ích với hành động xung đột. Trong 35 năm 1991–2026, giữa năm quốc gia được xét và EU chưa có chiến tranh trực tiếp quy mô lớn.",
+        "Răn đe, chi phí leo thang và tuỳ thuộc lẫn nhau góp phần hạn chế đối đầu. Nghịch lý ổn định – bất ổn giải thích vì sao căng thẳng ở mức thấp hơn vẫn có thể tiếp diễn."
+      ],
+      4
     ],
     [
-      "II. Đặc điểm bao trùm",
+      "II. Hình thức và mức độ mâu thuẫn",
       [
-        "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể được xét. Vẫn có đụng độ như Galwan năm 2020."
-      ]
+        "Bất đồng trực tiếp đan xen với vấn đề liên quan đến bên thứ ba, như Ukraine và Biển Đông. Cần xem xét lợi ích và quyền tự quyết của từng bên.",
+        "Từ tranh chấp Boeing – Airbus tại WTO đến sức ép thuế quan, căng thẳng ở eo biển Đài Loan và đụng độ có giới hạn ở Galwan tháng 6/2020, mức độ có thể thay đổi.",
+        "Nhật Bản và Trung Quốc có cách diễn giải khác nhau về sự cố gần Okinawa ngày 6/12/2025. Duy trì liên lạc giúp xác minh thông tin và hạn chế leo thang."
+      ],
+      7
     ],
     [
-      "III. Năm đặc điểm",
+      "III. Lĩnh vực, đối tác và trọng tâm",
       [
-        "1. Xét cả tương tác trực tiếp và cạnh tranh qua bên thứ ba. Không quy mọi xung đột địa phương về tranh chấp giữa nước lớn.",
-        "2. Vận động qua nhiều mức dưới ngưỡng chiến tranh.",
-        "3. Vừa mâu thuẫn vừa hợp tác; đa lĩnh vực.",
-        "4. Ranh giới đồng minh – đối tác – đối thủ mờ dần.",
-        "5. Trọng tâm chuyển dịch theo tương quan sức mạnh, vai trò trong thể chế và quyền tham gia đặt quy tắc."
-      ]
+        "Kinh tế gắn chặt hơn với an ninh, thể hiện trong chiến lược Mỹ năm 2017. Đồng minh vẫn tranh chấp thương mại. Ấn Độ cùng tham gia Bộ Tứ và BRICS.",
+        "Từ tranh luận về cách Mỹ sử dụng ưu thế trong thập niên 1990, trọng tâm chuyển sang phân bổ lợi ích rồi đến vị thế, công nghệ và quy tắc từ 2008.",
+        "Theo Lascurettes, cần xem cả điều kiện tham gia và khả năng một trật tự hạn chế ảnh hưởng của đối thủ."
+      ],
+      10
     ],
     [
-      "IV. Ví dụ minh họa",
+      "IV. Kiểm nghiệm qua quan hệ Mỹ – Trung Quốc",
       [
-        "Các điểm nóng trên bản đồ; các cặp quan hệ tiêu biểu."
-      ]
-    ],
-    [
-      "V. Kết luận",
-      [
-        "Cạnh tranh cấu trúc đa lĩnh vực; nhận định của Văn kiện Đại hội XIV.",
-        "Yêu cầu duy trì cơ chế quản trị khủng hoảng để ngăn ngừa tính toán sai lầm.",
-        "Liên hệ Mỹ · Chiến lược an ninh của Mỹ năm 2017 nhấn mạnh cạnh tranh. Tranh chấp tiếp diễn qua thuế quan năm 2018 và kiểm soát công nghệ năm 2022. Ở tầng sâu hơn là vấn đề ai giữ ưu thế công nghệ và có tiếng nói quyết định trong thiết lập quy tắc."
-      ]
+        "Giai đoạn 2017–2026, cạnh tranh về vị thế, công nghệ và ảnh hưởng khu vực đi cùng đối thoại tại Woodside năm 2023 và Busan năm 2025.",
+        "Đặt cạnh các cơ chế ASEAN, BRICS và nhận định của Đại hội XIV để thấy sức ép cạnh tranh gia tăng trong khi nhu cầu hợp tác vẫn còn."
+      ],
+      13
     ]
   ],
   "features": [
@@ -75,7 +72,7 @@ window.QDATA[8] = {
       "n": "Vừa mâu thuẫn vừa hợp tác, đa lĩnh vực",
       "pts": [
         "Đối đầu gay gắt về an ninh và công nghệ song song duy trì giao thương và phối hợp giải quyết các vấn đề toàn cầu.",
-        "Mâu thuẫn không còn bó hẹp ở chính trị – an ninh mà bao trùm kinh tế, thương mại, chuỗi cung ứng, tài chính, tiêu chuẩn, tài nguyên và đặc biệt là khoa học – công nghệ.",
+        "Kinh tế, tài chính và công nghệ ngày càng gắn với an ninh. Chiến lược An ninh quốc gia Mỹ năm 2017 là một ví dụ.",
         "Ví dụ: “Economic security is national security”."
       ]
     },
@@ -85,15 +82,15 @@ window.QDATA[8] = {
       "pts": [
         "Xuất hiện mâu thuẫn ngay trong nội bộ đồng minh và sự giới hạn trong hợp tác giữa các đối thủ.",
         "Tập hợp lực lượng mang tính mở và chồng chéo.",
-        "Ví dụ: Mỹ – EU mâu thuẫn về thương mại và tự chủ chiến lược; AUKUS (2021) khiến Pháp triệu hồi đại sứ; Ấn Độ vừa ở Bộ Tứ vừa ở BRICS, SCO và giữ quan hệ với Nga."
+        "Mỹ và Nhật Bản từng bất đồng về thương mại. Ấn Độ tham gia cả Bộ Tứ, BRICS và SCO. Mỹ là đồng minh của nhiều nước thành viên EU, trong khi Mỹ và EU từng tranh chấp tại WTO."
       ]
     },
     {
       "tag": "ĐẶC ĐIỂM 5",
       "n": "Tính cấu trúc và chuyển trục theo giai đoạn",
       "pts": [
-        "1991–2000: chưa có mâu thuẫn chủ đạo, các quốc gia làm quen với trật tự mới.",
-        "2001–2008: mâu thuẫn xoay quanh cách Mỹ dùng sức mạnh và việc NATO mở rộng.",
+        "Giai đoạn 1991–2000, bất đồng nổi lên về cách Mỹ sử dụng ưu thế và vai trò của cơ chế đa phương.",
+        "Giai đoạn 2001–2008, phân bổ lợi ích từ toàn cầu hóa được quan tâm hơn, bên cạnh bất đồng về an ninh.",
         "Từ bước ngoặt 2008, cạnh tranh vị thế, quy tắc, công nghệ và chuỗi cung ứng rõ hơn."
       ]
     }
@@ -102,7 +99,7 @@ window.QDATA[8] = {
     {
       "n": "Cạnh tranh theo luật",
       "d": "Kiện tụng trong khung luật chơi hiện hành.",
-      "ex": "Mỹ và EU kiện nhau tại WTO về Boeing – Airbus (đình chiến 6/2021)."
+      "ex": "Mỹ và EU đưa tranh chấp Boeing – Airbus ra WTO, rồi nhất trí đình chỉ áp thuế trả đũa trong 5 năm từ tháng 6/2021."
     },
     {
       "n": "Cưỡng ép phi quân sự",
@@ -112,16 +109,16 @@ window.QDATA[8] = {
     {
       "n": "Đối đầu quân sự dưới ngưỡng",
       "d": "Răn đe, triển khai lực lượng, sự cố quân sự.",
-      "ex": "Eo biển Đài Loan; sự cố radar khóa mục tiêu máy bay Nhật Bản (12/2025)."
+      "ex": "Căng thẳng tại eo biển Đài Loan. Nhật Bản và Trung Quốc có cách diễn giải khác nhau về sự cố gần Okinawa ngày 6/12/2025."
     },
     {
       "n": "Vũ lực có giới hạn",
-      "d": "Đụng độ có kiểm soát, không lan rộng.",
+      "d": "Đụng độ vũ trang có phạm vi hạn chế, vẫn có nguy cơ leo thang.",
       "ex": "Thung lũng Galwan, Trung Quốc – Ấn Độ (6/2020)."
     },
     {
-      "n": "Hỗ trợ vũ khí cho bên thứ ba",
-      "d": "Nước lớn hậu thuẫn cho các bên xung đột tại nước thứ ba. Mức độ can dự và quyền tự quyết của các bên khác nhau tùy từng trường hợp.",
+      "n": "Can dự qua bên thứ ba",
+      "d": "Đây là hình thức can dự có thể xuất hiện ở nhiều mức. Cần xét cả mức độ chi phối của bên hỗ trợ và quyền tự quyết của các bên tại chỗ.",
       "ex": "Ukraine từ 2022; Syria từ 2015."
     },
     {
@@ -134,12 +131,12 @@ window.QDATA[8] = {
   "axes": [
     [
       "1991–2000",
-      "Các quốc gia làm quen với trật tự mới",
+      "Cách sử dụng ưu thế của Mỹ và vai trò của cơ chế đa phương",
       "Kosovo và NATO mở rộng (1999) gieo nghi kỵ ở Nga"
     ],
     [
       "2001–2008",
-      "Mâu thuẫn về cách Mỹ dùng sức mạnh; NATO mở rộng, “cách mạng màu”",
+      "Phân bổ lợi ích từ toàn cầu hóa, bất đồng về an ninh và mở rộng NATO",
       "Iraq 2003 chia rẽ đồng minh; Munich 2007; Gruzia 2008"
     ],
     [
@@ -183,11 +180,6 @@ window.QDATA[8] = {
       "Nga – Nhật",
       "Quần đảo phía Bắc; Nhật tham gia trừng phạt (2014, 2022)",
       "Cưỡng ép phi quân sự; đối đầu dưới ngưỡng"
-    ],
-    [
-      "Nhật – Hàn Quốc",
-      "Tranh chấp đảo; Nhật siết xuất khẩu vật liệu bán dẫn (2019)",
-      "Cạnh tranh theo luật; cưỡng ép phi quân sự"
     ]
   ],
   "blocks": [
@@ -222,7 +214,7 @@ window.QDATA[8] = {
       "h3": "Mâu thuẫn vận động ở những mức nào?"
     },
     {
-      "p": "Bấm vào từng nấc để xem định nghĩa và ví dụ. Nấc cuối cùng là ngưỡng chưa bao giờ bị vượt qua."
+      "p": "Chọn từng tình huống để xem biểu hiện và ví dụ. Bốn mức trực tiếp có thể thay đổi theo cả hai chiều. Can dự qua bên thứ ba là một hình thức riêng, có thể đi cùng nhiều mức độ căng thẳng."
     },
     {
       "widget": "ladder"
@@ -240,13 +232,43 @@ window.QDATA[8] = {
       "widget": "map-hotspots"
     },
     {
+      "h3": "Khi hai bên đánh giá khác nhau"
+    },
+    {
+      "cases": [
+        [
+          "Sự cố gần Okinawa",
+          7,
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "Quyền tham gia đặt quy tắc",
+          10,
+          [
+            1
+          ]
+        ],
+        [
+          "Woodside và Busan",
+          12,
+          [
+            6,
+            7
+          ]
+        ]
+      ]
+    },
+    {
       "h3": "Trục mâu thuẫn chuyển theo giai đoạn"
     },
     {
       "table": {
         "head": [
           "Giai đoạn",
-          "Mâu thuẫn chủ đạo",
+          "Trọng tâm bất đồng",
           "Biểu hiện tiêu biểu"
         ],
         "rows": null,
@@ -270,13 +292,13 @@ window.QDATA[8] = {
       }
     },
     {
-      "china": "Giai đoạn 2017–2026, Washington muốn giữ lợi thế công nghệ, Bắc Kinh muốn giảm lệ thuộc vào nguồn cung nước ngoài. Kiểm soát xuất khẩu làm các nhà cung cấp ở nước thứ ba phải điều chỉnh. Các cuộc gặp Mỹ – Trung ở Bắc Kinh, Washington và Thâm Quyến năm 2026 cho thấy đối thoại vẫn có vai trò khi cạnh tranh kéo dài."
+      "china": "Giai đoạn 2017–2026, Mỹ muốn giữ lợi thế công nghệ, Trung Quốc muốn giảm lệ thuộc vào nguồn cung nước ngoài. Các cuộc gặp tại Woodside năm 2023 và Busan năm 2025 cho thấy đối thoại vẫn có vai trò khi cạnh tranh kéo dài."
     },
     {
       "h": "V. Kết luận"
     },
     {
-      "p": "Mâu thuẫn giữa các nước lớn trong 35 năm qua mang tính chất của một cuộc cạnh tranh cấu trúc, đa lĩnh vực: chưa có chiến tranh lớn, nhưng xung đột và cạnh tranh diễn ra liên tục ở mọi mức dưới ngưỡng. Vì ranh giới đỏ trở nên mong manh, các nước lớn cần duy trì cơ chế quản trị khủng hoảng nhằm ngăn ngừa tính toán sai lầm."
+      "p": "Mâu thuẫn giữa sáu chủ thể thay đổi về mức độ, lĩnh vực và trọng tâm. Dù chưa xảy ra chiến tranh trực tiếp quy mô lớn giữa họ trong giai đoạn 1991–2026, các sự cố như Galwan cho thấy nguy cơ gây tổn thất và tính toán sai. Vì vậy, duy trì liên lạc và cơ chế quản lý khủng hoảng có ý nghĩa thiết thực."
     },
     {
       "callout": "Hãy phân biệt nguy cơ và kết quả. Đụng độ ở Galwan năm 2020 gây thương vong, nhưng Ấn Độ và Trung Quốc vẫn duy trì đàm phán để hạn chế leo thang.",
@@ -331,7 +353,7 @@ window.QDATA[8] = {
     },
     {
       "q": "Vì sao tránh được chiến tranh lớn trong nhóm mà thế giới vẫn bất ổn?",
-      "a": "Vì nghịch lý ổn định – bất ổn: răn đe hạt nhân tạo ổn định ở nấc cao nhất, nhưng chính vì tin rằng không ai dám leo thang hạt nhân, các nước lớn bớt sợ hậu quả ở các nấc thấp hơn — khủng hoảng, cưỡng ép, chiến tranh ủy nhiệm. Sự ổn định ở tầng trên tạo ra bất ổn ở tầng dưới."
+      "a": "Theo lập luận về nghịch lý ổn định – bất ổn, khi tin rằng đối phương muốn tránh chiến tranh quy mô lớn, một bên có thể chấp nhận rủi ro cao hơn trong tranh chấp ở mức thấp. Mức độ leo thang còn tùy nhận thức, kênh liên lạc và hành động của hai bên."
     },
     {
       "q": "Cho ví dụ mâu thuẫn ngay trong nội bộ đồng minh.",
@@ -339,7 +361,7 @@ window.QDATA[8] = {
     },
     {
       "q": "Mâu thuẫn nước lớn sau Chiến tranh Lạnh khác thời Chiến tranh Lạnh ở đâu?",
-      "a": "Thời Chiến tranh Lạnh: hai khối khép kín, chất kết dính là hệ tư tưởng, đối đầu trực diện nhưng không chiến tranh nóng giữa hai siêu cường. Sau 1991: không có hai khối, phụ thuộc chéo sâu sắc, mâu thuẫn mở ra nhiều lĩnh vực (công nghệ, chuỗi cung ứng, tài chính, tiêu chuẩn), thành viên tập hợp lực lượng chồng lấn và ranh giới đồng minh – đối thủ mờ hơn."
+      "a": "Trong Chiến tranh Lạnh, cạnh tranh Mỹ – Liên Xô và hai hệ thống liên minh giữ vị trí nổi bật. Sau năm 1991, nhiều tập hợp có thành viên chồng lấn. Tuỳ thuộc lẫn nhau khiến cạnh tranh công nghệ, chuỗi cung ứng, tài chính và tiêu chuẩn gắn với tính toán an ninh."
     },
     {
       "q": "“Dưới ngưỡng chiến tranh” nghĩa là gì? Cho ví dụ vũ lực có giới hạn.",
@@ -399,6 +421,10 @@ window.QDATA[8] = {
       [
         "Nhà Trắng · Cuộc gặp Busan ngày 30/10/2025",
         "https://www.whitehouse.gov/gallery/president-donald-trump-participates-in-a-bilateral-meeting-with-chinese-president-xi-jinping/"
+      ],
+      [
+        "USTR · Thỏa thuận Mỹ – EU về máy bay dân dụng tháng 6/2021",
+        "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2021/june/ustr-announces-joint-us-eu-cooperative-framework-large-civil-aircraft"
       ]
     ]
   }

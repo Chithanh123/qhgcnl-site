@@ -4,53 +4,49 @@ window.QDATA[9] = {
   "short": "Đặc điểm xung đột – hợp tác",
   "title": "Xung đột và hợp tác giữa các nước lớn đan xen ra sao sau Chiến tranh Lạnh?",
   "time": "8–10 phút",
-  "tldr": "Hợp tác và xung đột sau Chiến tranh Lạnh <b>đan xen theo vấn đề, mức cam kết và thời điểm</b>. Với cùng một rủi ro, hai nước có thể muốn tránh kết cục xấu nhưng vẫn tranh cãi ai phải chịu chi phí. Có thể gọi đây là trò chơi động cơ hỗn hợp. Trong sáu chủ thể được xét, các liên minh có từ trước vẫn tồn tại, song sau Chiến tranh Lạnh chưa hình thành liên minh phòng thủ chính thức mới giữa các nước lớn này. Các bên cạnh tranh cũng có lý do tránh chiến tranh trực tiếp quy mô lớn. Những giới hạn ấy giải thích vì sao xuất hiện nhiều hình thức liên kết linh hoạt và chồng lấn.",
+  "tldr": "Sau Chiến tranh Lạnh, quan hệ nước lớn có <b>ba đặc điểm</b>. Thứ nhất, hợp tác và xung đột đan xen. Các bên cùng muốn tránh tổn thất nhưng còn bất đồng về phân chia lợi ích và chi phí. Thứ hai, cả hai xu hướng đều có giới hạn. Trong sáu chủ thể được xét, chưa hình thành liên minh phòng thủ chính thức mới giữa họ, dù NATO và liên minh Mỹ – Nhật Bản vẫn tồn tại. Chi phí leo thang cũng góp phần kiềm chế chiến tranh trực tiếp quy mô lớn. Thứ ba, các nước liên kết linh hoạt theo vấn đề. Mỹ và Trung Quốc cạnh tranh công nghệ nhưng vẫn phối hợp về khí hậu. Qua các kỳ Đại hội XII, XIII và XIV, cạnh tranh ngày càng gay gắt được nhấn mạnh cùng nhu cầu hợp tác.",
   "keywords": [
     "hai ngưỡng",
     "lưỡng nan liên minh",
     "đa liên kết",
     "liên kết vấn đề",
-    "cân bằng chiến lược tương đối",
+    "động cơ hỗn hợp",
     "Đại hội XII – XIII – XIV"
   ],
   "outline": [
     [
-      "I. Quan điểm của Đảng",
+      "I. Phân biệt các trạng thái quan hệ",
       [
-        "Đại hội XII: vừa hợp tác, thỏa hiệp, vừa cạnh tranh, đấu tranh, kiềm chế lẫn nhau.",
-        "Đại hội XIII: vẫn hợp tác, thỏa hiệp, nhưng đấu tranh, kiềm chế lẫn nhau gay gắt hơn.",
-        "Đại hội XIV: vừa cạnh tranh vừa hợp tác, thỏa hiệp, song cạnh tranh ngày càng gay gắt hơn."
-      ]
+        "Đại hội XII lưu ý điều chỉnh chiến lược. Đại hội XIII nhấn mạnh đấu tranh, kiềm chế gay gắt hơn. Đại hội XIV đặt cạnh tranh gia tăng cùng hợp tác và thỏa hiệp trong bối cảnh đa cực, đa trung tâm.",
+        "Hài hòa có thể xuất hiện khi mỗi bên tự hành động. Hợp tác cần điều chỉnh chính sách. Cạnh tranh giành lợi thế có thể diễn ra trong khuôn khổ quy tắc chung."
+      ],
+      4
     ],
     [
-      "II. Khung khái niệm",
+      "II. Động cơ hỗn hợp",
       [
-        "Phổ hợp tác đo bằng mức cam kết: liên minh, liên kết, đối tác có thể chế, hợp tác theo vấn đề, đối thoại.",
-        "Phổ cạnh tranh – xung đột đo bằng mức thù địch.",
-        "Hài hòa không cần điều chỉnh. Hợp tác đòi hỏi điều chỉnh chính sách. Kiềm chế là một lựa chọn của từng nước."
-      ]
+        "Mỗi nước vừa muốn duy trì điều kiện chung có lợi vừa muốn cải thiện vị thế tương đối.",
+        "Trong đàm phán khí hậu, lợi ích chung về giảm phát thải đi cùng bất đồng về trách nhiệm và chi phí. Cần xét cả mức hợp tác lẫn mức xung đột."
+      ],
+      7
     ],
     [
-      "III. Ba đặc điểm",
+      "III. Hai ngưỡng và phạm vi nhận định",
       [
-        "1. Động cơ hỗn hợp tạo ra vừa hợp tác vừa xung đột. Hai ngưỡng là mốc phân tích, không phủ nhận các liên minh hiện hữu.",
-        "2. Có tính theo vấn đề, có tính linh hoạt.",
-        "3. Tập hợp lực lượng mở, chồng lấn, đa tầng nấc — khác thời Chiến tranh Lạnh."
-      ]
+        "NATO năm 1949 và hiệp ước Mỹ – Nhật Bản năm 1960 có từ trước. NATO mở rộng thành viên. Sau Chiến tranh Lạnh, chưa hình thành liên minh phòng thủ chính thức mới giữa sáu chủ thể được xét.",
+        "Lo bị bỏ rơi và lo bị lôi kéo khiến đối tác cân nhắc mức cam kết. Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 quy định tham vấn, chưa tạo nghĩa vụ phòng thủ chung.",
+        "Phí tổn và nguy cơ leo thang góp phần hạn chế chiến tranh trực tiếp quy mô lớn. Đây là nhận xét lịch sử có giới hạn về phạm vi và thời gian."
+      ],
+      11
     ],
     [
-      "IV. Sự chuyển hóa giữa hợp tác và xung đột",
+      "IV. Tập hợp lực lượng và chuyển hóa theo vấn đề",
       [
-        "Quan hệ các cặp dịch chuyển theo giai đoạn: Mỹ – Nga, Mỹ – Ấn Độ, Nga – EU…"
-      ]
-    ],
-    [
-      "V. Kết luận",
-      [
-        "Hai mặt thống nhất của một chỉnh thể mâu thuẫn.",
-        "Xu hướng: cạnh tranh gay gắt hơn ở mọi mức dưới ngưỡng chiến tranh.",
-        "Liên hệ Mỹ · Mỹ và Trung Quốc đàm phán về việc gia nhập WTO trong thập niên 1990. Sau khi Trung Quốc gia nhập năm 2001, thương mại mở rộng. Từ 2009, hai bên vừa phối hợp ở G20, vừa gia tăng cạnh tranh. Đối chiếu thuế quan năm 2018 với hợp tác khí hậu năm 2023 để thấy hai xu hướng cùng tồn tại."
-      ]
+        "Phân biệt G20, G7, BRICS, cơ chế do ASEAN dẫn dắt và Bộ Tứ. AUKUS công bố năm 2021 là quan hệ đối tác an ninh ba bên.",
+        "Năm 2021, Mỹ và EU nhất trí đình chỉ áp thuế trả đũa trong tranh chấp máy bay dân dụng trong 5 năm. Hợp tác giúp quản lý bất đồng còn tồn tại.",
+        "Mỹ và Trung Quốc chuyển từ đàm phán gia nhập WTO sang căng thẳng thương mại nhưng vẫn ra Tuyên bố Sunnylands về khí hậu năm 2023."
+      ],
+      16
     ]
   ],
   "party": [
@@ -86,7 +82,7 @@ window.QDATA[9] = {
     [
       "Hợp tác theo vấn đề",
       "Thỏa thuận cụ thể, hẹp hoặc có thời hạn",
-      "New START (2010)"
+      "Tuyên bố Sunnylands của Mỹ và Trung Quốc về khí hậu năm 2023."
     ],
     [
       "Đối thoại",
@@ -109,7 +105,7 @@ window.QDATA[9] = {
     ],
     [
       "4. Hệ quả lan ra hệ thống",
-      "Quyết định chiến tranh hay hòa bình và không gian lựa chọn của nước vừa và nhỏ phụ thuộc vào quan hệ nước lớn."
+      "Quan hệ nước lớn tác động đến hòa bình và dư địa lựa chọn của các nước vừa và nhỏ. Những nước này cũng có thể chủ động liên kết và đề xuất sáng kiến."
     ]
   ],
   "theory": [
@@ -128,19 +124,19 @@ window.QDATA[9] = {
   ],
   "features": [
     [
-      "Đan xen, trong “hai ngưỡng”",
-      "Các đối tác mới có thể ngại liên minh vì muốn giữ tự chủ, trong khi các liên minh có sẵn như Mỹ – Nhật vẫn tồn tại. Chi phí chiến tranh và răn đe góp phần hạn chế leo thang, nhưng tính toán sai vẫn có thể xảy ra.",
-      "Hiệp ước Nga – Trung 2001 không có điều khoản phòng thủ chung; New START; đối thoại cấp cao Mỹ – Trung 2026"
+      "Hợp tác và xung đột đan xen",
+      "Các bên có thể cùng muốn tránh tổn thất nhưng khác nhau về lợi ích tương đối và cách phân bổ chi phí.",
+      "Trong đàm phán khí hậu, mục tiêu giảm phát thải đi cùng bất đồng về mức đóng góp của từng nước."
     ],
     [
-      "Theo vấn đề, linh hoạt",
-      "Cùng một cặp có thể đối đầu ở nhóm lĩnh vực này và hợp tác sâu ở nhóm khác; hợp tác dựa trên hội tụ lợi ích cụ thể chứ không phải tương đồng ý thức hệ.",
-      "Mỹ – Nga: New START song song trừng phạt; Mỹ – EU: liên minh song hành kiện tụng tại WTO"
+      "Hai ngưỡng trong quan hệ",
+      "Sau Chiến tranh Lạnh, giữa sáu chủ thể được xét chưa hình thành liên minh phòng thủ chính thức mới và chưa xảy ra chiến tranh trực tiếp quy mô lớn.",
+      "NATO mở rộng thành viên. Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 quy định liên hệ và tham vấn."
     ],
     [
-      "Tập hợp mở, chồng lấn, đa tầng nấc",
-      "Liên minh siết chặt, liên kết không liên minh, đa liên kết; trải rộng từ đối thoại cấp cao, hợp tác theo vấn đề, đối tác có thể chế đến tiểu đa phương.",
-      "Bộ Tứ, AUKUS, BRICS+, G20; Ấn Độ ở cả Bộ Tứ và BRICS"
+      "Liên kết linh hoạt theo vấn đề",
+      "Thành viên các cơ chế có thể chồng lấn. Mức cam kết và lĩnh vực hợp tác thay đổi theo thời gian.",
+      "Ấn Độ thuộc Bộ Tứ và BRICS. Mỹ và EU từng kiện nhau tại WTO, rồi nhất trí đình chỉ áp thuế trả đũa trong tranh chấp máy bay dân dụng."
     ]
   ],
   "compareCold": [
@@ -152,7 +148,7 @@ window.QDATA[9] = {
     [
       "Mức cam kết",
       "Cao, cân bằng ở cả hai khối",
-      "Cao ở tập hợp do Mỹ dẫn dắt; lỏng hơn ở các tập hợp còn lại"
+      "Mức cam kết tùy thuộc thỏa thuận cụ thể, từ đối thoại đến nghĩa vụ phòng thủ theo hiệp ước"
     ],
     [
       "Tính khép kín",
@@ -234,7 +230,7 @@ window.QDATA[9] = {
       }
     },
     {
-      "h3": "Vì sao nước lớn luôn vừa hợp tác vừa cạnh tranh?"
+      "h3": "Vì sao cùng một cặp nước có thể vừa hợp tác vừa cạnh tranh?"
     },
     {
       "widget": "twogoals"
@@ -287,6 +283,44 @@ window.QDATA[9] = {
     },
     {
       "p": "Đặc điểm đa tầng nấc: <b>phân tuyến ở an ninh, chồng lấn ở kinh tế</b>. Ấn Độ tham gia Bộ Tứ với Mỹ, Nhật Bản, Australia, đồng thời phối hợp với Trung Quốc và Nga tại BRICS."
+    },
+    {
+      "h3": "Phân biệt hình thức và mức cam kết"
+    },
+    {
+      "cases": [
+        [
+          "Liên minh có từ trước",
+          8,
+          [
+            7,
+            8
+          ]
+        ],
+        [
+          "Tham vấn Trung Quốc – Nga",
+          10,
+          [
+            9
+          ]
+        ],
+        [
+          "Bộ Tứ và AUKUS",
+          13,
+          [
+            5,
+            6,
+            10
+          ]
+        ],
+        [
+          "Tranh chấp Mỹ – EU",
+          14,
+          [
+            11
+          ]
+        ]
+      ]
     },
     {
       "h": "IV. Sự chuyển hóa giữa hợp tác và xung đột"
@@ -363,19 +397,19 @@ window.QDATA[9] = {
     },
     {
       "q": "Hai ngưỡng là gì và vì sao khó vượt?",
-      "a": "Các đối tác mới có thể ngại liên minh vì muốn giữ tự chủ, trong khi các liên minh có sẵn như Mỹ – Nhật vẫn tồn tại. Chi phí chiến tranh và răn đe góp phần hạn chế leo thang, nhưng tính toán sai vẫn có thể xảy ra."
+      "a": "Hai ngưỡng là liên minh phòng thủ chính thức mới và chiến tranh trực tiếp quy mô lớn giữa các chủ thể đang xét. Lợi ích tự chủ và nguy cơ bị lôi kéo hạn chế cam kết phòng thủ. Tổn thất và rủi ro leo thang khuyến khích kiềm chế khi bất đồng."
     },
     {
       "q": "Vì sao hợp tác giữa các nước lớn có tính theo vấn đề?",
-      "a": "Vì hợp tác dựa trên hội tụ lợi ích cụ thể chứ không phải tương đồng ý thức hệ như thời Chiến tranh Lạnh. Trong điều kiện tuỳ thuộc lẫn nhau phức hợp, mỗi lĩnh vực có cấu trúc quyền lực và lợi ích riêng: Mỹ và Nga hợp tác về kiểm soát vũ khí và trạm vũ trụ quốc tế (ISS) trong lúc đối đầu về NATO và Ukraine; Mỹ và EU là đối tác xuyên Đại Tây Dương nhưng vẫn có tranh chấp tại WTO."
+      "a": "Ở từng lĩnh vực, khả năng phối hợp tùy vào lợi ích chung, chi phí và mức độ tin cậy. Mỹ và Trung Quốc cùng ra Tuyên bố Sunnylands về khí hậu năm 2023 khi đang cạnh tranh công nghệ. Mỹ và EU từng tranh chấp tại WTO nhưng sau đó thỏa thuận đình chỉ thuế trả đũa."
     },
     {
       "q": "Tập hợp lực lượng sau Chiến tranh Lạnh khác thời Chiến tranh Lạnh thế nào?",
-      "a": "Năm điểm: chất kết dính là mối đe dọa và lợi ích chung thay cho hệ tư tưởng; cam kết cao ở tập hợp do Mỹ dẫn dắt nhưng lỏng ở các tập hợp khác; phụ thuộc chéo sâu sắc thay cho hai hệ thống kinh tế tách biệt; cấu trúc bên trong thay đổi theo từng tập hợp; thành viên chồng lấn — Ấn Độ ở cả Bộ Tứ và BRICS. Lý do: răn đe hạt nhân và tuỳ thuộc lẫn nhau khiến khối khép kín quá tốn kém."
+      "a": "Trước đây, hai hệ thống liên minh do Mỹ và Liên Xô đứng đầu giữ vai trò nổi bật. Sau Chiến tranh Lạnh, nhiều hình thức hợp tác theo vấn đề cùng tồn tại với liên minh truyền thống. Thành viên có thể chồng lấn. Cần so sánh cả mục tiêu, mức cam kết, cấu trúc và điều kiện tham gia."
     },
     {
       "q": "Xu hướng hiện nay: hợp tác hay cạnh tranh chi phối?",
-      "a": "Cạnh tranh là trục chính, hợp tác theo từng lĩnh vực và kèm điều kiện. Từ Đại hội XII đến XIV đều ghi nhận “vừa hợp tác vừa cạnh tranh” nhưng mức độ “gay gắt hơn”. Ba lý do: phần dư sức mạnh của Mỹ thu hẹp; khoảng cách sức mạnh thu hẹp nhanh làm bên dẫn đầu lo mất ưu thế; nghi kỵ tăng làm phụ thuộc trở thành công cụ cưỡng ép thay vì ràng buộc."
+      "a": "Đại hội XIV nhận định cạnh tranh sẽ ngày càng gay gắt trong bối cảnh đa cực, đa trung tâm. Nhu cầu hợp tác, thỏa hiệp vẫn còn. Khi đánh giá một cặp quan hệ, cần chỉ rõ lĩnh vực, thời điểm và mức cam kết."
     }
   ],
   "tip": "Có thể mở bằng diễn biến nhận định qua Đại hội XII, XIII và XIV. Dùng một cặp quan hệ, so sánh ít nhất hai lĩnh vực và chỉ rõ hành vi hợp tác, cạnh tranh theo thời gian.",
@@ -423,6 +457,26 @@ window.QDATA[9] = {
       [
         "ASEAN · Hợp tác qua các cơ chế do ASEAN dẫn dắt",
         "https://asean.org/wp-content/uploads/2024/10/3-Final_ALD-on-the-AOIP-for-the-Future-Ready-ASEAN-and-ASEAN-Centered-Regional-Architecture.pdf#page=2"
+      ],
+      [
+        "NATO · Hiệp ước Bắc Đại Tây Dương, Điều 5 (1949)",
+        "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+      ],
+      [
+        "Bộ Ngoại giao Nhật Bản · Hiệp ước an ninh Mỹ – Nhật, Điều V (1960)",
+        "https://www.mofa.go.jp/region/n-america/us/q%26a/ref/1.html"
+      ],
+      [
+        "Hiệp ước Trung Quốc – Nga · Điều 9 về tham vấn (2001)",
+        "https://www.fmprc.gov.cn/eng/zy/gb/202405/t20240531_11367098.html"
+      ],
+      [
+        "Bộ Ngoại giao Mỹ · Phân biệt Bộ Tứ với liên minh quân sự (2021)",
+        "https://2021-2025.state.gov/secretary-antony-j-blinken-with-zakka-jacob-of-cnn-news18/"
+      ],
+      [
+        "USTR · Thỏa thuận Mỹ – EU về máy bay dân dụng tháng 6/2021",
+        "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2021/june/ustr-announces-joint-us-eu-cooperative-framework-large-civil-aircraft"
       ]
     ]
   }

@@ -4,7 +4,7 @@ window.QDATA[2] = {
   "short": "Phân tầng quyền lực",
   "title": "Phân biệt siêu cường, cường quốc, cường quốc khu vực và cường quốc lĩnh vực như thế nào?",
   "time": "5–7 phút",
-  "tldr": "<b>Siêu cường</b> có năng lực tổng hợp và duy trì ảnh hưởng toàn cầu trên nhiều lĩnh vực. <b>Cường quốc</b> có trọng lượng ở cấp hệ thống nhưng tầm với hạn chế hơn. <b>Cường quốc khu vực</b> giữ vị trí nổi trội ở một không gian địa lý. <b>Cường quốc lĩnh vực</b> dẫn dắt trong một hoặc vài vấn đề chuyên biệt. So sánh độ rộng nguồn lực, phạm vi ảnh hưởng và khả năng định hình quy tắc. Mỹ vẫn đáp ứng tiêu chí siêu cường dù mức ảnh hưởng khác nhau giữa an ninh, tài chính và khí hậu.",
+  "tldr": "Có thể phân biệt các loại cường quốc theo <b>phạm vi ảnh hưởng, cơ cấu nguồn lực và khả năng định hình quy tắc</b>. Siêu cường duy trì ảnh hưởng toàn cầu trên nhiều lĩnh vực cùng lúc. Cường quốc có vai trò ở cấp hệ thống nhưng khả năng duy trì cam kết thường hẹp hơn. Cường quốc khu vực nổi trội trong một địa bàn, như Ấn Độ ở Nam Á. Cường quốc lĩnh vực dẫn dắt một ngành, như EU trong bảo vệ dữ liệu. Đây là cách nhìn theo chức năng nên có thể áp dụng cho cả ba nhóm trên. Trường hợp Mỹ cho thấy vai trò của một siêu cường dựa đồng thời vào quy mô kinh tế, vị trí của đồng đô la và mạng lưới đồng minh.",
   "keywords": [
     "power hierarchy",
     "superpower",
@@ -18,35 +18,37 @@ window.QDATA[2] = {
   ],
   "outline": [
     [
-      "I. Tiếp cận: phân tầng quyền lực",
+      "I. Ba tiêu chí so sánh",
       [
-        "Bốn khái niệm phản ánh sự phân tầng quyền lực giữa các chủ thể trung tâm của hệ thống quốc tế.",
-        "Xét cấu trúc nguồn lực, phạm vi ảnh hưởng và khả năng đặt quy tắc. Đồ thị chỉ minh họa hai trục đầu."
-      ]
+        "Ảnh hưởng đến đâu và duy trì được bao lâu?",
+        "Có thể kết hợp những nguồn lực nào? Có khả năng đề xuất quy tắc và thuyết phục các bên thực hiện đến mức nào?"
+      ],
+      2
     ],
     [
-      "II. Bốn khái niệm",
+      "II. Siêu cường và cường quốc",
       [
-        "Siêu cường duy trì ảnh hưởng toàn cầu trên nhiều lĩnh vực và định hình cấu trúc trật tự.",
-        "Cường quốc: tiềm lực tổng hợp vượt trội, trụ cột của hệ thống, được thừa nhận.",
-        "Cường quốc khu vực: ưu thế vượt trội và vai trò dẫn dắt trong một khu vực xác định.",
-        "Cường quốc lĩnh vực: ưu thế dẫn dắt trong một hoặc vài lĩnh vực chuyên biệt."
-      ]
+        "Fox dùng thuật ngữ siêu cường năm 1944. Sau năm 1945, Mỹ và Liên Xô là hai trường hợp điển hình về khả năng duy trì cam kết toàn cầu.",
+        "Cường quốc có trọng lượng ở cấp hệ thống song khả năng hoạt động đồng thời trên nhiều địa bàn thường hạn chế hơn. So sánh Nga về an ninh với Nhật Bản và EU về kinh tế.",
+        "Layne năm 1993 bàn về tiềm năng của Nhật Bản. Muốn đánh giá khả năng tự chủ về an ninh cần xem cả quan hệ đồng minh với Mỹ."
+      ],
+      6
     ],
     [
-      "III. Phân biệt các tầng dễ nhầm",
+      "III. Khu vực và lĩnh vực",
       [
-        "Siêu cường – cường quốc; cường quốc – cường quốc khu vực; cường quốc – cường quốc lĩnh vực.",
-        "Theo Buzan và Wæver, xét ba loại theo tầm với. Ảnh hưởng theo lĩnh vực là một chiều phân loại khác, có thể giao với ảnh hưởng khu vực."
-      ]
+        "Ấn Độ nổi trội ở Nam Á. Theo Womack, nước nhỏ thường phải chú ý đến nước lớn nhiều hơn chiều ngược lại. Láng giềng và các đối tác bên ngoài vẫn có khả năng tác động.",
+        "Ảnh hưởng của EU đối với tiêu chuẩn dữ liệu vượt ra ngoài lãnh thổ EU. Cường quốc lĩnh vực là cách xét theo chức năng, cắt ngang ba nhóm trong phân loại của Buzan và Wæver."
+      ],
+      10
     ],
     [
-      "IV. Kết luận",
+      "IV. Đánh giá vị thế của Mỹ",
       [
-        "Thang đo giúp xác định vị thế và công cụ đối ngoại của từng nước lớn.",
-        "Ranh giới mang tính động: tương quan lực lượng dịch chuyển làm thay đổi thứ bậc.",
-        "Liên hệ Mỹ · Mỹ gắn cam kết an ninh trong NATO với năng lực tài chính và công nghệ toàn cầu. EU dùng quyền tiếp cận thị trường chung để tác động đến tiêu chuẩn sản phẩm. Một doanh nghiệp Mỹ có thể phải điều chỉnh sản phẩm theo quy định của EU."
-      ]
+        "GDP theo giá hiện hành của Mỹ năm 2025 khoảng 30,77 nghìn tỷ USD. Theo IMF công bố tháng 3/2026, USD chiếm khoảng 56,8% dự trữ ngoại hối toàn cầu quý IV/2025.",
+        "NATO cùng các liên minh song phương của Mỹ với Nhật Bản và Hàn Quốc cho thấy độ rộng cam kết. Khoảng cách GDP với Trung Quốc thu hẹp chỉ phản ánh một mặt của tương quan."
+      ],
+      12
     ]
   ],
   "tiers": [
@@ -78,7 +80,7 @@ window.QDATA[2] = {
       "en": "regional power",
       "from": "Phân loại theo không gian địa lý.",
       "def": "Quốc gia nắm giữ ưu thế quyền lực vượt trội và giữ vai trò dẫn dắt trong một khu vực địa lý xác định.",
-      "res": "Ưu thế so với các nước trong khu vực; chưa đủ toàn diện để cạnh tranh ở tầm toàn cầu.",
+      "res": "Nổi trội trong khu vực. Khả năng vươn ra toàn cầu cần được đánh giá riêng.",
       "scope": "Trọng tâm ảnh hưởng nằm trong khu vực. Sự can dự của các thế lực bên ngoài và lựa chọn của láng giềng có thể làm thay đổi vị thế.",
       "rule": "Có khả năng chi phối an ninh, kinh tế và tham gia định hình luật chơi trong khu vực, nhưng chịu sự kiềm chế từ cán cân quyền lực toàn cầu hoặc sự can dự của siêu cường bên ngoài.",
       "ex": "Ấn Độ ở Nam Á: nước đông dân nhất thế giới, quốc gia hạt nhân, ưu thế khu vực, đồng thời vươn lên tầm toàn cầu."
@@ -92,7 +94,7 @@ window.QDATA[2] = {
       "res": "Năng lực chuyên biệt, chẳng hạn vốn, tri thức hoặc công nghệ mà đối tác khó thay thế.",
       "scope": "Theo lĩnh vực (issue-area) — ảnh hưởng có thể là toàn cầu về kinh tế, công nghệ nhưng không tương ứng về an ninh.",
       "rule": "Có thể định hình tiêu chuẩn trong một ngành dù ảnh hưởng trên các lĩnh vực khác còn hạn chế.",
-      "ex": "Có thể phân tích vai trò chuyên biệt của Nhật trong một số ngành công nghệ. Ở cấp độ tổng hợp, có thể xếp Nhật vào nhóm nước lớn."
+      "ex": "Các doanh nghiệp ngoài EU điều chỉnh cách xử lý dữ liệu để tiếp cận thị trường EU. Có thể xét Nhật Bản theo từng ngành công nghệ."
     }
   ],
   "scatter": [
@@ -101,7 +103,7 @@ window.QDATA[2] = {
       "n": "Hoa Kỳ",
       "x": 93,
       "y": 93,
-      "note": "Toàn diện và toàn cầu: quân sự (33% chi tiêu thế giới), tài chính (USD 56,77% dự trữ), công nghệ, đồng minh."
+      "note": "Mỹ chiếm khoảng 33% chi tiêu quân sự toàn cầu năm 2025. Đồng USD chiếm 56,77% dự trữ ngoại hối toàn cầu quý IV/2025. Công nghệ và mạng lưới đồng minh góp phần mở rộng ảnh hưởng."
     },
     {
       "k": 2,
@@ -234,11 +236,42 @@ window.QDATA[2] = {
             "Mỹ và Liên Xô sau 1945; Mỹ sau 1991",
             "Nga; EU theo nghĩa rộng",
             "Ấn Độ ở Nam Á",
-            "Nhật Bản về kinh tế – công nghệ"
+            "EU về bảo vệ dữ liệu, Nhật Bản trong một số ngành công nghệ"
           ]
         ],
         "first": true
       }
+    },
+    {
+      "h3": "Đánh giá một cường quốc từ nhiều góc độ"
+    },
+    {
+      "cases": [
+        [
+          "Triển vọng của Nhật Bản",
+          6,
+          [
+            4
+          ]
+        ],
+        [
+          "Vai trò của nước nhỏ",
+          8,
+          [
+            3
+          ]
+        ],
+        [
+          "Tiềm lực và cam kết của Mỹ",
+          11,
+          [
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ]
     },
     {
       "h": "III. Ba cặp dễ nhầm"
@@ -250,7 +283,7 @@ window.QDATA[2] = {
       "h": "IV. Luyện phân loại nhanh"
     },
     {
-      "p": "Đọc từng mô tả và chọn tầng quyền lực tương ứng. Kết quả hiện ngay, không tính điểm."
+      "p": "Chọn khái niệm phù hợp nhất với từng mô tả. Khi chuyển sang tiêu chí lĩnh vực, một chủ thể có thể đồng thời thuộc nhiều nhóm."
     },
     {
       "widget": "tier-sort"
@@ -368,6 +401,18 @@ window.QDATA[2] = {
       [
         "IMF · Cơ cấu dự trữ ngoại hối quý IV/2025, công bố tháng 3/2026",
         "https://data.imf.org/news/imf%20data%20brief%20march%2027"
+      ],
+      [
+        "NATO · Phòng thủ tập thể và Điều 5",
+        "https://www.nato.int/en/what-we-do/introduction-to-nato/collective-defence-and-article-5"
+      ],
+      [
+        "Bộ Ngoại giao Nhật Bản · Hiệp ước an ninh Mỹ – Nhật, Điều V (1960)",
+        "https://www.mofa.go.jp/region/n-america/us/q%26a/ref/1.html"
+      ],
+      [
+        "Fox · The Super-Powers (1944)",
+        "https://books.google.com/books/about/The_Super_Powers_The_United_States_Brita.html?id=jyaAAQAACAAJ"
       ]
     ]
   }

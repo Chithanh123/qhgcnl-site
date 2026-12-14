@@ -31,7 +31,7 @@ QH.setDone=(n,value)=>{
 };
 const covers=[
  ["Khái niệm nước lớn","Thế nào là một nước lớn?","white-house"],
- ["Phân tầng quyền lực","Phân biệt bốn cấp độ cường quốc","kremlin"],
+ ["Phân tầng quyền lực","Phân biệt bốn khái niệm cường quốc","kremlin"],
  ["Chính sách đối ngoại","Đặc trưng trong cách các nước lớn hành động","quad-leaders-2021"],
  ["Sự thay đổi sức mạnh","Tương quan lực lượng qua ba giai đoạn","berlin-wall-1989"],
  ["Tác động của toàn cầu hóa","Sự phụ thuộc và những điểm nghẽn","wto-geneva"],
@@ -165,7 +165,7 @@ function drawExam(prev, chosen){
    tick.disabled=true;
    finish.disabled=true;
    status.textContent=expired?"Hết giờ. Bạn có thể đối chiếu và tự chấm.":"Đã kết thúc. Bạn có thể đối chiếu và tự chấm.";
-   review.innerHTML=`<details><summary>Đối chiếu ý chính</summary><p>${q.tldr}</p>${outline(q.outline).outerHTML}</details>${reviewNote(q)}
+   review.innerHTML=`<details><summary>Đối chiếu ý chính</summary><p>${q.tldr}</p>${outline(n).outerHTML}</details>${reviewNote(q)}
    <details><summary>Gợi ý trả lời vấn đề mở rộng</summary><p>${f.a}</p></details>
    <form id="oral-score" class="oral-score">
     <fieldset><legend>Tự chấm theo tiêu chí gợi ý</legend>
@@ -241,7 +241,8 @@ function reviewNote(q){
 }
 function sourceLinks(sources){return '<ul>'+sources.map(([name,url])=>'<li><a href="'+url+'" target="_blank" rel="noopener">'+esc(name)+'</a></li>').join("")+'</ul>'}
 $("#source-btn").onclick=sources;
-  function renderBlocks(blocks, root, qd, mediaRoot) {
+  function renderBlocks(blocks, root, n, mediaRoot) {
+    const qd=QDATA[n];
     blocks.forEach(function (b) {
       if (b.h) root.appendChild(el("h2", "block", b.h));
       else if (b.h3) root.appendChild(el("h3", "sub", b.h3));
@@ -250,6 +251,12 @@ $("#source-btn").onclick=sources;
       else if (b.table) root.appendChild(QH.tbl(b.table.head, b.table.rows || (b.table.ref ? qd[b.table.ref] : []), b.table.first));
       else if (b.stats) root.appendChild(QH.statRow(b.stats));
       else if (b.ul) { var ulb = el("ul", "plain"); ulb.innerHTML = b.ul.map(function (x) { return "<li>" + x + "</li>"; }).join(""); root.appendChild(ulb); }
+      else if (b.cases) {
+        root.append(QH.selectDetail(b.cases, function(det, [label, paragraph, sources]) {
+          const refs=sources.map(id=>qd.review.reading[id-1]);
+          det.append(el("h4","",esc(label)),el("p","",esc(READINGS[n][paragraph-1])+QH.cite(refs)));
+        }, {cls:"reading-cases", label:row=>esc(row[0])}));
+      }
       else if (b.widget) {
         var w = el("div", "widget");
         root.appendChild(w);
@@ -257,15 +264,40 @@ $("#source-btn").onclick=sources;
         catch (err) { w.innerHTML = "<p class='red'>[Lỗi widget " + esc(b.widget) + ": " + esc(err.message) + "]</p>"; if (window.console) console.error(err); }
       }
       else if (b.media) (mediaRoot || root).appendChild(QH.mediaGrid(b.media));
-      else if (b.china) root.appendChild(QH.chinaBox(b.china+QH.chinaEvidence(QLIST.find(({n})=>QDATA[n]===qd).n)));
+      else if (b.china) root.appendChild(QH.chinaBox(b.china+QH.chinaEvidence(n)));
     });
   }
-  function outline(items) {
+  // The third outline field is the last paragraph, numbered from one.
+  function passage(n, part) {
+    const items=QDATA[n].outline;
+    const start=part===1?0:items[part-2][2], [title,,end]=items[part-1];
+    const range=start+1===end?String(end):[start+1,end].join("–");
+    const body=READINGS[n].slice(start,end).map(s=>"<p>"+esc(s)+"</p>").join("");
+    return {title:esc(title),range,body};
+  }
+  function practiceReading({n,part,us,china,review}) {
+    const button=el("button","read-argument",icon("book")+"Đọc lập luận · Vấn đề "+n);
+    button.type="button";
+    button.onclick=()=>{
+      const {title,range,body}=passage(n,part);
+      const topic=QDATA[n];
+      const example=us?topic.us.text:china?topic.blocks.find(b=>b.china).china:review?esc(topic.review.evidence):"";
+      const context=example?'<aside class="callout"><b>'+(us?"Chuyên đề Mỹ":china?"Chuyên đề Trung Quốc":"Điểm dễ nhầm")+'</b><p>'+example+'</p></aside>':"";
+      const refs=[...topic.review.reading,...(us?topic.us.refs.map(k=>USA.refs[k]):[]),...([8,9].includes(n)?DOCUMENTS.congress:[])];
+      modal('<div class="sec-tag">VẤN ĐỀ '+fmt(n)+' · ĐOẠN '+range+'</div><h2 id="pop-title">'+title+'</h2>'+
+        '<div class="argument-body">'+body+'</div>'+context+'<details><summary>Nguồn của vấn đề '+n+'</summary>'+
+        sourceLinks([...new Map(refs.map(r=>[r[1],r])).values()])+'</details>');
+    };
+    return button;
+  }
+  function outline(n) {
     var ol = el("ol", "outline");
-    items.forEach(function (it) {
+    QDATA[n].outline.forEach(function (it,i) {
       var m = /^([IVX]+\.)\s*(.*)$/.exec(it[0]);
       var li = el("li", "", m ? "<b class='amber'>" + m[1] + "</b> " + m[2] : "<b>" + it[0] + "</b>");
       if (it[1] && it[1].length) { var sub = el("ul"); it[1].forEach(function (s) { sub.appendChild(el("li", "", s)); }); li.appendChild(sub); }
+      const {range,body}=passage(n,i+1);
+      li.append(el("details","argument","<summary>Đọc lập luận · đoạn "+range+"</summary><div class='argument-body'>"+body+"</div>"));
       ol.appendChild(li);
     });
     return ol;
@@ -302,6 +334,7 @@ $("#source-btn").onclick=sources;
           if (o.ok) { S.right++; S.streak++; g("msg").innerHTML = "Đúng — <span class='muted'>" + q.why + "</span>"; g("msg").classList.add("granted"); }
           else { b.classList.remove("right"); b.classList.add("wrong"); S.streak = 0; S.lives--; g("msg").innerHTML = "Chưa đúng — <span class='muted'>" + q.why + "</span>"; g("msg").classList.add("denied"); }
           $$(".ans", g("a")).forEach(function (x) { if (!x.classList.contains("right") && !x.classList.contains("wrong")) x.classList.add("dim"); });
+          g("msg").append(practiceReading(q));
           stats(); g("next").style.display = "inline-block"; g("next").textContent=S.i+1>=S.deck.length||S.lives<=0?"Xem kết quả":"Tiếp theo"; g("next").focus({preventScroll:true});
         });
         g("a").appendChild(b);
@@ -365,7 +398,7 @@ function question(n){
 
     var ol = el("div"); ol.id = "q-outline";
     ol.appendChild(el("h2", "block", "DÀN Ý TRẢ LỜI"));
-    ol.appendChild(outline(qd.outline));
+    ol.appendChild(outline(n));
     box.appendChild(ol);
 
     var an = el("div"); an.id = "q-analysis";
@@ -373,7 +406,7 @@ function question(n){
     var med = el("div"); med.id = "q-media";
     med.appendChild(el("h2", "block", "TƯ LIỆU HÌNH ẢNH VÀ VIDEO"));
     var blocks = qd.blocks.filter((b,i)=>!b.h || !(qd.blocks[i+1]?.media || /^Tư liệu/i.test(b.h)));
-    renderBlocks(blocks, an, qd, med);
+    renderBlocks(blocks, an, n, med);
     box.appendChild(an);
     if (med.children.length > 1) box.appendChild(med);
 
@@ -386,7 +419,8 @@ function question(n){
     var ck = el("div"); ck.id = "q-check";
     ck.appendChild(el("h2", "block", "TỰ KIỂM TRA NHANH"));
     var pool = window.QUIZ.filter(function (q) { return q.n === n; });
-    quizUI(ck, shuffle(pool).slice(0, 4), { inline: true, nolives: true, onFinish: function (doneBox, pct) {
+    const sample=shuffle(qd.outline.map((_,i)=>shuffle(pool.filter(x=>x.part===i+1))[0]));
+    quizUI(ck, sample, { inline: true, nolives: true, onFinish: function (doneBox, pct) {
       QH.setBest(n, pct);
       var m = el("button", "mini-btn", "Đánh dấu đã đọc");
       m.style.marginLeft = "10px";
@@ -449,7 +483,9 @@ function practice(presetN){
     function buildCards(n) {
       cHolder.innerHTML = "";
       shuffle(poolFor(window.CARDS,n)).forEach(function (c) {
-        cHolder.appendChild(QH.flip(esc(c.f) + '<span class="en">' + esc(c.e) + "</span>", esc(c.b)));
+        const unit=el("div","study-card");
+        unit.append(QH.flip(esc(c.f) + '<span class="en">' + esc(c.e) + "</span>", esc(c.b)),practiceReading(c));
+        cHolder.appendChild(unit);
       });
     }
     buildCards(presetN);

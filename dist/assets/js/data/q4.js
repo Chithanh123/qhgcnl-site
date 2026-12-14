@@ -4,53 +4,50 @@ window.QDATA[4] = {
   "short": "Thay đổi sức mạnh",
   "title": "Sức mạnh của các nước lớn đã thay đổi ra sao sau Chiến tranh Lạnh?",
   "time": "8–10 phút",
-  "tldr": "Sau Chiến tranh Lạnh, xem cả <b>cấu thành</b> và <b>phân bố</b> sức mạnh. Năng lực quân sự và nền tảng kinh tế vẫn quan trọng, còn tài chính, công nghệ, mạng lưới và tiêu chuẩn có thêm sức nặng. <b>1991–2000</b> là thời kỳ hòa hoãn và thích nghi với ưu thế đơn cực của Mỹ. <b>2001–2008</b> chứng kiến toàn cầu hóa tăng tốc, Mỹ tập trung chống khủng bố và Trung Quốc hội nhập sâu hơn. <b>Từ bước ngoặt 2008</b>, các nước đa dạng hóa quan hệ, cạnh tranh tăng và phần dư sức mạnh của Mỹ thu hẹp tương đối.",
+  "tldr": "Sau Chiến tranh Lạnh, sức mạnh thay đổi cả về <b>cấu thành và phân bố</b>. Kinh tế và quốc phòng vẫn quan trọng. Công nghệ, sức hút và vị trí trong mạng lưới tài chính, sản xuất ngày càng ảnh hưởng đến khả năng chuyển nguồn lực thành quyền lực. Giai đoạn 1991–2000 nổi bật với ưu thế của Mỹ. Từ 2001 đến 2008, toàn cầu hóa tăng tốc, Trung Quốc gia nhập WTO và Mỹ tập trung chống khủng bố. Từ bước ngoặt 2008, xu hướng đa cực, đa trung tâm rõ dần. GDP theo giá hiện hành của Mỹ từ gần 8,4 lần Trung Quốc năm 2000 còn khoảng 1,58 lần năm 2025. Khoảng cách thu hẹp làm thay đổi tính toán an ninh, song kết quả còn tùy thuộc chính sách của các bên.",
   "keywords": [
     "khoảnh khắc đơn cực",
     "phần dư sức mạnh",
     "power conversion",
     "SIPRI 2025",
     "an ninh hóa",
-    "vị trí trong mạng lưới"
+    "vị trí trong mạng lưới",
+    "GDP theo giá hiện hành",
+    "sức mua tương đương"
   ],
   "outline": [
     [
-      "I. Khung đánh giá sự thay đổi sức mạnh",
+      "I. Cấu thành và khả năng chuyển hóa sức mạnh",
       [
-        "Phân biệt sức mạnh (nguồn lực) với quyền lực (khả năng chuyển hóa nguồn lực thành ảnh hưởng).",
-        "Ba kỳ là 1991–2000, 2001–2008 và từ bước ngoặt 2008 đến nay. Tiêu chí gồm trật tự quốc tế, toàn cầu hóa và quan hệ nước lớn.",
-        "Đo hai chiều. Cấu thành cho biết yếu tố nào được coi trọng. Phân bố cho biết khoảng cách giữa các chủ thể thay đổi ra sao."
-      ]
+        "Phân biệt nguồn lực có thể huy động với kết quả đạt được. Nhật Bản dựa vào cam kết răn đe mở rộng của Mỹ. Năng lực hạt nhân của Pháp thuộc thẩm quyền quốc gia.",
+        "Từ phân tích của Paul Kennedy về công nghệ, xét thêm vai trò tài chính, dữ liệu, tiêu chuẩn và chuỗi cung ứng bên cạnh kinh tế, quân sự. Sức hút của giáo dục, văn hóa và uy tín chính sách cũng có giới hạn."
+      ],
+      5
     ],
     [
-      "II. Thay đổi về phân bố sức mạnh",
+      "II. Từ ưu thế đơn cực đến bước ngoặt 2008",
       [
-        "1991–2000: “khoảnh khắc đơn cực” — Mỹ không có đối trọng.",
-        "2001–2008: Mỹ dồn sức mạnh vào Trung Đông; các trung tâm mới nổi; khủng hoảng tài chính 2008.",
-        "Từ bước ngoặt 2008, phần dư sức mạnh của Mỹ thu hẹp tương đối. Trung Quốc mở rộng ảnh hưởng từ kinh tế sang nhiều lĩnh vực."
-      ]
+        "1991–2000, Mỹ giữ ưu thế sau khi Liên Xô tan rã. Layne năm 1993 đặt vấn đề về khả năng xuất hiện các đối trọng mới.",
+        "2001–2008, Mỹ điều chỉnh ưu tiên sau ngày 11/9, Trung Quốc gia nhập WTO. Khủng hoảng tài chính toàn cầu và xung đột Nga – Gruzia năm 2008 cho thấy những thay đổi về kinh tế và an ninh."
+      ],
+      10
     ],
     [
-      "III. Thay đổi về cấu thành sức mạnh",
+      "III. Phân bố sức mạnh từ 2008",
       [
-        "Các yếu tố truyền thống còn quan trọng. Khả năng kiểm soát mạng lưới, tài chính, công nghệ và sức hút xã hội bổ sung các nguồn ảnh hưởng.",
-        "Sau khủng hoảng 2008, nhiều chính phủ chú ý hơn tới rủi ro an ninh trong quan hệ kinh tế."
-      ]
+        "Trung Quốc vượt Nhật Bản về GDP danh nghĩa năm 2010. Chiến lược an ninh Mỹ năm 2017 phản ánh sự gia tăng cạnh tranh giữa các nước lớn.",
+        "GDP theo giá hiện hành năm 2025 của Mỹ và Trung Quốc lần lượt khoảng 30,77 và 19,5 nghìn tỷ USD. Tỷ số Mỹ/Trung Quốc từ gần 8,4 năm 2000 còn 1,58 năm 2025.",
+        "Theo sức mua tương đương năm 2021, Trung Quốc chiếm 18,9% và Mỹ 15,5% GDP thế giới. Sự vươn lên của Trung Quốc và Ấn Độ làm thay đổi tỷ trọng của các trung tâm kinh tế."
+      ],
+      14
     ],
     [
-      "IV. Sức mạnh của từng nước lớn qua ba giai đoạn",
+      "IV. Hệ quả đối với quan hệ giữa các nước lớn",
       [
-        "Mỹ, Trung Quốc, Nga, EU, Nhật Bản và Ấn Độ. Đối chiếu việc Mỹ thu hẹp ưu tiên với sự mở rộng vai trò thể chế của Trung Quốc."
-      ]
-    ],
-    [
-      "V. Phân tích hệ quả",
-      [
-        "Chính sách Mỹ chuyển từ bao trùm sang lựa chọn.",
-        "Các nước lớn khác: gắn chặt, đa liên kết hoặc đối trọng.",
-        "Cạnh tranh lan từ địa chính trị sang công nghệ, chuỗi cung ứng, tài chính, tiêu chuẩn.",
-        "Liên hệ Mỹ · Theo giá hiện hành, GDP Mỹ tăng từ khoảng 10,25 nghìn tỷ USD năm 2000 lên 30,77 nghìn tỷ năm 2025. Trong cùng kỳ, tỷ lệ GDP Mỹ so với Trung Quốc giảm từ khoảng 8,4 lần xuống 1,58 lần."
-      ]
+        "Phản ứng trước xung đột Nga – Ukraine cho thấy khác biệt về lợi ích và liên kết. Farrell và Newman giải thích lợi thế của bên kiểm soát các đầu mối tài chính, công nghệ.",
+        "Trong quan hệ Mỹ – Trung Quốc, “bẫy Thucydides” mà Allison phân tích là lời cảnh báo về rủi ro khi tương quan dịch chuyển. Chính sách và cơ chế quản lý bất đồng vẫn có thể làm thay đổi kết quả."
+      ],
+      18
     ]
   ],
   "phases": [
@@ -59,11 +56,11 @@ window.QDATA[4] = {
       "title": "Hòa hoãn và thích nghi với trật tự thế giới mới",
       "gauge": 100,
       "gaugeLabel": "Áp đảo — “khoảnh khắc đơn cực”",
-      "open": "Liên Xô tan rã (12/1991). Mỹ đối mặt phần dư sức mạnh áp đảo, không có đối trọng.",
+      "open": "Liên Xô tan rã tháng 12/1991. Mỹ duy trì ưu thế tổng hợp, trong khi các nước khác vẫn có ảnh hưởng ở từng lĩnh vực.",
       "us": [
         [
           "Phần dư sức mạnh",
-          "“Khoảnh khắc đơn cực” ⇒ không có đối trọng"
+          "“Khoảnh khắc đơn cực” với ưu thế của Mỹ"
         ],
         [
           "Ưu tiên chính sách",
@@ -71,7 +68,7 @@ window.QDATA[4] = {
         ],
         [
           "Cấu hình quan hệ",
-          "Hòa hoãn với tất cả"
+          "Mở rộng hợp tác và duy trì vai trò dẫn dắt"
         ],
         [
           "Vai trò Mỹ gán cho nước khác",
@@ -119,7 +116,7 @@ window.QDATA[4] = {
         ],
         [
           "Vai trò Mỹ gán cho nước khác",
-          "Mọi nước lớn: đối tác chống khủng bố"
+          "Mở rộng phối hợp chống khủng bố sau ngày 11/9/2001"
         ]
       ],
       "react": [
@@ -393,6 +390,35 @@ window.QDATA[4] = {
       "widget": "phases"
     },
     {
+      "h3": "Khoảng cách kinh tế Mỹ – Trung Quốc thay đổi thế nào?"
+    },
+    {
+      "cases": [
+        [
+          "GDP danh nghĩa",
+          12,
+          [
+            6,
+            7
+          ]
+        ],
+        [
+          "Sức mua tương đương",
+          13,
+          [
+            8
+          ]
+        ],
+        [
+          "Hệ quả an ninh",
+          17,
+          [
+            9
+          ]
+        ]
+      ]
+    },
+    {
       "h3": "Số liệu tham chiếu: chi tiêu quân sự năm 2025 (SIPRI)"
     },
     {
@@ -503,14 +529,14 @@ window.QDATA[4] = {
     {
       "ul": [
         "Chính sách Mỹ chuyển từ <b>bao trùm</b> sang <b>lựa chọn</b>: đòi chia sẻ gánh nặng, từ 2025 gây sức ép cả với đồng minh.",
-        "Không nước lớn nào còn hội nhập vô điều kiện: ưu tiên tự chủ về công nghệ, chuỗi cung ứng.",
+        "Nhiều nước kết hợp hội nhập với tăng tự chủ công nghệ và đa dạng hóa chuỗi cung ứng.",
         "Hình thái liên kết đa dạng: liên minh siết chặt, liên kết không liên minh, đa liên kết.",
         "Công cụ mới: trừng phạt, kiểm soát xuất khẩu, sàng lọc đầu tư, kết nối hạ tầng.",
         "Lĩnh vực cạnh tranh mở rộng từ địa chính trị sang công nghệ, chuỗi cung ứng, tài chính, tiêu chuẩn."
       ]
     },
     {
-      "callout": "Ba kết luận: phần dư sức mạnh của Mỹ thu hẹp nên chính sách chuyển từ bao trùm sang lựa chọn; toàn cầu hóa vừa là nền hợp tác vừa tạo điều kiện cho cạnh tranh; chính sách của giai đoạn trước góp phần tạo ra quan hệ của giai đoạn sau.",
+      "callout": "Ưu thế tương đối có thể thu hẹp ngay khi quy mô tuyệt đối tăng. Để đánh giá ảnh hưởng thực tế, cần xem thêm khả năng huy động nguồn lực, vị trí trong mạng lưới và phản ứng của đối tác.",
       "amber": true
     },
     {

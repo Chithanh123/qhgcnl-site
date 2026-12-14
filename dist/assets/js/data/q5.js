@@ -4,45 +4,49 @@ window.QDATA[5] = {
   "short": "Toàn cầu hóa",
   "title": "Toàn cầu hóa tác động thế nào đến chính sách đối ngoại của các nước lớn?",
   "time": "6–8 phút",
-  "tldr": "Toàn cầu hóa làm vốn, hàng hóa, công nghệ và thông tin lưu chuyển qua biên giới. Nước lớn vừa có lợi ích giữ thị trường mở, vừa phải quản lý rủi ro phụ thuộc. Theo Keohane và Nye, hãy tách <b>độ nhạy</b> trước cú sốc khi chính sách chưa đổi với <b>mức dễ tổn thương</b> sau khi đã tìm cách thích ứng. Bên chịu chi phí thay thế thấp hơn thường có lợi thế mặc cả. Vì vậy chính sách đối ngoại có thể đồng thời thúc đẩy hợp tác, đa dạng hóa nguồn cung và hạn chế tiếp cận một số công nghệ.",
+  "tldr": "Toàn cầu hóa gắn kết các nền kinh tế và xã hội qua dòng hàng hóa, vốn, con người, công nghệ và thông tin. Điều đó làm thay đổi chính sách đối ngoại theo <b>bốn hướng</b>. Nước lớn phải phối hợp xử lý vấn đề chung, coi trọng ngoại giao kinh tế, tính đến an ninh nguồn cung và dung hòa lợi ích trong nước. Keohane và Nye phân biệt độ nhạy trước cú sốc với mức dễ tổn thương sau khi đã điều chỉnh chính sách. Bên khó tìm nguồn thay thế thường chịu sức ép lớn hơn. Trong ngành bán dẫn, Mỹ vừa hỗ trợ sản xuất trong nước vừa kiểm soát một số mặt hàng xuất khẩu từ năm 2022. Hiệu quả còn tùy thuộc lựa chọn của các nước cung cấp thiết bị như Hà Lan.",
   "keywords": [
-    "mạng lưới",
-    "weaponized interdependence",
-    "securitization",
-    "phụ thuộc bất đối xứng",
-    "nút thắt cấu trúc",
-    "liên kết vấn đề"
+    "tuỳ thuộc lẫn nhau phức hợp",
+    "độ nhạy",
+    "mức dễ tổn thương",
+    "ngoại giao kinh tế",
+    "an ninh hóa",
+    "chính trị trong nước"
   ],
   "outline": [
     [
-      "I. Khái niệm toàn cầu hóa",
+      "I. Liên kết xuyên biên giới và quản trị chung",
       [
-        "Sự gia tăng liên kết giữa các nước về kinh tế, con người, thông tin và công nghệ, tới mức việc xảy ra ở một nơi nhanh chóng ảnh hưởng tới nơi khác."
-      ]
+        "Giao thông, công nghệ thông tin và mở cửa sau Chiến tranh Lạnh thúc đẩy giao lưu. Khủng hoảng, dịch bệnh và biến đổi khí hậu cũng tác động qua biên giới.",
+        "Lợi ích quốc gia gắn với khả năng cùng xử lý rủi ro. G20 tại Luân Đôn năm 2009 phối hợp hỗ trợ tín dụng và thương mại."
+      ],
+      4
     ],
     [
-      "II. Tác động lên từng thành tố của chính sách đối ngoại",
+      "II. Ngoại giao kinh tế và chi phí điều chỉnh",
       [
-        "Bối cảnh: thế giới mạng lưới — cú sốc lan nhanh, vấn đề xuyên quốc gia.",
-        "Phân biệt độ nhạy khi chính sách chưa đổi và tính dễ tổn thương sau khi điều chỉnh. So sánh chi phí tìm phương án thay thế của cả hai bên.",
-        "Lợi ích và mục tiêu: kinh tế gắn với an ninh; vùng thỏa thuận rộng hơn, diện tranh chấp cũng rộng hơn.",
-        "Nước lớn kết hợp mở thị trường với sàng lọc đầu tư, trợ cấp, đa dạng hóa nhà cung cấp và kiểm soát một số mặt hàng.",
-        "Tập hợp lực lượng: mở, chồng lấn, đa tầng nấc."
-      ]
+        "Đàm phán mở cửa thị trường, thu hút đầu tư và tiếp cận công nghệ trở thành ưu tiên đối ngoại.",
+        "Theo Keohane và Nye, tuỳ thuộc lẫn nhau phức hợp có nhiều kênh liên hệ, không có thứ bậc vấn đề cố định và vai trò hạn chế của vũ lực trong những quan hệ phù hợp.",
+        "Độ nhạy là chi phí khi chính sách chưa thay đổi. Mức dễ tổn thương là chi phí còn lại sau thích ứng. Hai nước cùng chịu giá năng lượng tăng nhưng có thể khác nhau về khả năng đổi nhà cung cấp."
+      ],
+      8
     ],
     [
-      "III. Phân tích hai mặt",
+      "III. An ninh kinh tế và chính trị trong nước",
       [
-        "Toàn cầu hóa vừa là nền của hợp tác, vừa tạo điều kiện cho cạnh tranh.",
-        "Giới hạn: phụ thuộc chỉ kiềm chế khi còn lòng tin tối thiểu và kỳ vọng thương mại thuận lợi."
-      ]
+        "Bên kiểm soát đầu mối mạng lưới có thể thu thập thông tin hoặc hạn chế tiếp cận. Rủi ro này thúc đẩy đa dạng hóa và an ninh hóa một số lĩnh vực.",
+        "Doanh nghiệp xuất khẩu, người tiêu dùng và ngành chịu cạnh tranh từ nhập khẩu hưởng lợi khác nhau, tạo sức ép lên chính sách mở cửa."
+      ],
+      10
     ],
     [
-      "IV. Kết luận",
+      "IV. Từ hội nhập đến quản lý rủi ro trong quan hệ Mỹ – Trung Quốc",
       [
-        "Chính sách nước lớn chuyển từ bao trùm sang lựa chọn, từ địa chính trị sang địa kinh tế và địa công nghệ.",
-        "Liên hệ Mỹ · Đặt ba mốc cạnh nhau. Trung Quốc gia nhập WTO năm 2001. Mỹ áp thuế bổ sung lên một số hàng Trung Quốc năm 2018 và siết xuất khẩu một số công nghệ bán dẫn năm 2022. Washington vừa hưởng lợi từ thương mại, vừa lo ngại sự phụ thuộc trong lĩnh vực nhạy cảm."
-      ]
+        "Trung Quốc gia nhập WTO năm 2001. Mỹ áp thuế bổ sung theo Điều 301 từ 2018, hỗ trợ sản xuất và tăng kiểm soát xuất khẩu bán dẫn năm 2022.",
+        "Trung Quốc đề ra tuần hoàn kép năm 2020 và kiểm soát xuất khẩu một số mặt hàng đất hiếm từ tháng 4/2025.",
+        "Quy định cấp phép của Hà Lan từ tháng 9/2023 cho thấy vai trò nước thứ ba. Nhu cầu hợp tác và sức ép giảm rủi ro cùng tồn tại."
+      ],
+      14
     ]
   ],
   "glob": [
@@ -63,7 +67,7 @@ window.QDATA[5] = {
         "Thước đo dịch chuyển: lãnh thổ, quân sự → vị trí trong mạng lưới tài chính, công nghệ, chuỗi cung ứng (Strange; Farrell & Newman).",
         "Nước nhỏ về dân số vẫn có ảnh hưởng lớn ở lĩnh vực hẹp: Nhật ở một số khâu thiết yếu của chuỗi bán dẫn; EU ở quy chuẩn.",
         "Phụ thuộc bất đối xứng: bên ít dễ tổn thương có công cụ ép (Keohane & Nye; Hirschman).",
-        "Từ sau 2008, kinh tế bị an ninh hóa (Buzan và cộng sự); phụ thuộc bị “vũ khí hóa”."
+        "Sau 2008, xu hướng xem xét một số quan hệ kinh tế từ góc độ an ninh ngày càng rõ. Trong mạng lưới tập trung, bên kiểm soát đầu mối có thể gây sức ép."
       ]
     },
     {
@@ -81,7 +85,7 @@ window.QDATA[5] = {
       "sub": "từ bao trùm sang lựa chọn",
       "items": [
         "Công cụ mới: trừng phạt, kiểm soát xuất khẩu, sàng lọc đầu tư, kết nối hạ tầng, thuế quan.",
-        "Cách thức: không nước lớn nào còn hội nhập vô điều kiện, kể cả Mỹ; hợp tác theo từng lĩnh vực và kèm điều kiện.",
+        "Các nước lựa chọn mức độ mở cửa theo ngành và tìm thêm nhà cung cấp để hạn chế rủi ro.",
         "Quyền lực quy chuẩn: doanh nghiệp toàn cầu áp tiêu chuẩn EU vì duy trì hai tiêu chuẩn song song tốn kém hơn.",
         "Chính trị trong nước lọc sức ép: nhóm chịu thiệt từ toàn cầu hóa tạo sức ép bảo hộ (Autor và cộng sự)."
       ]
@@ -138,7 +142,7 @@ window.QDATA[5] = {
       "callout": "<b>Toàn cầu hóa</b> là sự gia tăng liên kết giữa các nước về kinh tế, con người, thông tin và công nghệ, tới mức việc xảy ra ở một nơi nhanh chóng ảnh hưởng tới nơi khác."
     },
     {
-      "p": "Để phân tích tác động, đi qua từng thành tố của công thức <b>CSĐN = Bối cảnh + Mục tiêu (Sức mạnh + Lợi ích)</b>, rồi đến công cụ và tập hợp lực lượng. Bấm vào từng ô dưới đây."
+      "p": "Xét những thay đổi về bối cảnh, sức mạnh, lợi ích, công cụ và cách tập hợp lực lượng để lý giải bốn tác động của toàn cầu hóa."
     },
     {
       "widget": "glob-formula"
@@ -182,7 +186,7 @@ window.QDATA[5] = {
           [
             "Kinh tế và an ninh",
             "Tương đối tách bạch",
-            "Kinh tế bị an ninh hóa"
+            "An ninh hóa một số ngành công nghệ và nguồn cung thiết yếu"
           ]
         ],
         "first": true
@@ -198,7 +202,7 @@ window.QDATA[5] = {
       "china": "Tháng 4/2025, Trung Quốc kiểm soát xuất khẩu một số đất hiếm và nam châm. Theo IEA, một số hãng ô tô ở nước ngoài phải giảm sản xuất. Vị trí tập trung ở một khâu tạo sức ép trước mắt, nhưng cũng khiến khách hàng tìm nguồn thay thế về lâu dài."
     },
     {
-      "p": "<b>Điều kiện của Copeland:</b> chi phí cắt đứt quan hệ chỉ kiềm chế khi còn lòng tin tối thiểu và kỳ vọng thương mại thuận lợi. Khi kỳ vọng xấu đi, phụ thuộc cao lại thúc đẩy hành động cứng rắn — ví dụ khí đốt Đức – Nga năm 2022."
+      "p": "<b>Kỳ vọng thương mại theo Copeland.</b> Triển vọng tiếp tục giao thương làm tăng lợi ích của việc giữ quan hệ ổn định. Khi dự đoán nguồn cung sẽ gián đoạn, một nước có thể coi sự gắn kết hiện tại là rủi ro và điều chỉnh chính sách sớm."
     },
     {
       "h": "IV. Phân tích hai mặt"
@@ -233,6 +237,37 @@ window.QDATA[5] = {
     {
       "callout": "Nhận xét · <b>toàn cầu hóa vừa là nền hợp tác, vừa tạo điều kiện cho cạnh tranh</b>.",
       "amber": true
+    },
+    {
+      "h3": "Ngoại giao kinh tế và quản lý rủi ro"
+    },
+    {
+      "cases": [
+        [
+          "Lợi ích trong nước",
+          10,
+          [
+            1
+          ]
+        ],
+        [
+          "Công nghệ và đất hiếm",
+          12,
+          [
+            3,
+            4,
+            6,
+            7
+          ]
+        ],
+        [
+          "Thiết bị của Hà Lan",
+          13,
+          [
+            5
+          ]
+        ]
+      ]
     },
     {
       "h": "V. Kết luận"
@@ -288,19 +323,19 @@ window.QDATA[5] = {
     },
     {
       "q": "Vì sao từ sau 2008 kinh tế bị an ninh hóa?",
-      "a": "Khủng hoảng tài chính 2008 cho thấy phụ thuộc có thể trở thành rủi ro; cạnh tranh nước lớn quay lại biến chip, đất hiếm, dữ liệu thành vấn đề an ninh; đại dịch và chiến tranh làm đứt gãy chuỗi cung ứng. Kết quả là “Economic security is national security”: thương mại, đầu tư, công nghệ bị nhìn qua lăng kính an ninh quốc gia."
+      "a": "Khủng hoảng tài chính 2008 cho thấy rủi ro lan truyền qua mạng lưới. Khi cạnh tranh công nghệ gia tăng, các nước chú ý hơn đến an toàn nguồn cung và bảo vệ dữ liệu. Chiến lược An ninh quốc gia Mỹ năm 2017 nêu rõ mối liên hệ giữa an ninh kinh tế và an ninh quốc gia."
     },
     {
       "q": "Cho ví dụ vị trí trong mạng lưới tạo ra sức mạnh.",
       "a": "Thị trường USD giúp nhiều doanh nghiệp giao dịch với nhau. Khi một ngân hàng phụ thuộc vào khả năng thanh toán bằng USD qua các ngân hàng đại lý, nguy cơ mất quyền tiếp cận tạo sức ép. Hiệu quả tùy vào chi phí thay thế. Vẫn có các giao dịch bằng đồng tiền khác."
     },
     {
-      "q": "Vì sao các nước lớn không còn hội nhập vô điều kiện?",
+      "q": "Vì sao nhiều nước lớn điều chỉnh cách thức hội nhập?",
       "a": "Vì tương quan sức mạnh đã thay đổi: khoảng cách thu hẹp làm nước dẫn đầu lo mất ưu thế; nghi kỵ tăng khiến phụ thuộc bị đọc là rủi ro; chính trị trong nước tạo sức ép bảo hộ. Vì thế các nước ưu tiên tự chủ công nghệ, đa dạng hóa chuỗi cung ứng và hợp tác kèm điều kiện."
     },
     {
       "q": "Toàn cầu hóa tác động thế nào tới tập hợp lực lượng?",
-      "a": "Răn đe hạt nhân và tuỳ thuộc lẫn nhau khiến khối khép kín quá tốn kém; ý thức hệ suy giảm nên chất kết dính là mối đe dọa và lợi ích, đổi theo vấn đề; không có mối đe dọa chung rõ ràng. Kết quả: tập hợp mở, thành viên chồng lấn, đa tầng nấc — Ấn Độ ở cả Bộ Tứ và BRICS."
+      "a": "Một nước có thể cần các đối tác khác nhau cho từng mục tiêu phát triển, an ninh và công nghệ. Vì vậy thành viên các cơ chế có thể chồng lấn, như Ấn Độ tham gia cả Bộ Tứ và BRICS."
     }
   ],
   "tip": "Đi từ cú sốc ban đầu tới chi phí còn lại sau điều chỉnh. Sau đó giải thích vì sao một chính phủ muốn phối hợp và khi nào họ chuyển sang hạn chế có chọn lọc.",
@@ -346,6 +381,14 @@ window.QDATA[5] = {
       [
         "Hà Lan · Kiểm soát xuất khẩu thiết bị sản xuất bán dẫn năm 2023",
         "https://www.government.nl/binaries/government/documenten/reports/2024/11/22/dutch-export-policy-on-strategic-goods-in-2023/dutch-export-control-policy-on-strategic-goods-in-2023.pdf#page=29"
+      ],
+      [
+        "Bộ Thương mại Mỹ · Kiểm soát xuất khẩu bán dẫn năm 2022",
+        "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+      ],
+      [
+        "IEA · Đất hiếm và rủi ro chuỗi cung ứng",
+        "https://www.iea.org/reports/rare-earth-elements/executive-summary"
       ]
     ]
   }

@@ -88,6 +88,40 @@ for (const [type,key] of media) {
 for(const k of fs.readdirSync(join(base,"assets/img")))assert(CREDITS[k]?.author&&CREDITS[k].url,k);
 assert(CHINA.gdp.length===35&&CHINA.sources.every(s=>s[1].startsWith("https://")));
 const {READINGS,PAIR_FACTS,DOCUMENTS}=ctx.window;
+// Outlines and exercises index contiguous sections of the same spoken answer.
+let sectionCount=0,caseCount=0;
+for(const {n} of QLIST){
+  const {outline,blocks,tldr,review}=QDATA[n];
+  let first=0;
+  assert(tldr.split(/\s+/).length>=90 && tldr.split(/\s+/).length<=165,"Quick answer "+n);
+  for(const [index,[title,bullets,end]] of outline.entries()){
+    const part=index+1;
+    assert(title && bullets.length>=2 && bullets.every(x=>x.trim()),"Outline "+n+"/"+part);
+    assert(Number.isInteger(end) && end>first && end<=READINGS[n].length,"Paragraphs "+n+"/"+part);
+    for(const pool of [QUIZ,CARDS])assert(pool.some(x=>x.n===n && x.part===part),"Missing practice "+n+"/"+part);
+    first=end;
+    sectionCount++;
+  }
+  assert.equal(first,READINGS[n].length,"Unmapped end of reading "+n);
+  const cases=blocks.flatMap(b=>b.cases||[]);
+  assert(cases.length>=3,"Missing case study "+n);
+  for(const [label,paragraph,refs] of cases){
+    assert(label && READINGS[n][paragraph-1] && refs.length && refs.every(id=>review.reading[id-1]),"Case "+n+"/"+label);
+    caseCount++;
+  }
+}
+for(const item of [...QUIZ,...CARDS]){
+  assert(Number.isInteger(item.part) && QDATA[item.n]?.outline[item.part-1],"Invalid section "+item.n+"/"+item.part);
+  assert(!/undefined|phụ thuộc lẫn nhau|vũ khí hóa sự phụ thuộc|khóa mục tiêu/i.test(JSON.stringify(item)));
+}
+for(const [pool,key] of [[QUIZ,"t"],[CARDS,"f"]]){
+  assert.equal(new Set(pool.map(x=>x.n+" "+x[key])).size,pool.length,"Duplicate practice prompt");
+}
+for(const item of QUIZ)assert(item.a.length===4 && item.a.every(x=>x.trim()),item.t);
+assert.equal(QDATA[7].blocks.find(b=>b.table?.head[0]==="Nguyên nhân").table.rows.length,3);
+assert(QDATA[9].features.some(row=>row.join(" ").includes("chưa hình thành liên minh phòng thủ chính thức mới")));
+assert(READINGS[2].some(p=>p.includes("tháng 3/2026") && p.includes("quý IV/2025")));
+console.log("Checked",sectionCount,"outline sections covering",Object.values(READINGS).flat().length,"paragraphs and",caseCount,"sourced case selections.");
 // Check key examples as well as length so an expanded answer cannot silently lose them.
 const readingTopics=[
   [],

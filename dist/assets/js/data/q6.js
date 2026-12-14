@@ -4,7 +4,7 @@ window.QDATA[6] = {
   "short": "Hợp tác hay xung đột",
   "title": "Điều gì khiến các nước lớn chọn xung đột hay hợp tác?",
   "time": "8–10 phút",
-  "tldr": "Có thể chia <b>sáu nhân tố</b> thành ba phạm vi. Bên trong quan hệ có tương quan sức mạnh, cấu trúc lợi ích và nhận thức về nhau. Bên ngoài có bên thứ ba và bối cảnh quốc tế. Trong mỗi nước, chính trị nội địa ảnh hưởng đến cách chuyển sức ép thành chính sách. Dịch chuyển sức mạnh dễ dẫn tới đối đầu hơn khi đi cùng bất mãn và nghi kỵ. Khi hai bên còn cần nhau, có thể kiểm tra việc thực hiện và dự kiến tiếp tục gặp nhau, hợp tác dễ duy trì hơn.",
+  "tldr": "Để giải thích vì sao hai nước vừa hợp tác vừa xung đột, cần xét từng vấn đề và <b>sáu nhân tố ở ba phạm vi</b>. Trong quan hệ song phương, đó là tương quan sức mạnh, cấu trúc lợi ích và lòng tin. Bên ngoài có tác động của bên thứ ba và bối cảnh quốc tế, kể cả thể chế đa phương. Trong mỗi nước, chính trị nội bộ quyết định mức nhượng bộ có thể chấp nhận. Kỳ vọng tiếp tục trao đổi khuyến khích hợp tác, còn lo ngại đối tác giành ưu thế có thể thu hẹp khả năng thỏa thuận. Mỹ và Trung Quốc vẫn cạnh tranh về công nghệ nhưng cùng ra Tuyên bố Sunnylands về khí hậu và nhất trí nối lại liên lạc quân sự tại Woodside tháng 11/2023.",
   "keywords": [
     "vùng thỏa thuận",
     "issue linkage",
@@ -16,43 +16,38 @@ window.QDATA[6] = {
   ],
   "outline": [
     [
-      "I. Đặt vấn đề",
+      "I. Lựa chọn theo vấn đề và tương quan sức mạnh",
       [
-        "Xung đột và hợp tác là hai mặt của một đồng xu; nước lớn vừa là đối thủ vừa là người đồng quản trị.",
-        "Phổ: hài hòa – hợp tác – cạnh tranh – xung đột – chiến tranh; “kiềm chế” là chiến lược, không phải trạng thái quan hệ."
-      ]
+        "Hợp tác đòi hỏi điều chỉnh chính sách. Cùng một cặp có thể bất đồng về thương mại và phối hợp về khí hậu.",
+        "Sáu nhân tố thuộc ba phạm vi gồm quan hệ song phương, môi trường bên ngoài và chính trị trong nước. Trước hết, xét cả tương quan sức mạnh lẫn tốc độ thay đổi. Dịch chuyển nhanh dễ gây lo ngại khi đi cùng nghi kỵ."
+      ],
+      5
     ],
     [
-      "II. Sáu điều kiện (ba phạm vi)",
+      "II. Lợi ích, kỳ vọng và nhận thức",
       [
-        "Phạm vi nội tại quan hệ: tương quan sức mạnh; cấu trúc lợi ích và mức độ phụ thuộc; nhận thức về nhau.",
-        "Phạm vi bên ngoài: bên thứ ba; bối cảnh quốc tế.",
-        "Phạm vi bên trong: chính trị trong nước.",
-        "Chính trị trong nước là bộ lọc. Ghép hai nhân tố để giải thích một lựa chọn cụ thể, chẳng hạn sức mạnh với nhận thức, hay lợi ích với bối cảnh."
-      ]
+        "Lợi ích bổ sung và liên kết các vấn đề có thể mở rộng vùng thỏa thuận. Lo ngại bên kia được lợi nhiều hơn có thể cản trở hợp tác dù cả hai cùng có lợi.",
+        "Theo Copeland, kỳ vọng về trao đổi trong tương lai ảnh hưởng đến cách đánh giá chi phí gián đoạn hiện tại.",
+        "Thiếu lòng tin có thể tạo thế lưỡng nan an ninh khi bên kia coi biện pháp tự bảo vệ là mối đe dọa."
+      ],
+      9
     ],
     [
-      "III. Hai ngưỡng giới hạn",
+      "III. Bên thứ ba, môi trường quốc tế và nội bộ",
       [
-        "Ngưỡng liên minh gắn với chi phí cam kết, nguy cơ bị kéo vào tranh chấp và mất tự chủ.",
-        "Ngưỡng chiến tranh trực tiếp quy mô lớn gắn với chi phí, rủi ro leo thang và khả năng mặc cả. Đây là giới hạn để phân tích, không phải bảo đảm kết quả."
-      ]
+        "Bên thứ ba có thể tạo lợi ích chung hoặc làm sâu thêm bất đồng. Khủng hoảng tạo nhu cầu phối hợp, thể chế hỗ trợ trao đổi thông tin và giám sát.",
+        "Theo Putnam, thỏa thuận phải có khả năng được chấp nhận cả ở bàn đàm phán quốc tế và trong nước."
+      ],
+      12
     ],
     [
-      "IV. Ví dụ minh họa",
+      "IV. Mỹ – Trung Quốc giai đoạn 2018–2024",
       [
-        "Quan hệ Mỹ – Nga qua ba giai đoạn.",
-        "Khủng hoảng Triều Tiên từ năm 2002, các vòng đàm phán sáu bên từ 2003 đến 2008.",
-        "Đối chiếu lựa chọn của Mỹ và Trung Quốc về công nghệ và khí hậu trong giai đoạn 2018–2024."
-      ]
-    ],
-    [
-      "V. Kết luận",
-      [
-        "Lựa chọn duy lý nhằm tối ưu hóa lợi ích và bảo toàn vị thế trong môi trường vô chính phủ.",
-        "Trò chơi động cơ hỗn hợp: vừa hợp tác, vừa cạnh tranh và kiềm chế lẫn nhau.",
-        "Liên hệ Mỹ · Trong công nghệ, lo ngại về chuyển dịch sức mạnh, cách nhìn về ý đồ của đối phương và sức ép bảo vệ ngành trong nước khiến Mỹ chọn hạn chế. Với khí hậu, hai nước đều chịu thiệt hại nếu không hành động. Tuyên bố Sunnylands năm 2023 xác lập các hướng phối hợp trước COP28."
-      ]
+        "Cạnh tranh công nghệ gắn với lợi thế tương đối và đối tác trong chuỗi cung ứng. Bộ Tứ tác động đến tính toán khu vực. Thỏa thuận thương mại giai đoạn một tháng 1/2020 vẫn để lại nhiều biện pháp thuế quan.",
+        "Tháng 11/2023, Sunnylands đề cập chuyển đổi năng lượng và khí mê-tan. Woodside ghi nhận nhất trí nối lại liên lạc quân sự cấp cao.",
+        "Động cơ hỗn hợp khiến hai bên vừa muốn tránh tổn thất vừa tranh giành lợi thế. Liên minh phòng thủ và chiến tranh trực tiếp quy mô lớn là hai ngưỡng cần giải thích theo hoàn cảnh."
+      ],
+      17
     ]
   ],
   "simFactors": [
@@ -65,7 +60,7 @@ window.QDATA[6] = {
     },
     {
       "no": "NT2",
-      "n": "Lợi ích và phụ thuộc",
+      "n": "Lợi ích và tuỳ thuộc lẫn nhau",
       "w": 18,
       "c": "Vùng thỏa thuận rộng; tuỳ thuộc lẫn nhau",
       "x": "Va chạm lợi ích cốt lõi; lo lợi ích tương đối"
@@ -189,11 +184,11 @@ window.QDATA[6] = {
     [
       "1. Tương quan sức mạnh và tốc độ dịch chuyển",
       "Khoảng cách an toàn, ổn định; cần tập hợp lực lượng để cân bằng mối đe dọa lớn hơn.",
-      "Thu hẹp nhanh; bên đang lên bất mãn với hệ thống, muốn viết lại luật chơi."
+      "Tương quan thay đổi nhanh, đi cùng nghi ngại về ý định của bên kia."
     ],
     [
-      "2. Cấu trúc lợi ích và mức độ phụ thuộc",
-      "Vùng thỏa thuận (lợi ích trùng hoặc bổ trợ); liên kết vấn đề; tuỳ thuộc lẫn nhau phức hợp.",
+      "2. Cấu trúc lợi ích và mức độ tuỳ thuộc lẫn nhau",
+      "Lợi ích trùng hoặc bổ sung, có thể liên kết vấn đề và kỳ vọng trao đổi lâu dài.",
       "Va chạm lợi ích cốt lõi; lo lợi ích tương đối lấn át lợi ích tuyệt đối."
     ],
     [
@@ -221,11 +216,11 @@ window.QDATA[6] = {
     "up": [
       [
         "Cân bằng mối đe dọa — Walt (1987)",
-        "Liên minh chỉ hình thành khi có mối đe dọa chung đủ cấp bách."
+        "Mối đe dọa chung đủ lớn có thể tạo động lực liên minh."
       ],
       [
         "Tự chủ đổi lấy an ninh — Morrow (1991)",
-        "Không nước lớn nào muốn làm bên yếu thế hơn trong liên minh."
+        "Một nước cân nhắc giữa lợi ích an ninh và phần tự chủ phải chia sẻ."
       ],
       [
         "Lưỡng nan liên minh — Snyder (1984)",
@@ -243,15 +238,15 @@ window.QDATA[6] = {
       ],
       [
         "Răn đe hạt nhân — Snyder (1965); Jervis (1989)",
-        "Khả năng hủy diệt lẫn nhau làm chiến tranh hạt nhân trở nên phi lý → ổn định ở nấc cao nhất; nhưng vì thế các bên bớt sợ hậu quả ở nấc thấp hơn."
+        "Chi phí leo thang rất lớn có thể khuyến khích các bên kiềm chế."
       ],
       [
         "Nghịch lý ổn định – bất ổn",
-        "Ổn định ở tầng trên tạo ra bất ổn ở tầng dưới: khủng hoảng, chiến tranh ủy nhiệm."
+        "Nguy cơ chiến tranh trực tiếp giảm vẫn có thể đi cùng cạnh tranh quyết liệt ở mức thấp hơn."
       ],
       [
         "Công cụ dưới ngưỡng — Baldwin (1985); Farrell & Newman (2019)",
-        "Cưỡng ép kinh tế ít tốn kém hơn, đảo ngược được, vẫn đủ gây sức ép."
+        "Sức ép kinh tế có thể được sử dụng khi các bên muốn tránh đối đầu trực tiếp. Hiệu quả còn tùy phương án thay thế."
       ]
     ]
   },
@@ -288,7 +283,7 @@ window.QDATA[6] = {
           "NATO không kích Nam Tư; Nga tạm ngừng quan hệ với NATO"
         ]
       ],
-      "why": "NT1: Nga suy yếu, Mỹ không có đối trọng → Nga thích nghi và tìm hội nhập. NT2: Nga cần vốn và thể chế phương Tây. NT3: Kosovo và NATO mở rộng để lại nghi kỵ — điều này đặt nền cho suy nghĩ xét lại."
+      "why": "Nga suy yếu trong khi Mỹ giữ ưu thế tổng hợp. Nga có nhu cầu hội nhập và tiếp cận vốn. Kosovo và NATO mở rộng năm 1999 làm gia tăng nghi kỵ."
     },
     {
       "t": "2001–2008: hợp tác rồi thất vọng",
@@ -412,7 +407,7 @@ window.QDATA[6] = {
       [
         "12/2008",
         "Dừng",
-        "Bế tắc về kiểm chứng; Nhật Bản không góp viện trợ năng lượng; chính quyền Bush sắp mãn nhiệm; văn kiện nguyên tắc chưa bao giờ được thông qua."
+        "Các bên chưa thống nhất về kiểm chứng để triển khai cam kết. Cần phân biệt bế tắc này với Tuyên bố chung đã đạt được năm 2005."
       ]
     ],
     "actors": [
@@ -518,6 +513,36 @@ window.QDATA[6] = {
       "h": "IV. Ví dụ minh họa"
     },
     {
+      "h3": "Mỹ – Trung Quốc giai đoạn 2018–2024"
+    },
+    {
+      "cases": [
+        [
+          "Công nghệ",
+          13,
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          "Thương mại và Bộ Tứ",
+          14,
+          [
+            4
+          ]
+        ],
+        [
+          "Sunnylands và Woodside",
+          15,
+          [
+            5,
+            7
+          ]
+        ]
+      ]
+    },
+    {
       "h3": "Quan hệ Mỹ – Nga qua ba giai đoạn"
     },
     {
@@ -591,19 +616,19 @@ window.QDATA[6] = {
     },
     {
       "q": "Vì sao tuỳ thuộc lẫn nhau đôi khi không ngăn được xung đột?",
-      "a": "Theo Copeland, chi phí cắt đứt quan hệ chỉ kiềm chế khi còn lòng tin tối thiểu và kỳ vọng thương mại thuận lợi. Khi kỳ vọng xấu đi, bên phụ thuộc hơn có động cơ hành động sớm trước khi bị cắt — ví dụ khí đốt Đức – Nga năm 2022. Nghi kỵ quyết định phụ thuộc vận hành theo chiều nào."
+      "a": "Theo Copeland, kỳ vọng về thương mại trong tương lai ảnh hưởng đến cách các nước đánh giá lợi ích của trao đổi hiện tại. Lo ngại mất nguồn cung có thể thúc đẩy hành động sớm. Cần xét thêm lợi ích tương đối và mức độ tin cậy."
     },
     {
       "q": "Giải thích nghịch lý ổn định – bất ổn.",
-      "a": "Răn đe hạt nhân làm chiến tranh tổng lực trở nên phi lý, tạo ổn định ở nấc cao nhất. Nhưng chính vì tin rằng không ai dám leo thang hạt nhân, các bên bớt sợ hậu quả của xung đột ở các nấc thấp hơn — khủng hoảng, cưỡng ép, chiến tranh ủy nhiệm. Ổn định ở tầng trên tạo bất ổn ở tầng dưới (Snyder; Jervis)."
+      "a": "Theo lập luận về nghịch lý ổn định – bất ổn, khi tin rằng đối phương muốn tránh chiến tranh quy mô lớn, một bên có thể chấp nhận rủi ro cao hơn trong tranh chấp ở mức thấp. Mức độ leo thang còn tùy nhận thức, kênh liên lạc và hành động của hai bên."
     },
     {
-      "q": "Vì sao nước lớn hợp tác nhưng không liên minh?",
-      "a": "Vì liên minh là cam kết hợp tác ở tầng sâu nhất với chi phí lớn nhất: sợ bị kéo vào tranh chấp của đồng minh (Snyder), không muốn làm bên yếu thế hơn (Morrow), lo lợi ích tương đối (Grieco), và không có mối đe dọa chung đủ cấp bách để bù lại (Walt)."
+      "q": "Vì sao một số đối tác hợp tác sâu rộng mà vẫn dè dặt với liên minh mới?",
+      "a": "Nước tham gia muốn được hỗ trợ khi cần, đồng thời muốn giữ quyền tự chủ và tránh bị lôi kéo vào tranh chấp của đối tác. Động lực liên minh còn tùy nhận thức về mối đe dọa chung và cách phân chia lợi ích."
     },
     {
       "q": "Áp dụng sáu điều kiện cho quan hệ Mỹ – Ấn Độ từ 1998 đến nay.",
-      "a": "1998: Ấn Độ thử hạt nhân, Mỹ trừng phạt (lợi ích cốt lõi va chạm, nghi kỵ). Từ 2005: nhận thức cải thiện, Mỹ cần Ấn Độ làm đối tác ở châu Á (bên thứ ba), lợi ích hội tụ về hạt nhân dân sự và thương mại. Từ 2008: Ấn Độ tăng sức mạnh nhanh nhưng Mỹ coi là cơ hội hơn là đe dọa vì không nghi kỵ — minh họa sức mạnh × nhận thức. Ấn Độ vẫn đa liên kết, không liên minh: dừng dưới ngưỡng trên."
+      "a": "Mỹ áp dụng trừng phạt sau khi Ấn Độ thử hạt nhân năm 1998. Từ năm 2005, lợi ích về thương mại và hợp tác hạt nhân dân sự hội tụ rõ hơn, dẫn đến thỏa thuận năm 2008. Ấn Độ vẫn duy trì quan hệ với nhiều đối tác. Hai nước phát triển quan hệ đối tác chiến lược mà chưa ký hiệp ước phòng thủ chung."
     }
   ],
   "tip": "Nói rõ sáu điều kiện thuộc ba phạm vi, mỗi điều kiện có hai chiều. Sau đó nêu hai ngưỡng. Dành phút cuối cho một ví dụ đi xuyên ba giai đoạn.",
@@ -645,6 +670,14 @@ window.QDATA[6] = {
       [
         "Bộ Ngoại giao Trung Quốc · Kết quả cuộc gặp Woodside năm 2023",
         "https://www.fmprc.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202311/t20231116_11181442.html"
+      ],
+      [
+        "Bộ Thương mại Mỹ · Kiểm soát xuất khẩu bán dẫn năm 2022",
+        "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+      ],
+      [
+        "Bộ Ngoại giao Mỹ · Tuyên bố Sunnylands năm 2023",
+        "https://2021-2025.state.gov/sunnylands-statement-on-enhancing-cooperation-to-address-the-climate-crisis/"
       ]
     ]
   }

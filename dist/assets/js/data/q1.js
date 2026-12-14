@@ -4,7 +4,7 @@ window.QDATA[1] = {
   "short": "Khái niệm nước lớn",
   "title": "Thế nào là một nước lớn?",
   "time": "5–7 phút",
-  "tldr": "“Nước lớn” là khái niệm <b>tương quan</b>. Cần nói rõ lớn về mặt nào, so với ai và ở thời điểm nào. Có ba tiêu chí. Chủ thể sở hữu <b>sức mạnh vượt trội</b>, sử dụng sức mạnh đó để theo đuổi chính sách đối ngoại mang <b>tư duy bá quyền</b> và chủ động <b>kiến tạo ảnh hưởng ở cấp hệ thống</b>. Waltz nhìn vào phân bố năng lực. Bull còn xét năng lực quân sự hàng đầu và sự thừa nhận của các nước khác về quyền và trách nhiệm đặc biệt đối với trật tự quốc tế.",
+  "tldr": "Để nhận diện một <b>nước lớn</b>, cần hỏi nước đó mạnh về mặt nào, so với ai và vào thời điểm nào. Các học giả chú ý đến tiềm lực, phạm vi hành động và sự thừa nhận quốc tế. Ở đây, tôi xét ba điều kiện gồm <b>sức mạnh tổng hợp vượt trội</b>, tư duy bá quyền thể hiện ở ý muốn định hình trật tự và khả năng tác động ở cấp hệ thống. Chẳng hạn, dân số và tài nguyên tạo nền tảng cho Mỹ. Vai trò của Mỹ tại Hội nghị Bretton Woods năm 1944 cho thấy cách Mỹ cùng các nước khác chuyển tiềm lực thành ảnh hưởng lâu dài thông qua thể chế. Theo nghĩa rộng, có thể xét cả EU trong những lĩnh vực các thành viên đã trao thẩm quyền chung.",
   "keywords": [
     "major power",
     "sức mạnh tổng hợp",
@@ -15,57 +15,39 @@ window.QDATA[1] = {
   ],
   "outline": [
     [
-      "I. Tiếp cận khái niệm",
+      "I. Phạm vi so sánh",
       [
-        "“Nước lớn” chưa có định nghĩa thống nhất — là khái niệm mang tính so sánh tương quan.",
-        "Hai chiều đo: LỚN VỀ CÁI GÌ (sức mạnh tổng hợp) và LỚN SO VỚI AI (vị thế, tầm ảnh hưởng).",
-        "Nghĩa rộng: major power — gồm cả thực thể liên quốc gia như Liên minh châu Âu."
-      ]
+        "Xác định phương diện, đối tượng và thời điểm so sánh. Tiềm lực phải đặt trong tương quan với khả năng tác động đến lựa chọn của nước khác.",
+        "Theo nghĩa rộng của major power, xét Mỹ, Trung Quốc, Nga, Nhật Bản, Ấn Độ và EU. EU có thẩm quyền chung khác nhau theo lĩnh vực."
+      ],
+      3
     ],
     [
-      "II. Các quan điểm học giả",
+      "II. Ba cách nhận diện vị thế",
       [
-        "Dựa vào năng lực: Waltz (1979), Mearsheimer (2001).",
-        "Dựa vào hành vi và phạm vi lợi ích: Levy (1983), Volgy (2011).",
-        "Dựa vào sự thừa nhận: English School — Bull (1977).",
-        "Góc nhìn tổng hợp: Copenhagen School — Buzan & Wæver (2003)."
-      ]
+        "Waltz xét phân bố năng lực tổng hợp. Mearsheimer đặc biệt coi trọng năng lực quân sự.",
+        "Levy chú ý đến hành vi và phạm vi lợi ích. Buzan và Wæver phân biệt ảnh hưởng khu vực với vai trò trong tính toán ở cấp hệ thống.",
+        "Bull kết hợp thực lực quân sự với sự thừa nhận quyền và trách nhiệm đặc biệt. Volgy lưu ý độ lệch giữa vị thế và thực lực. Theo Gilpin, lợi ích kỳ vọng và chi phí ảnh hưởng đến ý định thay đổi trật tự."
+      ],
+      6
     ],
     [
-      "III. Định nghĩa khái quát",
+      "III. Điều kiện để chuyển tiềm lực thành ảnh hưởng",
       [
-        "Chủ thể có tiềm lực, sức mạnh và ảnh hưởng vượt trội trên nhiều lĩnh vực, qua đó có khả năng tác động, chi phối, định hình hành vi của quốc gia khác và sự vận động của hệ thống."
-      ]
+        "Keohane và Nye chú ý đến thể chế, khả năng định hình chương trình nghị sự và sức hút. Cách tiếp cận Mác-xít và lý thuyết hệ thống thế giới lưu ý quan hệ trung tâm – ngoại vi.",
+        "Khung phân tích ở đây xét sức mạnh tổng hợp vượt trội, tư duy bá quyền và ảnh hưởng ở cấp hệ thống. Các trường phái có cách đánh giá khác nhau.",
+        "Đối chiếu thế mạnh kinh tế, công nghệ của Nhật Bản và EU với vai trò an ninh của Nga để thấy sự chênh lệch giữa các mặt của sức mạnh."
+      ],
+      9
     ],
     [
-      "IV. Ba điều kiện làm nên nước lớn",
+      "IV. Vận dụng vào Mỹ",
       [
-        "Sức mạnh vượt trội tạo khả năng theo đuổi lợi ích vượt ra ngoài biên giới.",
-        "Tư duy bá quyền thể hiện ở tham vọng định hình trật tự và luật chơi.",
-        "Chủ động kiến tạo ảnh hưởng cấp hệ thống. Dùng phản ứng của nước khác để đánh giá kết quả."
-      ]
-    ],
-    [
-      "V. Nhóm tiêu chí",
-      [
-        "Nền tảng (hỗ trợ): lãnh thổ – dân số; tài nguyên thiên nhiên.",
-        "Cốt lõi (quyết định): sức mạnh tổng hợp vượt trội; khả năng chi phối và sự thừa nhận quốc tế.",
-        "Các nước lớn có thế mạnh khác nhau. Nhật nổi bật về công nghệ, Nga có ảnh hưởng an ninh lớn so với quy mô kinh tế."
-      ]
-    ],
-    [
-      "VI. Quá trình hình thành nước lớn",
-      [
-        "Tiềm năng + tham vọng, tầm nhìn + hoàn cảnh lịch sử.",
-        "Ví dụ: Tây Ban Nha (thế kỷ 16–17), Anh (Pax Britannica 1851–1914), Hoa Kỳ."
-      ]
-    ],
-    [
-      "VII. Kết luận",
-      [
-        "Địa vị nước lớn có thể thay đổi. Quân sự vẫn quan trọng bên cạnh kinh tế, công nghệ, thể chế và sức hút xã hội.",
-        "Liên hệ Mỹ · Mỹ có thị trường tài chính lớn và đồng tiền dự trữ chủ chốt. Khi ngân hàng nước ngoài điều chỉnh giao dịch để tiếp tục tiếp cận thị trường USD, ta quan sát được ảnh hưởng của Mỹ đối với lựa chọn của chủ thể khác."
-      ]
+        "Địa thế tiếp giáp hai đại dương, khoảng 345 triệu dân năm 2024 và sản lượng dầu thô khoảng 13,6 triệu thùng/ngày năm 2025 tạo nền tảng vật chất.",
+        "Bretton Woods năm 1944 minh họa vai trò xây dựng thể chế. Vị trí dẫn đầu chỉ số sức mạnh mềm Brand Finance năm 2025 phản ánh cảm nhận của người được khảo sát.",
+        "Khả năng tổ chức, tầm nhìn và hoàn cảnh lịch sử quyết định mức độ khai thác các nguồn lực đó."
+      ],
+      12
     ]
   ],
   "scholars": [
@@ -132,11 +114,11 @@ window.QDATA[1] = {
       },
       {
         "t": "(b) Tư duy bá quyền",
-        "d": "Sử dụng sức mạnh đó để theo đuổi chính sách đối ngoại mang tư duy bá quyền."
+        "d": "Trong khung này, đó là ý muốn sử dụng sức mạnh để định hình môi trường và quy tắc có lợi cho mình."
       },
       {
         "t": "(c) Kiến tạo ảnh hưởng ở cấp hệ thống",
-        "d": "Chủ động tìm cách kiến tạo và phát huy ảnh hưởng ở cấp hệ thống."
+        "d": "Đánh giá kết quả qua những thay đổi trong hành vi của đối tác, hoạt động của thể chế và quy tắc chung."
       }
     ],
     "cols": [
@@ -273,6 +255,11 @@ window.QDATA[1] = {
             "Tiếng Anh",
             "Major: more important, bigger, or more serious than others of the same type.",
             "Chiều so sánh “lớn so với ai?” → tầm ảnh hưởng tới quan hệ quốc tế."
+          ],
+          [
+            "Thời gian",
+            "Vị thế thay đổi theo giai đoạn.",
+            "Đặt các nước trong cùng thời kỳ và so sánh cùng chỉ tiêu."
           ]
         ],
         "first": true
@@ -330,7 +317,7 @@ window.QDATA[1] = {
             "Năng lượng, khoáng sản chiến lược đóng góp trực tiếp vào tiềm lực kinh tế và sức mạnh quân sự."
           ],
           [
-            "Cốt lõi (điều kiện đủ)",
+            "Tiêu chí cốt lõi",
             "Sức mạnh tổng hợp vượt trội",
             "Kết hợp hài hòa sức mạnh cứng và mềm; kinh tế và quân sự là hai trụ cột then chốt nhất."
           ],
@@ -352,6 +339,37 @@ window.QDATA[1] = {
     },
     {
       "widget": "formation"
+    },
+    {
+      "h3": "Mỹ chuyển tiềm lực thành ảnh hưởng ra sao?"
+    },
+    {
+      "cases": [
+        [
+          "Dân số và dầu thô",
+          10,
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          "Thể chế và sức hút",
+          11,
+          [
+            6,
+            7
+          ]
+        ],
+        [
+          "Điều kiện chuyển hóa",
+          12,
+          [
+            1,
+            3
+          ]
+        ]
+      ]
     },
     {
       "h": "VII. Nước lớn ở đâu? — bản đồ chấm"

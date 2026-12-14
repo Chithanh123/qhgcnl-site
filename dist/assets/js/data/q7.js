@@ -4,55 +4,49 @@ window.QDATA[7] = {
   "short": "Tính bị động",
   "title": "Vì sao nước lớn vẫn có thể bị động?",
   "time": "6–8 phút",
-  "tldr": "<b>Tính bị động</b> xuất hiện khi thay đổi bên ngoài buộc một nước lớn điều chỉnh kế hoạch, thời điểm hoặc ưu tiên. Có thể thấy nghịch lý bá quyền của Mỹ. Càng mở rộng ảnh hưởng, Mỹ càng có nhiều lợi ích chịu tác động từ biến cố và lựa chọn của đối tác. Những luật chơi Mỹ từng góp phần xây dựng cũng ràng buộc Mỹ. Bị động khi vấn đề phát sinh vẫn có thể đi cùng chủ động khi chọn công cụ. Kiềm chế chỉ là một trong các cách phản ứng.",
+  "tldr": "<b>Tính bị động</b> xuất hiện khi hành động của bên khác hoặc thay đổi bên ngoài buộc một nước điều chỉnh thời điểm, phạm vi hay mức độ phản ứng. Nước đó có thể đã dự liệu tình huống và vẫn chủ động lựa chọn công cụ. Ba nguyên nhân chính là sự tuỳ thuộc lẫn nhau bất đối xứng, ràng buộc trong nước và yêu cầu giữ uy tín, cam kết. Năm 2018, Trung Quốc phải tính đến các đề xuất thuế quan của Mỹ. Do nhập ít hàng Mỹ hơn chiều ngược lại, Trung Quốc khó đáp lại ngang giá trị mãi. Tuy vậy, việc lựa chọn đậu tương có thể tạo sức ép trở lại đối với Mỹ qua lợi ích của nông dân. Bên khởi xướng ở vòng đầu vì thế cũng có thể phải điều chỉnh ở vòng sau.",
   "keywords": [
     "reactive",
     "asymmetric interdependence",
     "vulnerability",
     "nghịch lý bá quyền",
-    "đáp trả tương xứng",
+    "vòng hành động và phản ứng",
     "two-level game"
   ],
   "outline": [
     [
-      "I. Khái niệm và biểu hiện",
+      "I. Nhận diện thế bị động",
       [
-        "Thế bị động: quyết sách mang tính phản ứng (reactive) trước động thái từ bên ngoài, thay vì tự mình khởi xướng.",
-        "Bên phản ứng chịu giới hạn về thời điểm hoặc chương trình nghị sự nhưng có thể chọn công cụ và mức đáp trả."
-      ]
+        "Xác định tác nhân bên ngoài và đối chiếu với kế hoạch ban đầu. Nước đó phải thay đổi thời điểm, phạm vi hay cường độ phản ứng?",
+        "Phân biệt với bất ngờ, lệ thuộc và chủ động kiềm chế. Biết trước tình huống vẫn có thể phải hành động theo lịch của bên khác."
+      ],
+      4
     ],
     [
-      "II. Vì sao nước lớn mạnh vẫn bị động?",
+      "II. Ba nguyên nhân",
       [
-        "1. Tuỳ thuộc lẫn nhau bất đối xứng.",
-        "2. Ràng buộc chính trị – kinh tế nội bộ.",
-        "3. Tính toán vị thế, hình ảnh và bên thứ ba.",
-        "4. Nghịch lý bá quyền: càng mở rộng lợi ích, càng dễ bị tổn thương.",
-        "5. Vòng hành động – phản ứng: chính sách luôn là tương tác hai chiều."
-      ]
+        "Tuỳ thuộc lẫn nhau bất đối xứng khiến chi phí thay thế khác nhau. Việc làm, sản xuất và nhóm lợi ích trong nước thu hẹp lựa chọn.",
+        "Nhu cầu giữ vị thế, uy tín và cam kết tạo thêm ràng buộc. Nghịch lý bá quyền thể hiện ở việc phạm vi ảnh hưởng càng rộng, lợi ích có thể bị tác động càng nhiều."
+      ],
+      8
     ],
     [
-      "III. Biểu hiện ở từng nước lớn",
+      "III. Đọc đúng diễn biến thuế quan năm 2018",
       [
-        "Hoa Kỳ: nghịch lý bá quyền, nghịch lý luật chơi, giới hạn chuyển hóa.",
-        "EU: chuỗi phản ứng; phụ thuộc an ninh – năng lượng – công nghệ; đồng thuận.",
-        "Nhật Bản chịu ràng buộc hiến pháp và điều chỉnh dần chính sách an ninh.",
-        "Trung Quốc năm 2018 đáp trả thuế quan Mỹ bằng cách chọn mặt hàng nông sản nhạy cảm."
-      ]
+        "Mỹ ký bản ghi nhớ về Điều 301 ngày 22/3. Trung Quốc nêu lập trường ngày 29/3. Riêng 128 dòng hàng ngày 2/4 đáp lại biện pháp thép và nhôm theo Điều 232.",
+        "Theo Điều 301, Mỹ đề xuất khoảng 1.300 dòng hàng trị giá 50 tỷ USD ngày 3/4. Trung Quốc nêu phương án 106 mặt hàng ngày 4/4. Ngày 5/4, Mỹ yêu cầu xem xét thêm 100 tỷ USD hàng hóa.",
+        "Thuế bổ sung 25% áp dụng từ 6/7 với 818 dòng hàng trị giá khoảng 34 tỷ USD, đợt 23/8 thêm khoảng 16 tỷ USD. Đây là giá trị hàng chịu thuế."
+      ],
+      12
     ],
     [
-      "IV. Tính chủ động trong thế bị động",
+      "IV. Khả năng chủ động khi đáp lại",
       [
-        "Nêu bên đặt thời điểm và bên chọn cách đáp lại. So sánh vòng thứ nhất với vòng tiếp theo.",
-        "Tách tình thế bị động khỏi chiến lược kiềm chế. Muốn khẳng định kiềm chế có chủ ý phải chứng minh có lựa chọn khác."
-      ]
-    ],
-    [
-      "V. Kết luận",
-      [
-        "Mở rộng lợi ích có thể làm nước lớn phải phản ứng trên nhiều địa bàn. Dư địa chủ động thay đổi theo vấn đề và thời điểm.",
-        "Liên hệ Mỹ · Ngày 6/7/2018, Mỹ bắt đầu áp thuế bổ sung 25% lên nhóm hàng nhập từ Trung Quốc trị giá khoảng 34 tỷ USD. Trung Quốc đáp trả, trong đó có đậu tương Mỹ. Bắc Kinh phản ứng về thời điểm nhưng vẫn chọn mặt hàng. Thiệt hại của nông dân lại tạo sức ép lên Washington."
-      ]
+        "Năm 2017, Mỹ nhập khoảng 505 tỷ USD hàng hóa từ Trung Quốc và xuất sang đó khoảng 130 tỷ USD. Chênh lệch này giới hạn khả năng đáp lại ngang quy mô.",
+        "Theo cách lý giải của Doyle, chọn đậu tương có thể tạo sức ép qua cử tri nông nghiệp Mỹ. Cần phân biệt cách lý giải với động cơ đã được xác nhận.",
+        "Năm 2022, nhiều nước EU phải đẩy nhanh điều chỉnh chính sách năng lượng nhưng vẫn lựa chọn được đối tác. Vị thế chủ động có thể đổi bên qua từng vòng."
+      ],
+      17
     ]
   ],
   "limits": {
@@ -183,7 +177,7 @@ window.QDATA[7] = {
     },
     {
       "t": "Phản ứng của nước lớn B",
-      "d": "“Đáp trả tương xứng”: phải tính khả năng bị đáp trả ⇒ quan hệ luôn là tương tác hai chiều."
+      "d": "B có thể chọn lĩnh vực, thời điểm và quy mô đáp lại. Lựa chọn đó có thể khiến A phải điều chỉnh trong vòng tiếp theo."
     },
     {
       "t": "Trạng thái quan hệ mới",
@@ -209,9 +203,9 @@ window.QDATA[7] = {
     },
     {
       "ul": [
-        "Phải dành nguồn lực xử lý một vấn đề do bên khác đưa ra.",
-        "Có ít thời gian chuẩn bị hơn, nhưng vẫn có thể chọn công cụ khác để thích ứng.",
-        "Xuất phát từ cấu trúc tuỳ thuộc lẫn nhau bất đối xứng, ràng buộc chính trị – kinh tế nội bộ và yêu cầu bảo vệ vị thế hệ thống."
+        "Về thời điểm, một nước phải xử lý vấn đề sớm hơn kế hoạch.",
+        "Về phạm vi, phản ứng có thể phải mở rộng sang lĩnh vực khác.",
+        "Về cường độ, bên phản ứng chịu sức ép điều chỉnh mức đáp lại để giữ uy tín và hạn chế tổn thất."
       ]
     },
     {
@@ -230,32 +224,25 @@ window.QDATA[7] = {
         "rows": [
           [
             "Tuỳ thuộc lẫn nhau bất đối xứng",
-            "Khơi mào xung đột dễ gây tổn hại ngược cho chính bên phát động; bên dễ tổn thương hơn (vulnerability) phải phản ứng dè dặt (Keohane & Nye; Hirschman).",
+            "Khi chi phí tìm phương án thay thế cao, một nước có ít lựa chọn hơn trong cách đáp lại. Bên khởi xướng cũng có thể chịu tổn thất.",
             "EU từng phụ thuộc khí đốt Nga; an ninh dựa vào Mỹ; công nghệ dựa vào bên ngoài."
           ],
           [
             "Ràng buộc chính trị – kinh tế nội bộ",
             "Nhu cầu ổn định kinh tế, áp lực nhóm lợi ích, tính chính danh cầm quyền thu hẹp dư địa hành động mạo hiểm (trò chơi hai cấp — Putnam).",
-            "Mỹ: Quốc hội, Tòa án, chu kỳ bầu cử; EU: nguyên tắc đồng thuận."
+            "Chu kỳ bầu cử tại Mỹ và yêu cầu đồng thuận trong một số quyết định đối ngoại của EU."
           ],
           [
-            "Tính toán vị thế, hình ảnh, bên thứ ba",
+            "Vị thế, uy tín và cam kết quốc tế",
             "Chủ động gia tăng căng thẳng có thể làm suy giảm hình ảnh “cường quốc có trách nhiệm” và đẩy nước thứ ba về phía đối thủ.",
             "Các nước lớn tranh tiếng nói tại Phương Nam toàn cầu."
-          ],
-          [
-            "Nghịch lý bá quyền",
-            "Chủ động mở rộng ảnh hưởng nhưng chính vì vậy bị động trước thay đổi của thời cuộc; có càng nhiều, tính dễ bị tổn thương càng lớn.",
-            "Lợi ích của Mỹ trải khắp nên mọi biến động khu vực đều chạm tới."
-          ],
-          [
-            "Vòng hành động – phản ứng",
-            "Mỗi lượt chính sách tạo ra phản ứng, trở thành điều kiện xây dựng chính sách về sau: thể chế, phụ thuộc, nghi kỵ, tương quan sức mạnh.",
-            "Mỹ – Nga: Kosovo 1999 → Munich 2007 → Gruzia 2008 → Crimea 2014."
           ]
         ],
         "first": true
       }
+    },
+    {
+      "callout": "<b>Nghịch lý bá quyền.</b> Khi mở rộng ảnh hưởng, Mỹ cũng mở rộng phạm vi lợi ích và cam kết có thể chịu tác động. Sơ đồ hành động và phản ứng cho thấy thế chủ động có thể đổi bên qua từng vòng."
     },
     {
       "h": "III. Biểu hiện ở từng nước lớn"
@@ -274,6 +261,61 @@ window.QDATA[7] = {
     },
     {
       "china": "Tháng 7/2018, Trung Quốc áp thêm thuế 25% lên đậu tương Mỹ. Nông dân Mỹ chịu áp lực vì khó thay thế một thị trường lớn, còn doanh nghiệp Trung Quốc phải điều chỉnh nguồn cung. Bắc Kinh bị động về thời điểm phát sinh tranh chấp nhưng chủ động chọn mặt hàng để đáp trả."
+    },
+    {
+      "h3": "Hai tiến trình thuế quan năm 2018"
+    },
+    {
+      "cases": [
+        [
+          "22–29/3",
+          9,
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "2/4 · Điều 232",
+          10,
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          "3–5/4 · Điều 301",
+          11,
+          [
+            7,
+            8,
+            9
+          ]
+        ],
+        [
+          "6/7 và 23/8",
+          12,
+          [
+            7,
+            10,
+            11
+          ]
+        ],
+        [
+          "Giới hạn đối ứng",
+          13,
+          [
+            12
+          ]
+        ],
+        [
+          "Đậu tương Mỹ",
+          15,
+          [
+            13
+          ]
+        ]
+      ]
     },
     {
       "h": "IV. Tính chủ động trong thế bị động"
@@ -427,6 +469,14 @@ window.QDATA[7] = {
       [
         "USTR · Hai đợt thuế đáp lại của Trung Quốc",
         "https://ustr.gov/sites/default/files/2018-USTR-Report-to-Congress-on-China%27s-WTO-Compliance.pdf#page=62"
+      ],
+      [
+        "Cục Điều tra Dân số Mỹ · Thương mại hàng hóa Mỹ – Trung",
+        "https://www.census.gov/foreign-trade/balance/c5700.html"
+      ],
+      [
+        "Bộ Nông nghiệp Mỹ · Tác động của thuế trả đũa",
+        "https://www.ers.usda.gov/sites/default/files/_laserfiche/publications/102980/ERR-304.pdf#page=23"
       ]
     ]
   }

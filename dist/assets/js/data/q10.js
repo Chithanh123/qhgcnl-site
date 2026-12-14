@@ -4,59 +4,58 @@ window.QDATA[10] = {
   "short": "Tác động tới QHQT",
   "title": "Quan hệ giữa các nước lớn tác động thế nào đến an ninh, phát triển và luật chơi quốc tế?",
   "time": "8–10 phút",
-  "tldr": "Quan hệ nước lớn tác động hai chiều trên ba mặt. Về <b>an ninh</b>, phối hợp giúp quản lý khủng hoảng, còn đối đầu có thể làm Hội đồng Bảo an bế tắc. Về <b>phát triển</b>, các nước lớn cung cấp vốn, thị trường và công nghệ, nhưng cạnh tranh cũng làm tăng chi phí chuyển đổi và phân hóa lợi ích. Về <b>luật chơi</b>, đồng thuận giúp thiết lập quy tắc, bất đồng có thể dẫn tới cạnh tranh giữa các thể chế. Nước nhỏ vẫn có thể tập hợp theo vấn đề để tác động đến nội dung quy tắc.",
+  "tldr": "Quan hệ nước lớn tác động qua <b>bốn con đường</b> gồm thay đổi tương quan sức mạnh, xây dựng quy tắc, lan truyền chính sách kinh tế và điều chỉnh tập hợp lực lượng. Về an ninh, phối hợp có thể hỗ trợ gìn giữ hòa bình, còn bất đồng có thể khiến Hội đồng Bảo an bế tắc. Về phát triển, G20 phối hợp ứng phó khủng hoảng năm 2009, trong khi cạnh tranh công nghệ khiến doanh nghiệp tốn thêm chi phí điều chỉnh. Về luật chơi, các nước có thể cải cách thể chế hiện có, chuyển diễn đàn hoặc lập cơ chế mới. Các nước vừa và nhỏ cũng có tiếng nói. Với Việt Nam, cần giữ vững độc lập, tự chủ, đa dạng hóa quan hệ, phát huy vai trò ASEAN và đề cao luật pháp quốc tế.",
   "keywords": [
+    "tương quan sức mạnh",
     "hàng hóa công",
-    "long peace",
-    "proxy war",
-    "weaponized interdependence",
-    "international regimes",
+    "lan truyền chính sách",
+    "thể chế quốc tế",
+    "tập hợp lực lượng",
     "tự chủ chiến lược"
   ],
   "outline": [
     [
-      "I. Nguồn gốc của sự chi phối",
+      "I. Bốn con đường tác động",
       [
-        "Nước lớn nắm sức mạnh vật chất, quyền lực cấu trúc (năng lực định hình luật lệ, thể chế) và sức mạnh mềm.",
-        "Quan hệ nước lớn — vừa hợp tác, thỏa hiệp, vừa cạnh tranh, kiềm chế — tác động hai chiều: ổn định qua hàng hóa công ⇄ bất ổn do cạnh tranh."
-      ]
+        "Tương quan sức mạnh làm thay đổi tính toán an ninh. Tham gia xây dựng và thực hiện quy tắc ảnh hưởng đến quyền và nghĩa vụ của các bên.",
+        "Chính sách kinh tế lan truyền qua thị trường, vốn và chuỗi cung ứng. Tập hợp lực lượng thay đổi lựa chọn đối ngoại của nước khác."
+      ],
+      2
     ],
     [
-      "II. An ninh, chiến tranh và hòa bình",
+      "II. An ninh và hòa bình",
       [
-        "Tích cực: nền hòa bình dài; gìn giữ hòa bình; chống khủng bố; kiểm soát phổ biến vũ khí hủy diệt hàng loạt.",
-        "Tiêu cực: thế lưỡng nan an ninh; chạy đua vũ trang; chiến tranh ủy nhiệm; khó đạt đồng thuận tại Hội đồng Bảo an."
-      ]
+        "Răn đe, đối thoại và phối hợp có thể giảm rủi ro. Phân biệt Tuyên bố chung sáu bên ngày 19/9/2005 với Nghị quyết 1718 năm 2006 của Hội đồng Bảo an theo Điều 41.",
+        "Thiếu lòng tin có thể gây thế lưỡng nan an ninh. Khi phân tích xung đột có bên ngoài can dự cần xét quyền tự quyết của các bên tại chỗ.",
+        "Nga phủ quyết dự thảo về Ukraine ngày 25/2/2022, Mỹ phủ quyết dự thảo về Gaza ngày 8/12/2023. Khi đồng thuận, Hội đồng Bảo an có thể giao nhiệm vụ gìn giữ hòa bình.",
+        "Các nước khác cũng có thể mở hướng đàm phán. Công ước cấm mìn sát thương được thông qua tại Oslo tháng 9/1997, mở ký tại Ottawa tháng 12/1997."
+      ],
+      8
     ],
     [
-      "III. Hợp tác và phát triển",
+      "III. Phát triển và phân bổ chi phí",
       [
-        "Tích cực: đầu tàu vốn – thị trường – công nghệ; môi trường cho toàn cầu hóa; đồng quản trị thách thức xuyên quốc gia.",
-        "Tiêu cực: vũ khí hóa sự phụ thuộc; an ninh hóa kinh tế; bảo hộ; đứt gãy chuỗi cung ứng.",
-        "Xem phân phối lợi ích giữa nước nhận đầu tư, doanh nghiệp có khả năng đáp ứng tiêu chuẩn và nhóm lao động chịu chi phí chuyển đổi."
-      ]
+        "Thị trường, vốn và công nghệ tạo cơ hội tăng trưởng. Tại Luân Đôn tháng 4/2009, G20 thống nhất chương trình hỗ trợ bổ sung khoảng 1.100 tỷ USD.",
+        "Thỏa thuận Paris 2015 minh họa lợi ích chung và khó khăn khi phân chia trách nhiệm. Cạnh tranh thương mại, công nghệ có thể làm gián đoạn chuỗi cung ứng."
+      ],
+      12
     ],
     [
-      "IV. Tư tưởng, giá trị và luật chơi",
+      "IV. Giá trị và luật chơi quốc tế",
       [
-        "Tích cực: chế độ quốc tế giảm chi phí giao dịch, tạo tính dự báo.",
-        "Tiêu cực: luật chơi thiên vị, tiêu chuẩn kép; cạnh tranh mô hình; thiết chế song song."
-      ]
+        "Đối chiếu lý thuyết ổn định bá quyền với phân tích của Keohane về khả năng duy trì hợp tác qua thể chế. Cải cách hạn ngạch IMF năm 2016 và bế tắc phúc thẩm WTO từ tháng 12/2019 cho thấy hai chiều tác động.",
+        "Theo Morse và Keohane, các bên có thể chuyển diễn đàn hoặc lập cơ chế mới. AIIB và Ngân hàng Thế giới vẫn có thể đồng tài trợ.",
+        "So sánh G7, IPEF, sáng kiến Vành đai và Con đường với hợp tác thanh toán tự nguyện trong Tuyên bố Kazan của BRICS năm 2024."
+      ],
+      17
     ],
     [
-      "V. Tập hợp lực lượng, trật tự thế giới và tác động tới Việt Nam",
+      "V. Dư địa của nước vừa và nhỏ, liên hệ Việt Nam",
       [
-        "Đơn cực → đa trung tâm; phân tuyến và áp lực “chọn bên”.",
-        "Với nước vừa và nhỏ: rủi ro kẹt giữa các cực, đồng thời không gian liên kết khu vực và củng cố tự chủ chiến lược.",
-        "Minh họa khả năng tác động vào quy tắc qua vận động mục tiêu 1,5°C của AOSIS và Điều 2 Thỏa thuận Paris."
-      ]
-    ],
-    [
-      "VI. Kết luận",
-      [
-        "Đan xen giữa logic quyền lực và nhu cầu hợp tác; quan hệ càng đối đầu, phân mảnh càng tăng.",
-        "Liên hệ Mỹ · Ngày 25/2/2022, dự thảo do Mỹ, Albania và nhiều nước khác đồng bảo trợ ở Hội đồng Bảo an nhận 11 phiếu thuận nhưng bị Nga phủ quyết. Ngày 2/3, Đại hội đồng thông qua Nghị quyết ES-11/1 với 141 phiếu thuận. Nhiều nước khác đã góp phần định hình phản ứng quốc tế."
-      ]
+        "AOSIS vận động cho mục tiêu 1,5°C trong đàm phán khí hậu. Các nước đang phát triển có thể phối hợp để tăng tiếng nói và đa dạng hóa đối tác.",
+        "Việt Nam cần gắn hòa bình với phát triển, giữ vững độc lập, tự chủ, phát huy vai trò ASEAN và bảo vệ lợi ích trên cơ sở luật pháp quốc tế, trong đó có UNCLOS 1982."
+      ],
+      21
     ]
   ],
   "impacts": [
@@ -69,7 +68,7 @@ window.QDATA[10] = {
         ],
         [
           "Hàng hóa công an ninh",
-          "Nòng cốt trong hoạt động gìn giữ hòa bình, chống khủng bố và kiểm soát phổ biến vũ khí hủy diệt hàng loạt."
+          "Khi đạt đồng thuận, Hội đồng Bảo an có thể giao nhiệm vụ gìn giữ hòa bình. Đàm phán sáu bên ra Tuyên bố chung ngày 19/9/2005. Năm 2006, Hội đồng Bảo an thông qua Nghị quyết 1718 theo Điều 41."
         ],
         [
           "Quản lý khủng hoảng",
@@ -79,7 +78,7 @@ window.QDATA[10] = {
       "neg": [
         [
           "Thế lưỡng nan an ninh",
-          "Một bên tăng cường phòng thủ nhưng bên kia coi là mối đe dọa ⇒ chạy đua vũ trang."
+          "Một bên tăng cường phòng thủ, bên kia có thể cảm thấy bị đe dọa và đáp lại. Vòng phản ứng này có nguy cơ làm cả hai kém an toàn hơn."
         ],
         [
           "Xung đột và can dự bên ngoài",
@@ -87,7 +86,7 @@ window.QDATA[10] = {
         ],
         [
           "Trở ngại đối với an ninh tập thể",
-          "Bất đồng giữa các thành viên thường trực và việc sử dụng quyền phủ quyết khiến một số dự thảo nghị quyết về Syria và Ukraine không được thông qua."
+          "Tại Hội đồng Bảo an, Nga phủ quyết dự thảo về Ukraine ngày 25/2/2022. Mỹ phủ quyết dự thảo yêu cầu ngừng bắn nhân đạo ngay lập tức tại Gaza ngày 8/12/2023."
         ]
       ],
       "media": [
@@ -101,7 +100,7 @@ window.QDATA[10] = {
       "pos": [
         [
           "Đầu tàu tăng trưởng",
-          "Nước lớn là nguồn vốn, thị trường, khoa học công nghệ lớn nhất của thế giới."
+          "Nhiều nước lớn là thị trường và nguồn cung cấp vốn, công nghệ quan trọng đối với các nước đang phát triển."
         ],
         [
           "Môi trường cho toàn cầu hóa",
@@ -109,17 +108,17 @@ window.QDATA[10] = {
         ],
         [
           "Đồng quản trị thách thức xuyên quốc gia",
-          "G20 trở thành diễn đàn hàng đầu sau khủng hoảng 2008; COP21 (2015); COP28 (2023)."
+          "G20 tại Luân Đôn tháng 4/2009 thống nhất chương trình hỗ trợ bổ sung khoảng 1.100 tỷ USD. Thỏa thuận Paris năm 2015 là ví dụ phối hợp trong ứng phó biến đổi khí hậu."
         ]
       ],
       "neg": [
         [
-          "Vũ khí hóa sự phụ thuộc",
+          "Vũ khí hóa sự tuỳ thuộc lẫn nhau",
           "Dùng vị trí trung tâm trong mạng lưới tài chính, công nghệ để trừng phạt, gây sức ép."
         ],
         [
           "An ninh hóa kinh tế",
-          "Chủ nghĩa bảo hộ gia tăng, chuỗi cung ứng đứt gãy, hệ sinh thái công nghệ tách biệt."
+          "Kiểm soát thương mại có thể làm gián đoạn chuỗi cung ứng và tăng chi phí đáp ứng các tiêu chuẩn khác nhau."
         ],
         [
           "Phân hóa giàu nghèo",
@@ -140,8 +139,8 @@ window.QDATA[10] = {
           "Hệ thống Liên hợp quốc, IMF, Ngân hàng Thế giới, WTO giảm chi phí giao dịch và tạo tính dự báo."
         ],
         [
-          "Ổn định của nước dẫn dắt",
-          "Nước lớn đứng đầu trật tự có lợi ích trong việc duy trì một hệ thống mở."
+          "Cải cách và duy trì hợp tác",
+          "Cải cách hạn ngạch IMF có hiệu lực năm 2016 cho thấy khả năng điều chỉnh tiếng nói trong thể chế hiện có. Theo Keohane, các thể chế có thể hỗ trợ hợp tác khi ưu thế của nước dẫn dắt giảm."
         ],
         [
           "Chuẩn mực chung",
@@ -150,8 +149,8 @@ window.QDATA[10] = {
       ],
       "neg": [
         [
-          "Luật chơi thiên vị",
-          "Thiết kế theo hướng ưu tiên lợi ích mình; tiêu chuẩn kép; phớt lờ luật pháp quốc tế khi xung đột với lợi ích cốt lõi."
+          "Bế tắc trong thực thi quy tắc",
+          "Từ tháng 12/2019, Cơ quan Phúc thẩm WTO không đủ thành viên để xét kháng cáo mới. Điều này ảnh hưởng đến khả năng giải quyết tranh chấp."
         ],
         [
           "Cạnh tranh mô hình",
@@ -182,7 +181,7 @@ window.QDATA[10] = {
     ],
     "high": [
       "An ninh hóa kinh tế; bảo hộ và kiểm soát xuất khẩu gia tăng.",
-      "Chuỗi cung ứng đứt gãy; hệ sinh thái công nghệ tách biệt.",
+      "Nguy cơ gián đoạn chuỗi cung ứng và phân tách hệ sinh thái công nghệ tăng.",
       "Áp lực “chọn bên”; rủi ro bị kẹt giữa các cực."
     ]
   },
@@ -214,11 +213,11 @@ window.QDATA[10] = {
       "Mở rộng quan hệ với tất cả các nước lớn trên cơ sở lợi ích chung.",
       "Thu hút dòng vốn và công nghệ dịch chuyển khỏi các trung tâm cạnh tranh.",
       "Vị thế trung tâm kết nối: APEC 2017; Thượng đỉnh Mỹ – Triều Tiên tại Hà Nội (2/2019); Chủ tịch ASEAN 2020; Ủy viên không thường trực HĐBA 2020–2021.",
-      "Ký kết hiệp định thương mại với nhiều nền kinh tế lớn: CPTPP (2019), EVFTA (2020), RCEP (2022)."
+      "Đa dạng hóa thị trường qua các hiệp định có hiệu lực đối với Việt Nam như CPTPP năm 2019, EVFTA năm 2020 và RCEP năm 2022."
     ],
     "phuongcham": [
       "Độc lập, tự chủ; đa phương hóa, đa dạng hóa quan hệ đối ngoại — “ngoại giao cây tre”.",
-      "Tính đến giữa năm 2025, Việt Nam thiết lập quan hệ Đối tác chiến lược toàn diện với 13 nước, gồm Mỹ (2023), Nhật Bản (2023), Úc (2024), Pháp (2024), Malaysia (2024), New Zealand, Indonesia, Singapore, Thái Lan (2025).",
+      "Phát huy vai trò của ASEAN, giải quyết tranh chấp bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế, trong đó có UNCLOS 1982.",
       "Trở thành nước đối tác của BRICS (2025) trong khi vẫn phát triển quan hệ với G7 và các nền kinh tế phát triển."
     ]
   },
@@ -227,7 +226,7 @@ window.QDATA[10] = {
       "h": "I. Nguồn gốc của sự chi phối"
     },
     {
-      "p": "Các nước lớn nắm giữ ưu thế vượt trội về sức mạnh vật chất (kinh tế, quân sự, công nghệ), kết hợp với quyền lực cấu trúc (năng lực định hình luật lệ, thể chế) và sức mạnh mềm. Vì thế quan hệ giữa các nước lớn giữ vai trò quyết định đối với cấu trúc và sự vận hành của quan hệ quốc tế, và tác động của nó luôn có hai mặt: nước lớn vừa tạo ra sự ổn định thông qua việc cung cấp <b>hàng hóa công</b> (<i>public goods</i>), vừa làm nảy sinh bất ổn, phân tuyến và xói mòn trật tự hiện hành do cạnh tranh quyền lực và lợi ích."
+      "p": "Trước hết, có thể nhận diện bốn con đường mà qua đó quan hệ nước lớn tác động đến các chủ thể khác. Một là sự thay đổi tương quan sức mạnh làm các nước phải điều chỉnh tính toán an ninh. Hai là các nước lớn tham gia xây dựng và thực hiện những quy tắc có ảnh hưởng chung. Ba là chính sách của các nền kinh tế lớn lan truyền qua thị trường, dòng vốn và chuỗi cung ứng. Bốn là việc hình thành hoặc điều chỉnh các tập hợp lực lượng làm thay đổi những lựa chọn đối ngoại của các nước khác. Bốn con đường này có thể cùng phát huy tác dụng trên ba phương diện là an ninh, phát triển và luật chơi quốc tế."
     },
     {
       "h3": "Hai kết quả trái chiều trong quản trị kinh tế"
@@ -270,6 +269,58 @@ window.QDATA[10] = {
       "amber": true
     },
     {
+      "h3": "Các nước tác động trở lại luật chơi như thế nào?"
+    },
+    {
+      "cases": [
+        [
+          "Oslo và Ottawa",
+          8,
+          [
+            7
+          ]
+        ],
+        [
+          "Cải cách IMF",
+          14,
+          [
+            10
+          ]
+        ],
+        [
+          "Phúc thẩm WTO",
+          15,
+          [
+            11
+          ]
+        ],
+        [
+          "Đồng tài trợ",
+          16,
+          [
+            3,
+            12
+          ]
+        ],
+        [
+          "Tuyên bố Kazan",
+          17,
+          [
+            13,
+            14
+          ]
+        ],
+        [
+          "Tiếng nói của AOSIS",
+          18,
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
       "h": "V. Tác động tới Việt Nam"
     },
     {
@@ -291,7 +342,7 @@ window.QDATA[10] = {
       "h": "VI. Kết luận"
     },
     {
-      "p": "Quan hệ giữa các nước lớn sau Chiến tranh Lạnh vừa cung cấp hàng hóa công cho một nền hòa bình dài, vừa sản sinh bất ổn ở các nấc dưới ngưỡng chiến tranh. Cục diện này đặt ra cho mỗi nước — lớn hay nhỏ — việc tận dụng mặt tích cực và hóa giải thách thức: với nước lớn là quản trị khủng hoảng; với nước vừa và nhỏ là tự chủ chiến lược, cân bằng linh hoạt và đa dạng hóa."
+      "p": "Tóm lại, quan hệ nước lớn có cả yếu tố cạnh tranh quyền lực và nhu cầu phối hợp để giải quyết vấn đề chung. Cạnh tranh càng gay gắt, thế giới càng khó có được những lợi ích chung như môi trường an ninh ổn định, hệ thống thương mại có thể dự báo và khả năng ứng phó với biến đổi khí hậu. Tuy vậy, kết quả cuối cùng còn do cách các nước khác tổ chức hợp tác, bảo vệ luật pháp quốc tế và tác động trở lại lựa chọn của các nước lớn."
     },
     {
       "h": "Tư liệu hình ảnh và video"
@@ -347,15 +398,15 @@ window.QDATA[10] = {
     },
     {
       "q": "Vì sao tác động của quan hệ nước lớn mang tính hai chiều?",
-      "a": "Vì nước lớn mang hai mục tiêu song song. Là người dẫn dắt trật tự, họ có lợi ích trong việc duy trì hòa bình, thể chế và thị trường mở — đó là nguồn hàng hóa công. Là đối thủ cạnh tranh quyền lực, họ lại có động cơ áp đặt, phòng thủ và giành ưu thế — đó là nguồn bất ổn. Hai logic cùng tồn tại trong mỗi nước lớn nên tác động luôn hai chiều."
+      "a": "Các nước lớn cùng hưởng lợi khi duy trì hòa bình, giao thương và quy tắc có thể dự báo, song lợi ích về phân bổ chi phí, vị thế và ảnh hưởng có thể khác nhau. Mức độ phối hợp ở từng lĩnh vực quyết định chiều tác động."
     },
     {
-      "q": "Chiến tranh ủy nhiệm là gì? Cho ví dụ.",
-      "a": "Là xung đột vũ trang mà nước lớn hậu thuẫn cho các bên tham chiến tại một nước thứ ba thay vì trực tiếp giao tranh. Nó phổ biến sau Chiến tranh Lạnh vì răn đe hạt nhân chặn chiến tranh trực tiếp, nhưng lại khiến các bên bớt e ngại ở nấc thấp hơn: Trung Đông, châu Phi, Đông Âu."
+      "q": "Khi nào cần thận trọng với khái niệm chiến tranh ủy nhiệm?",
+      "a": "Việc có nước ngoài hỗ trợ một bên tham chiến chưa đủ để kết luận bên đó hành động thay cho nước hỗ trợ. Cần xem mục tiêu, khả năng quyết định và mức độ chi phối trong từng trường hợp."
     },
     {
-      "q": "Vũ khí hóa sự phụ thuộc khác trừng phạt thông thường ở điểm nào?",
-      "a": "Trừng phạt là công cụ chính sách. Khai thác sự phụ thuộc là cơ chế tạo sức ép khi một bên kiểm soát nút mạng mà bên khác khó thay thế. Hai khái niệm có thể cùng mô tả một biện pháp hạn chế tiếp cận dịch vụ tài chính."
+      "q": "Vũ khí hóa sự tuỳ thuộc lẫn nhau khác trừng phạt thông thường ở điểm nào?",
+      "a": "Trừng phạt là công cụ chính sách. Khai thác sự tuỳ thuộc lẫn nhau là cơ chế tạo sức ép khi một bên kiểm soát nút mạng mà bên khác khó thay thế. Hai khái niệm có thể cùng mô tả một biện pháp hạn chế tiếp cận dịch vụ tài chính."
     },
     {
       "q": "Khi các nước lớn đối đầu, nước vừa và nhỏ nên ứng phó ra sao?",
@@ -363,7 +414,7 @@ window.QDATA[10] = {
     },
     {
       "q": "Quan hệ nước lớn tác động tới Việt Nam thế nào?",
-      "a": "Về thách thức: áp lực chọn bên, tranh chấp Biển Đông, rủi ro chuỗi cung ứng và thuế quan, biến động giá năng lượng. Về cơ hội: mở rộng quan hệ với tất cả các nước lớn — tính đến giữa năm 2025 có 13 đối tác chiến lược toàn diện; ký CPTPP, EVFTA, RCEP; làm trung tâm kết nối qua APEC 2017, Thượng đỉnh Mỹ – Triều Tiên 2019, Chủ tịch ASEAN 2020. Phương châm là độc lập, tự chủ, đa phương hóa, đa dạng hóa."
+      "a": "Đối với Việt Nam, cả ba phương diện trên liên quan chặt chẽ với nhau. Hòa bình và ổn định là điều kiện để phát triển. Nền kinh tế có sức chống chịu tốt tạo thêm dư địa cho đường lối đối ngoại độc lập, tự chủ, đa phương hóa, đa dạng hóa. Việc đề cao luật pháp quốc tế, trong đó có Công ước Liên Hợp Quốc về Luật Biển năm 1982, góp phần bảo vệ quyền và lợi ích hợp pháp trên biển. Thông qua ASEAN, Việt Nam cùng các nước trong khu vực có thể đề xuất nội dung đối thoại và thúc đẩy hợp tác với các đối tác lớn."
     }
   ],
   "tip": "Mở bằng nguồn gốc chi phối (sức mạnh vật chất, quyền lực cấu trúc, sức mạnh mềm) và luận đề hai chiều. Mỗi vấn đề nêu mặt tích cực rồi tiêu cực, kèm khái niệm tiếng Anh. Kết bằng hàm ý cho Việt Nam.",

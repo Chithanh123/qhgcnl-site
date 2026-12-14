@@ -337,12 +337,13 @@
   /* ================= Q1 ================= */
   W.twoaxis = function (root) {
     var items = [
-      { t: "LỚN VỀ CÁI GÌ?", s: "Chiều đo nguồn của sức mạnh và quyền lực", d: "Trả lời bằng nguồn lực: quy mô dân số và lãnh thổ, tài nguyên, kinh tế, quân sự, khoa học công nghệ, quyền lực mềm — các thành phần của sức mạnh tổng hợp.", ex: "Mỹ chi khoảng 33% chi tiêu quân sự toàn cầu (2025). Nhật có công nghệ hàng đầu nhưng năng lực quân sự hạn chế." },
+      { t: "LỚN VỀ MẶT NÀO?", s: "Các nguồn lực tạo nên sức mạnh tổng hợp", d: "Xem xét dân số, lãnh thổ, tài nguyên, kinh tế, quân sự, khoa học công nghệ và sức hút của một nước.", ex: "Mỹ chiếm khoảng 33% chi tiêu quân sự toàn cầu năm 2025. Chỉ báo này phản ánh một mặt của sức mạnh." },
       { t: "LỚN SO VỚI AI?", s: "Chiều so sánh: tầm ảnh hưởng tới quan hệ quốc tế", d: "Trả lời bằng vị thế: chủ thể đứng ở đâu trong phân bố quyền lực, có được các nước lớn khác thừa nhận không, có khả năng định hình luật chơi không.", ex: "Nga sau 1991 mất địa vị siêu cường nhưng vẫn là cường quốc. Tây Ban Nha thế kỷ 16 là nước lớn, nay không còn." },
+      { t: "Ở THỜI ĐIỂM NÀO?", s: "Đặt cùng một chỉ tiêu trong bối cảnh lịch sử", d: "Vị thế có thể thay đổi dù quy mô tuyệt đối của nền kinh tế tiếp tục tăng.", ex: "GDP theo giá hiện hành của Mỹ gấp gần 8,4 lần Trung Quốc năm 2000 và khoảng 1,58 lần năm 2025." },
     ];
     root.appendChild(QH.selectDetail(items, function (det, it) {
       det.innerHTML = "<div class='sd-title'>" + it.t + "</div><div class='muted small'>" + it.s + "</div><p>" + it.d + "</p><div class='callout'><b>Ví dụ:</b> " + it.ex + "</div>";
-    }, { cls: "sd-2" }));
+    }, { cls: "sd-3" }));
   };
   W.scholars = function (root, qd) {
     var g = el("div", "grid g3");
@@ -431,6 +432,7 @@
     var rows = [];
     var widths = [58, 76, 100, 100];
     qd.tiers.forEach(function (t, i) {
+      if (t.k === "issue") py.appendChild(el("p","muted small","Xét riêng theo lĩnh vực, có thể áp dụng cho cả ba nhóm trên"));
       var b = el("button", "pyr-row", '<span class="pyr-en">' + t.en + "</span>" + t.n);
       b.style.width = widths[i] + "%";
       b.style.background = ["#8dffc4", "#5fd7ff", "#c77dff", "#ffcf6b"][i];
@@ -466,10 +468,10 @@
   W["csdn-formula"] = function (root) {
     var nodes = [
       { t: "BỐI CẢNH QUỐC TẾ", d: "Cấu trúc quyền lực, luật chơi và thể chế, mạng lưới toàn cầu hóa. Đây là ràng buộc bên ngoài: ví dụ các cú sốc 1991, 2001, 2008 làm nhiều cặp quan hệ chuyển giai đoạn cùng lúc." },
-      { t: "MỤC TIÊU<br>= SỨC MẠNH + LỢI ÍCH", d: "Sức mạnh: nước này có bao nhiêu, phần dư bao nhiêu. Lợi ích: an ninh, kinh tế, vị thế và trật tự. Mục tiêu chỉ khả thi khi tương xứng với sức mạnh." },
+      { t: "LỢI ÍCH VÀ SỨC MẠNH", d: "Lợi ích an ninh, phát triển và vị thế định hướng mục tiêu. Nguồn lực huy động được giúp xác định những phương án khả thi." },
       { t: "CHÍNH SÁCH ĐỐI NGOẠI", d: "Kết quả của bối cảnh và mục tiêu: nước lớn hoạch định chính sách để theo đuổi lợi ích và vị thế trong điều kiện ràng buộc của hệ thống." },
       { t: "ĐỐI TƯỢNG · CÔNG CỤ · CÁCH THỨC", d: "Đối tượng: nước lớn nào, khu vực nào. Công cụ: liên minh, thể chế, kinh tế, quân sự, quy chuẩn. Cách thức: đơn phương, song phương, tiểu đa phương, đa phương." },
-      { t: "PHẢN ỨNG CỦA NƯỚC LỚN KHÁC", d: "Đáp trả tương xứng: mỗi nước lớn phải tính khả năng bị đáp trả. Vì thế chính sách luôn là tương tác hai chiều." },
+      { t: "PHẢN ỨNG CỦA ĐỐI TÁC", d: "Đối tác có thể thương lượng, đáp lại trong lĩnh vực khác hoặc tìm nguồn cung thay thế. Điều này làm thay đổi chi phí của chính sách ban đầu." },
       { t: "TRẠNG THÁI QUAN HỆ", d: "Hợp tác, hỗn hợp hoặc căng thẳng — rồi trở thành điều kiện đầu vào cho giai đoạn sau." },
     ];
     var flow = el("div", "flow");
@@ -486,7 +488,7 @@
   };
   W.surplus = function (root) {
     var wrap = el("div", "surplus", "<div class=muted>Diện tích màu xanh biểu thị phần dư sức mạnh sau khi đáp ứng nhu cầu an ninh sinh tồn. Tỷ lệ chỉ để minh họa.</div>");
-    [["Nước vừa và nhỏ", 86, "Ưu tiên an ninh sinh tồn; phần dư rất nhỏ nên phải thích ứng với luật chơi."],
+    [["Nước vừa và nhỏ", 86, "Khi nguồn lực hạn chế, liên kết theo vấn đề có thể giúp tăng tiếng nói trong xây dựng quy tắc."],
      ["Nước lớn", 34, "Phần dư sức mạnh lớn: mở rộng tầm với địa chiến lược, theo đuổi vị thế, luật chơi và ảnh hưởng."]].forEach(function (r) {
       var row = el("div", "surplus-row");
       row.innerHTML = "<div class='surplus-name'>" + r[0] + "</div><div class='surplus-bar'><div class='surplus-surv' style='width:" + r[1] + "%'></div><div class='surplus-rest' style='width:" + (100 - r[1]) + "%'></div></div><div class='small muted'>" + r[2] + "</div>";
@@ -587,7 +589,7 @@
       { n: "Hợp tác", en: "cooperation", d: "Các bên điều chỉnh chính sách để cùng đạt mục tiêu, lợi ích chung.", ex: "New START (2010); hợp tác khí hậu tại COP." },
       { n: "Cạnh tranh", en: "competition", d: "Cùng theo đuổi một thứ khan hiếm, không thể đủ cho tất cả.", ex: "Cạnh tranh chip, chuỗi cung ứng, tiêu chuẩn." },
       { n: "Xung đột", en: "conflict", d: "Một bên đưa ra chính sách, hành động nhằm ngăn bên kia đạt mục tiêu.", ex: "Thuế quan, trừng phạt, kiểm soát xuất khẩu." },
-      { n: "Chiến tranh", en: "war", d: "Bạo lực có tổ chức, quy mô lớn giữa các nhà nước; có ngưỡng.", ex: "Chưa xảy ra giữa hai nước lớn sau Chiến tranh Lạnh." },
+      { n: "Chiến tranh", en: "war", d: "Ở đây xét chiến tranh trực tiếp quy mô lớn.", ex: "Chưa xảy ra giữa hai trong sáu chủ thể được xét trong giai đoạn 1991–2026. Vẫn có đụng độ ở phạm vi hạn chế." },
     ];
     root.appendChild(QH.selectDetail(S, function (det, it) {
       det.innerHTML = "<div class='sd-title'>" + it.n + " <span class='muted small'>(" + it.en + ")</span></div><p>" + it.d + "</p><p class='small'><b>Ví dụ:</b> " + it.ex + "</p>";
@@ -644,7 +646,7 @@
   };
   W.thresholds = function (root, qd) {
     var t = qd.thresholds, g = el("div", "grid g2");
-    [["NGƯỠNG TRÊN — hợp tác nhưng dừng trước liên minh", t.up, "ok"], ["NGƯỠNG DƯỚI — xung đột nhưng dừng trước chiến tranh", t.down, "no"]].forEach(function (p) {
+    [["NGƯỠNG HỢP TÁC · liên minh phòng thủ chính thức mới", t.up, "ok"], ["NGƯỠNG XUNG ĐỘT · chiến tranh trực tiếp quy mô lớn", t.down, "no"]].forEach(function (p) {
       var box = el("div", "term-box " + p[2]);
       box.innerHTML = '<div class="corner"></div><h4 class="' + (p[2] === "ok" ? "hl" : "amber") + '">' + p[0] + "</h4>" + p[1].map(function (r) { return "<p class='small'><b>" + r[0] + "</b><br>" + r[1] + "</p>"; }).join("");
       g.appendChild(box);
@@ -707,7 +709,7 @@
   };
 
   /* ================= Q8 ================= */
-  W["35years"] = function (root) { root.appendChild(QH.statRow([["35", "năm (1991 – 2026)", null], ["0", "cuộc chiến tranh trực tiếp quy mô lớn giữa sáu chủ thể được xét", null], ["6", "nấc mâu thuẫn và xung đột", null], ["9", "điểm nóng trên bản đồ", null]])); };
+  W["35years"] = function (root) { root.appendChild(QH.statRow([["35", "năm (1991 – 2026)", null], ["0", "cuộc chiến tranh trực tiếp quy mô lớn giữa sáu chủ thể được xét", null], ["5", "đặc điểm cụ thể của mâu thuẫn", null], [String(window.MAPHOTSPOTS.length), "điểm nóng trên bản đồ", null]])); };
   W["conflict-features"] = function (root, qd) {
     var g = el("div", "grid g2");
     qd.features.forEach(function (f) { g.appendChild(el("div", "card", '<div class="c-tag">' + f.tag + "</div><h4>" + f.n + "</h4>" + ul(f.pts))); });
@@ -721,8 +723,9 @@
     var btns = [];
     for (var i = rows.length - 1; i >= 0; i--) {
       (function (r, idx) {
-        var level = idx + 1; // nấc 6 = chiến tranh trực tiếp, ở trên cùng
-        var b = el("button", "rung lv-" + level + (r.stop ? " stop" : ""), '<span class="rung-lv">' + level + "</span><span class='rung-n'>" + esc(r.n) + "</span>");
+        var level = idx + 1;
+        var marker = r.stop ? "▲" : idx === 4 ? "↔" : level;
+        var b = el("button", "rung lv-" + level + (r.stop ? " stop" : ""), '<span class="rung-lv">' + marker + "</span><span class='rung-n'>" + esc(r.n) + "</span>");
         b.style.marginLeft = (rows.length - 1 - idx) * 3 + "%";
         b.addEventListener("click", function () {
           btns.forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on");
@@ -761,11 +764,7 @@
     col.appendChild(el("div", "thr-line", "▲ NGƯỠNG LIÊN MINH · nhiều đối tác mới còn dè dặt"));
     qd.coopScale.forEach(function (r, i) { btn(r[0], "coop", "<div class='sd-title'>" + r[0] + "</div><p class='small'>" + r[1] + "</p><div class='callout'><b>Ví dụ:</b> " + r[2] + "</div>" + (i === 0 ? '<p class="alliance-note">Trong phạm vi sáu chủ thể đang xét, sau Chiến tranh Lạnh chưa hình thành liên minh phòng thủ chính thức mới giữa các nước lớn này. NATO mở rộng thành viên nhưng vẫn là liên minh có từ năm 1949. Bộ Tứ là cơ chế hợp tác. Điều 9 của hiệp ước Nga – Trung Quốc năm 2001 quy định tham vấn khi có đe dọa an ninh.' + QH.cite(DOCUMENTS.alliance,"Đối chiếu cam kết") + '</p>' : '')); });
     col.appendChild(el("div", "thr-mid", "VÙNG ĐAN XEN — nơi hầu hết các cặp quan hệ vận hành"));
-    var conf = [["Cạnh tranh theo luật", "Kiện tụng trong khung luật chơi hiện hành.", "Mỹ và EU kiện nhau tại WTO (Boeing – Airbus)."],
-                ["Cưỡng ép phi quân sự", "Thuế quan, kiểm soát chip, trừng phạt.", "Trừng phạt Nga; thuế thép, nhôm 2018."],
-                ["Đối đầu quân sự dưới ngưỡng", "Răn đe, khoe lực, sự cố quân sự.", "Căng thẳng tại eo biển Đài Loan."],
-                ["Vũ lực có giới hạn", "Đụng độ có kiểm soát, không lan rộng.", "Galwan, Trung Quốc – Ấn Độ (6/2020)."],
-                ["Hỗ trợ bên thứ ba", "Hậu thuẫn cho các bên xung đột tại nước thứ ba.", "Ukraine từ 2022; Syria từ 2015."]];
+    var conf = window.QDATA[8].ladder.filter(r=>!r.stop).map(r=>[r.n,r.d,r.ex]);
     conf.forEach(function (r, i) { btn(r[0], "conf c" + i, "<div class='sd-title'>" + r[0] + "</div><p class='small'>" + r[1] + "</p><div class='callout'><b>Ví dụ:</b> " + r[2] + "</div>"); });
     col.appendChild(el("div", "thr-line down", "NGƯỠNG CHIẾN TRANH TRỰC TIẾP QUY MÔ LỚN &#9660;"));
     wrap.appendChild(col); wrap.appendChild(det);
@@ -851,6 +850,7 @@
     });
   };
   W.balance = function (root, qd) {
+    root.appendChild(el("p","muted small","Thanh trượt minh họa một kịch bản. Độ dài các thanh biểu thị xu hướng giả định. Mức độ tác động thực tế còn tùy lĩnh vực và lựa chọn của các bên."));
     var B = qd.balance, wrap = el("div", "balance");
     wrap.innerHTML = '<div class="bal-lbl"><span>THIÊN HỢP TÁC</span><span class="muted">Kéo thanh trượt</span><span>THIÊN ĐỐI ĐẦU</span></div><input type="range" min="0" max="100" value="40" class="bal-range" aria-label="Mức độ đối đầu giữa các nước lớn"><div class="bal-row"><div class="bal-name">Hàng hóa công <span class="muted small">(ổn định, thể chế, thị trường mở)</span></div><div class="bar"><div class="bar-fill ok"></div></div></div><div class="bal-row"><div class="bal-name">Phân mảnh và bất ổn <span class="muted small">(bảo hộ, phân tuyến, chạy đua)</span></div><div class="bar"><div class="bar-fill no"></div></div></div><ul class="bal-list"></ul>';
     var range = $(".bal-range", wrap), fills = $$(".bar-fill", wrap), list = $(".bal-list", wrap);

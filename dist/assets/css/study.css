@@ -29,6 +29,18 @@
 button.chip{padding:8px 13px}
 .chip.click:hover,.chip.on,.rung.on,.flow-node.on,.sd-btn.active,.lg-item.active,.tab-btn.active,.sim-opt.on,.tab-btn.active:hover,.sim-opt.on:hover{color:var(--hl);background:#163e27;border-color:#50c074}
 .outline{list-style:none;padding:0}
+.outline .argument{font-weight:400;border:0;margin:8px 0 0;padding:0;background:transparent}
+.argument summary,.study .read-argument{font-size:.9rem;font-weight:600;color:var(--hl);cursor:pointer}
+.argument summary{width:fit-content;padding:6px 0}
+.argument-body{font-size:1rem;line-height:1.8;color:var(--text);max-width:75ch}
+.argument[open] .argument-body{border-left:2px solid var(--hl);padding:0 0 0 clamp(12px,3vw,24px)}
+.reading-cases .sd-detail h4{color:var(--hl);margin-top:0}
+.study-card{display:grid;grid-template-rows:1fr auto;min-width:0}
+.study .read-argument{display:flex;align-items:center;gap:7px;background:transparent;border:0;margin:6px 0 0;padding:6px 2px;width:fit-content;line-height:1.5;text-align:left}
+.study .read-argument:hover,.argument summary:hover{text-decoration:underline;text-underline-offset:4px}
+.study-card .read-argument{justify-self:center}
+.read-argument .icon{width:16px;height:16px;flex:none}
+@media print{.read-argument,.argument:not([open]){display:none!important}}
 .outline>li{padding:15px 0;font-weight:600;border-bottom:1px solid var(--line)}
 .outline>li b{color:var(--hl);font:600 1rem var(--mono);margin-right:6px}
 ul{margin-block:8px 0;padding-left:22px;font-weight:400}

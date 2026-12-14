@@ -4,48 +4,42 @@ window.QDATA[3] = {
   "short": "Đặc trưng CSĐN",
   "title": "Chính sách đối ngoại của các nước lớn có những đặc trưng gì?",
   "time": "7–9 phút",
-  "tldr": "Sau khi đáp ứng nhu cầu an ninh cốt lõi, nước lớn thường còn <b>phần dư sức mạnh</b> để theo đuổi mục tiêu rộng hơn. Có bốn đặc trưng đáng chú ý. Về <b>mục tiêu</b>, họ muốn định hình trật tự khu vực hoặc thế giới. Về <b>công cụ</b>, họ có thể đặt và duy trì luật chơi. Trong <b>tương tác</b>, họ phải tính đến khả năng đối tác đáp trả. Về <b>nguồn gốc quyết định</b>, chính trị nội địa chi phối cách họ lựa chọn giữa các phương án khả thi. Mỹ ký rồi rút khỏi TPP cho thấy vai trò của thay đổi chính quyền.",
+  "tldr": "Bối cảnh quốc tế tạo cơ hội và ràng buộc, lợi ích định hướng mục tiêu, còn sức mạnh quyết định những phương án khả thi. <b>Phần dư sức mạnh</b> cho phép nước lớn theo đuổi mục tiêu rộng hơn nhu cầu an ninh trước mắt. Có bốn đặc trưng. Một là mong muốn định hình trật tự. Hai là khả năng kết hợp nhiều công cụ để xây dựng và duy trì quy tắc. Ba là phải dự liệu đối tác đáp trả hoặc tìm đối trọng. Bốn là chính trị trong nước ảnh hưởng đến lựa chọn, như việc Mỹ ký TPP năm 2016 rồi rút năm 2017. Với Trung Quốc, cần đối chiếu ưu tiên ổn định trong nước với hành động đối ngoại và phản ứng của các nước trong khu vực.",
   "keywords": [
     "phần dư sức mạnh",
     "tư duy bá quyền",
     "Barnett & Duvall",
     "cưỡng chế – thể chế – cấu trúc – kiến tạo",
-    "đáp trả tương xứng",
+    "phản ứng của đối tác",
     "chủ thể thứ ba"
   ],
   "outline": [
     [
-      "I. Khung phân tích chính sách đối ngoại nước lớn",
+      "I. Từ lợi ích đến phương án đối ngoại",
       [
-        "CSĐN = Bối cảnh quốc tế + Mục tiêu (Sức mạnh + Lợi ích).",
-        "Các nước lớn thường quan tâm đến vị thế, ảnh hưởng và quyền tham gia thiết lập luật chơi. Đối chiếu lợi ích tuyên bố với chi phí thực tế.",
-        "Phần dư sức mạnh là nguồn lực có thể huy động sau khi đã bảo đảm an ninh cốt lõi."
-      ]
+        "An ninh, phát triển và vị thế định hướng mục tiêu. Bối cảnh quy định cơ hội và giới hạn.",
+        "Phần dư sức mạnh sau khi bảo đảm nhu cầu cốt lõi mở rộng lựa chọn nhưng vẫn phải tính chi phí và khả năng duy trì cam kết."
+      ],
+      2
     ],
     [
       "II. Bốn đặc trưng",
       [
-        "Mục tiêu định hình trật tự. Ngoài an ninh và phát triển, nước lớn thường muốn định hình môi trường khu vực, vị thế được công nhận và các quy tắc ảnh hưởng đến tương lai của mình.",
-        "Công cụ đặt và giữ luật chơi. Nước lớn có thể đề xuất thể chế, kiểm soát một khâu khó thay thế của chuỗi cung ứng hoặc góp nguồn lực cho hàng hóa công.",
-        "Khả năng bị đáp trả. Một động thái có thể gặp phản ứng ngay trong lĩnh vực đó hoặc ở lĩnh vực khác. Phải tính cả cách đối tác diễn giải ý đồ và vai trò của bên thứ ba.",
-        "Chính trị trong nước chi phối lựa chọn. Bối cảnh bên ngoài giới hạn các phương án. Lãnh đạo, nhóm lợi ích, thể chế và dư luận ảnh hưởng đến công cụ, thời điểm và mức cam kết."
-      ]
+        "Mục tiêu định hình trật tự. Đàm phán thương mại còn là dịp xây dựng tiêu chuẩn lâu dài. Nguyễn Vũ Tùng lưu ý nguy cơ coi nhẹ lợi ích của bên yếu hơn trong quan hệ bất đối xứng.",
+        "Công cụ đặt và giữ luật chơi. Barnett và Duvall phân biệt quyền lực cưỡng chế, thể chế, cấu trúc và kiến tạo. Cùng một nguồn lực có thể tác động qua các cơ chế khác nhau.",
+        "Khả năng bị đáp trả. Đối tác có thể điều chỉnh chính sách, tìm nguồn thay thế hoặc liên kết với bên thứ ba, làm thay đổi chi phí của sáng kiến ban đầu.",
+        "Chính trị trong nước chi phối lựa chọn. Mỹ ký TPP năm 2016 rồi rút năm 2017 khi chính quyền thay đổi."
+      ],
+      9
     ],
     [
-      "III. Phân tích: vì sao có các đặc trưng đó?",
+      "III. Đối chiếu các cách lý giải về Trung Quốc",
       [
-        "Nguồn gốc ở sức mạnh vượt trội và môi trường quốc tế vô chính phủ.",
-        "Ba nghịch lý Nhật Bản – EU – Hoa Kỳ: nguồn lực không tự động sinh ra ảnh hưởng.",
-        "Phân biệt bốn dạng quyền lực của Barnett và Duvall với so sánh chi phí vận hành khi thực thi chính sách."
-      ]
-    ],
-    [
-      "IV. Kết luận",
-      [
-        "Logic: từ sức mạnh vượt trội đến tham vọng định hình trật tự hệ thống, kết hợp sức mạnh cứng, mềm và quyền lực thể chế.",
-        "Hệ quả: vừa hợp tác vừa cạnh tranh gay gắt; nước vừa và nhỏ phải giữ tự chủ chiến lược và cân bằng linh hoạt.",
-        "Liên hệ Mỹ · Dưới thời Obama, Mỹ ưu tiên hiện diện lâu dài ở châu Á, củng cố liên minh, tham gia các cơ chế do ASEAN dẫn dắt và thúc đẩy TPP. Mục tiêu gồm tiếp cận thị trường, duy trì vai trò dẫn dắt và ứng phó với thay đổi tương quan khu vực."
-      ]
+        "Mười vòng tròn của Rudd và nghiên cứu năm 2025 của Kang, Wong và Chan nhấn mạnh ưu tiên chính trị trong nước. Mearsheimer phân tích khả năng một cường quốc đang lên tìm kiếm ưu thế ở châu Á.",
+        "Đối chiếu việc gia nhập WTO năm 2001, sáng kiến Vành đai và Con đường và AIIB với phản ứng của các đối tác. Khi xét Biển Đông cần đặt vấn đề trong khuôn khổ luật pháp quốc tế, trong đó có UNCLOS 1982.",
+        "Tách mục tiêu tuyên bố, hành vi quan sát được và nhận định của các nước khác."
+      ],
+      13
     ]
   ],
   "features": [
@@ -112,12 +106,12 @@ window.QDATA[3] = {
     {
       "who": "Nhật Bản",
       "res": "Nguồn lực kinh tế và công nghệ hàng đầu suốt ba thập niên.",
-      "infl": "Ảnh hưởng an ninh khu vực ở mức khiêm tốn trong phần lớn giai đoạn đó.",
+      "infl": "Mức độ tự chủ về an ninh còn chịu ràng buộc bởi chính sách trong nước và quan hệ đồng minh.",
       "why": "Điều 9 Hiến pháp và lựa chọn chính sách sau chiến tranh giới hạn vai trò quân sự của Nhật. Nhật vẫn có Lực lượng Phòng vệ và liên minh với Mỹ. Phạm vi hoạt động đã thay đổi qua nhiều giai đoạn."
     },
     {
       "who": "Liên minh châu Âu",
-      "res": "Thị trường thống nhất lớn nhất thế giới.",
+      "res": "Thị trường chung quy mô lớn và năng lực định hình tiêu chuẩn.",
       "infl": "Năng lực cưỡng chế quân sự tập thể vẫn thấp.",
       "why": "Nguồn lực thuộc về 27 quốc gia thành viên; thẩm quyền hành động thuộc các thiết chế chung và chỉ trong lĩnh vực đã được chuyển giao."
     },
@@ -125,7 +119,7 @@ window.QDATA[3] = {
       "who": "Hoa Kỳ",
       "res": "Ưu thế quân sự áp đảo.",
       "infl": "Nhiều lần không đạt mục tiêu chính trị đặt ra ban đầu.",
-      "why": "Vấn đề không nằm ở nguồn lực mà ở khả năng chuyển hóa (power conversion của Nye), cùng tính bị động và tuỳ thuộc lẫn nhau."
+      "why": "Khả năng chuyển hóa sức mạnh thành kết quả còn tùy mục tiêu chính trị, phản ứng của đối tác và chi phí duy trì cam kết."
     }
   ],
   "blocks": [
@@ -247,13 +241,43 @@ window.QDATA[3] = {
       "china": "Theo mô hình mười vòng tròn đồng tâm của Kevin Rudd, quyền lãnh đạo của Đảng Cộng sản Trung Quốc, thống nhất quốc gia và phát triển kinh tế giữ vị trí trung tâm. Kang, Wong và Chan (2025) cũng nhấn mạnh ổn định chế độ. Hãy đối chiếu nhận định này với sáng kiến Vành đai và Con đường để lý giải vì sao mục tiêu trong nước có thể dẫn tới hoạt động đối ngoại quy mô lớn."
     },
     {
+      "h3": "Đối chiếu các cách giải thích về Trung Quốc"
+    },
+    {
+      "cases": [
+        [
+          "Ưu tiên trong nước",
+          10,
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          "Vị thế khu vực",
+          11,
+          [
+            6
+          ]
+        ],
+        [
+          "Từ WTO tới AIIB",
+          12,
+          [
+            7,
+            8
+          ]
+        ]
+      ]
+    },
+    {
       "h": "V. Kết luận"
     },
     {
-      "p": "Chính sách đối ngoại của nước lớn vận hành theo logic đi từ sức mạnh vượt trội đến tham vọng định hình trật tự hệ thống, kết hợp linh hoạt giữa sức mạnh cứng, sức mạnh mềm và quyền lực thể chế. Sau Chiến tranh Lạnh, đặc trưng này tạo ra cục diện vừa hợp tác vừa cạnh tranh gay gắt giữa các cực quyền lực, qua đó đặt ra yêu cầu các nước vừa và nhỏ phải giữ vững tự chủ chiến lược và cân bằng quan hệ linh hoạt."
+      "p": "Như vậy, chính sách đối ngoại của nước lớn có nét nổi bật ở tham vọng định hình trật tự, khả năng huy động nhiều công cụ, sự tính toán thường xuyên đến phản ứng của các bên và tác động của chính trị trong nước. Đối với Việt Nam, việc nắm rõ cả bốn đặc trưng giúp đánh giá đúng những đề xuất hợp tác cụ thể, tranh thủ các điều kiện thuận lợi cho phát triển và giữ vững độc lập, tự chủ trong quyết định đối ngoại."
     },
     {
-      "callout": "Chính sách luôn là tương tác hai chiều: trong quan hệ với nước lớn khác, mỗi bên phải tính khả năng bị đáp trả tương xứng. Mỗi lượt chính sách tạo ra phản ứng, rồi trở thành điều kiện xây dựng chính sách về sau.",
+      "callout": "Đối tác có thể tìm nguồn cung khác, đáp lại hoặc liên kết với bên thứ ba. Mỗi lựa chọn làm thay đổi điều kiện để cả hai bên xây dựng chính sách tiếp theo.",
       "amber": true
     },
     {
@@ -311,7 +335,7 @@ window.QDATA[3] = {
     },
     {
       "q": "Vì sao chính trị trong nước lại chi phối mạnh chính sách đối ngoại của nước lớn?",
-      "a": "Vì nước lớn ít dễ bị tổn thương từ bên ngoài nên dư địa lựa chọn rộng hơn, và lựa chọn đó được quyết định bởi tương quan quyền lực nội bộ, nhóm lợi ích và chu kỳ chính trị (trò chơi hai cấp của Putnam). Ví dụ: ngày 20/2/2026 Tòa án Tối cao Mỹ phán quyết IEEPA không cho phép áp thuế quan; cùng ngày chính quyền chuyển sang thuế toàn cầu 10% theo Điều 122 — công cụ đổi, hướng cứng rắn giữ nguyên."
+      "a": "Khi bối cảnh bên ngoài còn để ngỏ nhiều phương án, các nhóm lợi ích, dư luận, thể chế và lựa chọn của lãnh đạo có thể tác động mạnh đến quyết định. Mỹ ký TPP năm 2016 rồi rút năm 2017 là một ví dụ."
     }
   ],
   "tip": "Mở bằng phần dư sức mạnh. Nêu bốn đặc trưng, rồi dùng một trường hợp để nối mục tiêu, công cụ, phản ứng và tác động trong nước.",
@@ -359,6 +383,22 @@ window.QDATA[3] = {
       [
         "John Mearsheimer · Cạnh tranh an ninh tại châu Á",
         "https://www.mearsheimer.com/wp-content/uploads/2019/07/ChinaRival.pdf#page=1"
+      ],
+      [
+        "WTO · Hồ sơ gia nhập của Trung Quốc",
+        "https://www.wto.org/english/thewto_e/acc_e/a1_chine_e.htm"
+      ],
+      [
+        "AIIB · Lịch sử hình thành ngân hàng",
+        "https://www.aiib.org/en/about-aiib/history/index.html"
+      ],
+      [
+        "USTR · Ký TPP năm 2016",
+        "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2016/February/TPP-Ministers-Statement"
+      ],
+      [
+        "Nhà Trắng · Rút khỏi TPP năm 2017",
+        "https://trumpwhitehouse.archives.gov/presidential-actions/presidential-memorandum-regarding-withdrawal-united-states-trans-pacific-partnership-negotiations-agreement/"
       ]
     ]
   }

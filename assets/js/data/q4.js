@@ -4,7 +4,7 @@ window.QDATA[4] = {
   "short": "Thay đổi sức mạnh",
   "title": "Sức mạnh của các nước lớn đã thay đổi ra sao sau Chiến tranh Lạnh?",
   "time": "8–10 phút",
-  "tldr": "Sau Chiến tranh Lạnh, sức mạnh thay đổi cả về <b>cấu thành và phân bố</b>. Kinh tế và quốc phòng vẫn quan trọng. Công nghệ, sức hút và vị trí trong mạng lưới tài chính, sản xuất ngày càng ảnh hưởng đến khả năng chuyển nguồn lực thành quyền lực. Giai đoạn 1991–2000 nổi bật với ưu thế của Mỹ. Từ 2001 đến 2008, toàn cầu hóa tăng tốc, Trung Quốc gia nhập WTO và Mỹ tập trung chống khủng bố. Từ bước ngoặt 2008, xu hướng đa cực, đa trung tâm rõ dần. GDP theo giá hiện hành của Mỹ từ gần 8,4 lần Trung Quốc năm 2000 còn khoảng 1,58 lần năm 2025. Khoảng cách thu hẹp làm thay đổi tính toán an ninh, song kết quả còn tùy thuộc chính sách của các bên.",
+  "tldr": "Sau Chiến tranh Lạnh, sức mạnh thay đổi cả về <b>cấu thành và phân bố</b>. Kinh tế và quốc phòng vẫn quan trọng. Công nghệ, sức hút và vị trí trong mạng lưới tài chính, sản xuất ngày càng ảnh hưởng đến khả năng chuyển nguồn lực thành quyền lực. Giai đoạn 1991–2000 nổi bật với ưu thế của Mỹ. Từ 2001 đến 2008, toàn cầu hóa tăng tốc, Trung Quốc gia nhập WTO và Mỹ tập trung chống khủng bố. Từ bước ngoặt 2008, xu hướng đa cực, đa trung tâm rõ dần. GDP theo giá hiện hành của Mỹ từ gần 8,4 lần Trung Quốc năm 2000 còn khoảng 1,58 lần năm 2025. Khoảng cách thu hẹp làm thay đổi tính toán an ninh, song kết quả còn tùy thuộc chính sách của các bên. Mỹ chiếm 33% chi tiêu quân sự thế giới năm 2025 theo SIPRI.",
   "keywords": [
     "khoảnh khắc đơn cực",
     "phần dư sức mạnh",
@@ -45,7 +45,8 @@ window.QDATA[4] = {
       "IV. Hệ quả đối với quan hệ giữa các nước lớn",
       [
         "Phản ứng trước xung đột Nga – Ukraine cho thấy khác biệt về lợi ích và liên kết. Farrell và Newman giải thích lợi thế của bên kiểm soát các đầu mối tài chính, công nghệ.",
-        "Trong quan hệ Mỹ – Trung Quốc, “bẫy Thucydides” mà Allison phân tích là lời cảnh báo về rủi ro khi tương quan dịch chuyển. Chính sách và cơ chế quản lý bất đồng vẫn có thể làm thay đổi kết quả."
+        "Trong quan hệ Mỹ – Trung Quốc, “bẫy Thucydides” mà Allison phân tích là lời cảnh báo về rủi ro khi tương quan dịch chuyển. Chính sách và cơ chế quản lý bất đồng vẫn có thể làm thay đổi kết quả.",
+        "Năm 2025, Mỹ chiếm 33% chi tiêu quân sự thế giới, Trung Quốc khoảng 12%. Cần phân biệt mức chi và hiệu quả chuyển hóa thành ảnh hưởng."
       ],
       18
     ]
@@ -211,7 +212,17 @@ window.QDATA[4] = {
     [
       "Đức",
       114,
-      "4%"
+      "3,9%"
+    ],
+    [
+      "Ấn Độ",
+      92.1,
+      "3,2%"
+    ],
+    [
+      "Nhật Bản",
+      62.2,
+      "2,2%"
     ]
   ],
   "matrix": {
@@ -267,7 +278,7 @@ window.QDATA[4] = {
           [
             "Hậu quả tan rã Liên Xô; suy thoái trầm trọng (“thập niên mất mát”); đánh mất địa vị siêu cường.",
             "Ổn định kinh tế; tranh thủ viện trợ phương Tây; giữ cân bằng hạt nhân và ảnh hưởng ở SNG.",
-            "Định hướng Đại Tây Dương (Yeltsin – Kozyrev); START II (1993); Đạo luật sáng lập NATO – Nga (1997); cuối giai đoạn chuyển sang “đa cực” (Primakov) sau NATO mở rộng và Kosovo (1999)."
+            "Đầu thập niên 1990, Nga ưu tiên cải thiện quan hệ với phương Tây và ký START II năm 1993. Ngày 23/4/1997, Nga và Trung Quốc thông qua tuyên bố chung về một thế giới đa cực và việc thiết lập trật tự quốc tế mới. Cũng trong năm 1997, Nga và NATO ký Văn kiện sáng lập. NATO mở rộng và khủng hoảng Kosovo năm 1999 làm gia tăng bất đồng."
           ],
           [
             "Giá dầu khí cao phục hồi ngân sách và năng lực nhà nước dưới thời Putin; phản ứng trước đơn phương Mỹ và “cách mạng màu”.",
@@ -297,7 +308,7 @@ window.QDATA[4] = {
           [
             "Khủng hoảng nợ công (2009–2012), Brexit, Crimea (2014), Ukraine (2022); áp lực thuế quan và quốc phòng từ Mỹ.",
             "Tự chủ chiến lược; tái vũ trang; bảo vệ công nghiệp xanh và công nghệ.",
-            "Lisbon (2009); trừng phạt Nga; “giảm rủi ro” (2023); NextGenerationEU (2020); Đạo luật Thị trường Kỹ thuật số; ReArm Europe (2025); cam kết NATO 3,5% + 1,5% GDP (2025)."
+            "Hiệp ước Lisbon có hiệu lực năm 2009. EU triển khai NextGenerationEU năm 2020 và chủ trương giảm rủi ro từ năm 2023. Có 23 trong 27 nước EU tham gia NATO. Tại La Hay năm 2025, các đồng minh NATO cam kết hướng tới mức chi 5% GDP mỗi năm vào năm 2035, gồm ít nhất 3,5% cho quốc phòng cốt lõi và tối đa 1,5% cho các khoản liên quan đến an ninh và quốc phòng. Cam kết này thuộc khuôn khổ NATO. EU cũng phát huy ảnh hưởng thông qua Đạo luật Thị trường kỹ thuật số."
           ]
         ]
       },
@@ -317,7 +328,7 @@ window.QDATA[4] = {
           [
             "Trung Quốc vượt Nhật về GDP danh nghĩa (2010); già hóa dân số; khâu hẹp nhưng thiết yếu của chuỗi bán dẫn; môi trường an ninh gay gắt.",
             "Bình thường hóa năng lực răn đe quốc phòng; thể chế hóa Ấn Độ Dương – Thái Bình Dương tự do, dựa trên luật lệ.",
-            "FOIP (2016); CPTPP (2018); quyền phòng vệ tập thể (2014–2015); ba văn kiện 12/2022, 43 nghìn tỷ yên FY2023–2027; ngân sách FY2026 9,04 nghìn tỷ yên (+9,4%)."
+            "Luật về hòa bình và an ninh năm 2015 có hiệu lực ngày 29/3/2016, cho phép thực hiện quyền phòng vệ tập thể trong những điều kiện giới hạn. Nhật Bản đề xuất tầm nhìn Ấn Độ Dương – Thái Bình Dương tự do và rộng mở năm 2016, tham gia CPTPP năm 2018 và thông qua ba văn kiện chiến lược tháng 12/2022. Dự toán chi liên quan đến quốc phòng của Nhật Bản cho tài khóa 2026 là khoảng 9,04 nghìn tỷ yên, tăng 3,8% so với tài khóa 2025 nếu tính cả chi phí liên quan đến Okinawa và bố trí lại lực lượng Mỹ. Kế hoạch tăng cường năng lực quốc phòng giai đoạn 2023–2027 có quy mô khoảng 43 nghìn tỷ yên."
           ]
         ]
       },
@@ -410,6 +421,15 @@ window.QDATA[4] = {
           ]
         ],
         [
+          "Chi tiêu quân sự thế giới năm 2025",
+          15,
+          [
+            10,
+            11,
+            12
+          ]
+        ],
+        [
           "Hệ quả an ninh",
           17,
           [
@@ -436,13 +456,16 @@ window.QDATA[4] = {
         [
           "190 tỷ USD",
           "Nga — 6,6%",
-          "kinh tế thời chiến"
+          "ước tính của SIPRI"
         ],
         [
           "114 tỷ USD",
           "Đức — đứng đầu EU",
           "chi tiêu của châu Âu tăng 14%"
         ]
+      ],
+      "sources": [
+        "sipDetail"
       ]
     },
     {
@@ -504,7 +527,15 @@ window.QDATA[4] = {
       "p": "Mỗi ô tổng hợp ba chiều: <b>bối cảnh và tương quan sức mạnh</b>, <b>mục tiêu chiến lược cốt lõi</b>, <b>học thuyết và công cụ đối ngoại chủ đạo</b>."
     },
     {
-      "widget": "matrix"
+      "widget": "matrix",
+      "sources": [
+        "multi97",
+        "dualNato",
+        "hague",
+        "jp15",
+        "jp26",
+        "jpBudget"
+      ]
     },
     {
       "china": "Năm 2001, Trung Quốc mở rộng tiếp cận thị trường bằng cách gia nhập WTO. Đến 2016, nước này đã cùng các đối tác đưa AIIB vào hoạt động. Hai mốc cho thấy khả năng chuyển từ tiếp nhận quy tắc sang tham gia xây dựng thể chế, trong khi Trung Quốc vẫn sử dụng hệ thống thương mại hiện hữu."
@@ -669,6 +700,18 @@ window.QDATA[4] = {
       [
         "Graham Allison · Cạnh tranh giữa cường quốc đang lên và cường quốc giữ ưu thế",
         "https://www.belfercenter.org/publication/destined-war-can-america-and-china-escape-thucydidess-trap"
+      ],
+      [
+        "SIPRI · Chi tiêu quân sự thế giới 2025, Bảng 1 và chú thích, tr. 2",
+        "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf#page=2"
+      ],
+      [
+        "Hội đồng EU · 23 trong 27 thành viên EU tham gia NATO",
+        "https://www.consilium.europa.eu/en/policies/eu-nato-cooperation/"
+      ],
+      [
+        "Bộ Quốc phòng Nhật Bản · Ngân sách tài khóa 2026, trang 6, dòng dưới trong ngoặc",
+        "https://www.mod.go.jp/en/d_act/d_budget/pdf/fy2026_20251226a.pdf#page=6"
       ]
     ]
   }

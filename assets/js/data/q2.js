@@ -4,7 +4,7 @@ window.QDATA[2] = {
   "short": "Phân tầng quyền lực",
   "title": "Phân biệt siêu cường, cường quốc, cường quốc khu vực và cường quốc lĩnh vực như thế nào?",
   "time": "5–7 phút",
-  "tldr": "Có thể phân biệt các loại cường quốc theo <b>phạm vi ảnh hưởng, cơ cấu nguồn lực và khả năng định hình quy tắc</b>. Siêu cường duy trì ảnh hưởng toàn cầu trên nhiều lĩnh vực cùng lúc. Cường quốc có vai trò ở cấp hệ thống nhưng khả năng duy trì cam kết thường hẹp hơn. Cường quốc khu vực nổi trội trong một địa bàn, như Ấn Độ ở Nam Á. Cường quốc lĩnh vực dẫn dắt một ngành, như EU trong bảo vệ dữ liệu. Đây là cách nhìn theo chức năng nên có thể áp dụng cho cả ba nhóm trên. Trường hợp Mỹ cho thấy vai trò của một siêu cường dựa đồng thời vào quy mô kinh tế, vị trí của đồng đô la và mạng lưới đồng minh.",
+  "tldr": "Có thể phân biệt các loại cường quốc theo <b>phạm vi ảnh hưởng, cơ cấu nguồn lực và khả năng định hình quy tắc</b>. Siêu cường duy trì ảnh hưởng toàn cầu trên nhiều lĩnh vực cùng lúc. Cường quốc có vai trò ở cấp hệ thống nhưng khả năng duy trì cam kết thường hẹp hơn. Cường quốc khu vực nổi trội trong một địa bàn, như Ấn Độ ở Nam Á. Cường quốc lĩnh vực dẫn dắt một ngành, như EU trong bảo vệ dữ liệu. Đây là cách nhìn theo chức năng nên có thể áp dụng cho cả ba nhóm trên. Trường hợp Mỹ cho thấy vai trò của một siêu cường dựa đồng thời vào quy mô kinh tế, vị trí của đồng đô la và mạng lưới đồng minh. Điều 3 GDPR minh họa phạm vi ảnh hưởng của EU về dữ liệu.",
   "keywords": [
     "power hierarchy",
     "superpower",
@@ -38,7 +38,8 @@ window.QDATA[2] = {
       "III. Khu vực và lĩnh vực",
       [
         "Ấn Độ nổi trội ở Nam Á. Theo Womack, nước nhỏ thường phải chú ý đến nước lớn nhiều hơn chiều ngược lại. Láng giềng và các đối tác bên ngoài vẫn có khả năng tác động.",
-        "Ảnh hưởng của EU đối với tiêu chuẩn dữ liệu vượt ra ngoài lãnh thổ EU. Cường quốc lĩnh vực là cách xét theo chức năng, cắt ngang ba nhóm trong phân loại của Buzan và Wæver."
+        "Ảnh hưởng của EU đối với tiêu chuẩn dữ liệu vượt ra ngoài lãnh thổ EU. Cường quốc lĩnh vực là cách xét theo chức năng, cắt ngang ba nhóm trong phân loại của Buzan và Wæver.",
+        "Điều 3 GDPR cho thấy ảnh hưởng của quy tắc EU có thể vượt biên giới trong những điều kiện cụ thể."
       ],
       10
     ],
@@ -94,7 +95,7 @@ window.QDATA[2] = {
       "res": "Năng lực chuyên biệt, chẳng hạn vốn, tri thức hoặc công nghệ mà đối tác khó thay thế.",
       "scope": "Theo lĩnh vực (issue-area) — ảnh hưởng có thể là toàn cầu về kinh tế, công nghệ nhưng không tương ứng về an ninh.",
       "rule": "Có thể định hình tiêu chuẩn trong một ngành dù ảnh hưởng trên các lĩnh vực khác còn hạn chế.",
-      "ex": "Các doanh nghiệp ngoài EU điều chỉnh cách xử lý dữ liệu để tiếp cận thị trường EU. Có thể xét Nhật Bản theo từng ngành công nghệ."
+      "ex": "Theo Điều 3 khoản 2 của Quy định chung về bảo vệ dữ liệu (GDPR), một doanh nghiệp ngoài EU vẫn có thể phải tuân thủ quy định khi xử lý dữ liệu cá nhân để cung cấp hàng hóa, dịch vụ cho người đang ở EU hoặc theo dõi hành vi của họ diễn ra trong EU. Ở Nhật Bản, có thể xem xét lợi thế theo từng ngành công nghệ."
     }
   ],
   "scatter": [
@@ -195,7 +196,12 @@ window.QDATA[2] = {
       "h": "II. Bốn khái niệm"
     },
     {
-      "widget": "tier-pyramid"
+      "widget": "tier-pyramid",
+      "sources": [
+        "gdpr",
+        "gdprScope",
+        "sipDetail"
+      ]
     },
     {
       "china": "Năm 2010, GDP danh nghĩa của Trung Quốc vượt Nhật Bản. Để đánh giá vị thế siêu cường, hãy so sánh thêm ảnh hưởng tài chính, công nghệ và khả năng tập hợp đối tác trên nhiều châu lục. Kết luận cần nêu rõ lĩnh vực và đối tượng so sánh."
@@ -259,6 +265,14 @@ window.QDATA[2] = {
           8,
           [
             3
+          ]
+        ],
+        [
+          "Phạm vi áp dụng của GDPR",
+          9,
+          [
+            10,
+            11
           ]
         ],
         [
@@ -364,7 +378,7 @@ window.QDATA[2] = {
   ],
   "us": {
     "topic": "Mỹ và EU cùng có ảnh hưởng ở châu Âu theo cách nào?",
-    "text": "Mỹ gắn cam kết an ninh trong NATO với năng lực tài chính và công nghệ toàn cầu. EU dùng quyền tiếp cận thị trường chung để tác động đến tiêu chuẩn sản phẩm. Một doanh nghiệp Mỹ có thể phải điều chỉnh sản phẩm theo quy định của EU.",
+    "text": "Mỹ gắn cam kết an ninh trong NATO với năng lực tài chính và công nghệ toàn cầu. EU dùng quyền tiếp cận thị trường chung để tác động đến tiêu chuẩn sản phẩm. Một doanh nghiệp Mỹ có thể phải điều chỉnh sản phẩm theo quy định của EU. Theo Điều 3 khoản 2 của Quy định chung về bảo vệ dữ liệu (GDPR), một doanh nghiệp ngoài EU vẫn có thể phải tuân thủ quy định khi xử lý dữ liệu cá nhân để cung cấp hàng hóa, dịch vụ cho người đang ở EU hoặc theo dõi hành vi của họ diễn ra trong EU.",
     "limit": "Ở đây, EU được phân tích như một chủ thể lớn. EU là liên minh có thẩm quyền khác nhau theo từng lĩnh vực. Đừng cộng cơ học mọi nguồn lực của các nước thành viên.",
     "refs": [
       "nato",
@@ -413,6 +427,14 @@ window.QDATA[2] = {
       [
         "Fox · The Super-Powers (1944)",
         "https://books.google.com/books/about/The_Super_Powers_The_United_States_Brita.html?id=jyaAAQAACAAJ"
+      ],
+      [
+        "EUR-Lex · Quy định 2016/679, Điều 3 khoản 2",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/"
+      ],
+      [
+        "Ủy ban châu Âu · Phạm vi áp dụng GDPR",
+        "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en"
       ]
     ]
   }

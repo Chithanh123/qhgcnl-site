@@ -4,7 +4,7 @@ window.QDATA[7] = {
   "short": "Tính bị động",
   "title": "Vì sao nước lớn vẫn có thể bị động?",
   "time": "6–8 phút",
-  "tldr": "<b>Tính bị động</b> xuất hiện khi hành động của bên khác hoặc thay đổi bên ngoài buộc một nước điều chỉnh thời điểm, phạm vi hay mức độ phản ứng. Nước đó có thể đã dự liệu tình huống và vẫn chủ động lựa chọn công cụ. Ba nguyên nhân chính là sự tuỳ thuộc lẫn nhau bất đối xứng, ràng buộc trong nước và yêu cầu giữ uy tín, cam kết. Năm 2018, Trung Quốc phải tính đến các đề xuất thuế quan của Mỹ. Do nhập ít hàng Mỹ hơn chiều ngược lại, Trung Quốc khó đáp lại ngang giá trị mãi. Tuy vậy, việc lựa chọn đậu tương có thể tạo sức ép trở lại đối với Mỹ qua lợi ích của nông dân. Bên khởi xướng ở vòng đầu vì thế cũng có thể phải điều chỉnh ở vòng sau.",
+  "tldr": "<b>Tính bị động</b> xuất hiện khi hành động của bên khác hoặc thay đổi bên ngoài buộc một nước điều chỉnh thời điểm, phạm vi hay mức độ phản ứng. Nước đó có thể đã dự liệu tình huống và vẫn chủ động lựa chọn công cụ. Ba nguyên nhân chính là sự tuỳ thuộc lẫn nhau bất đối xứng, ràng buộc trong nước và yêu cầu giữ uy tín, cam kết. Năm 2018, Trung Quốc phải tính đến các đề xuất thuế quan của Mỹ. Do nhập ít hàng Mỹ hơn chiều ngược lại, Trung Quốc khó đáp lại ngang giá trị mãi. Tuy vậy, việc lựa chọn đậu tương có thể tạo sức ép trở lại đối với Mỹ qua lợi ích của nông dân. USDA ước tính thiệt hại xuất khẩu đậu tương do thuế đáp trả của các đối tác lên tới 9,4 tỷ USD mỗi năm từ giữa năm 2018 đến hết năm 2019.",
   "keywords": [
     "reactive",
     "asymmetric interdependence",
@@ -43,7 +43,7 @@ window.QDATA[7] = {
       "IV. Khả năng chủ động khi đáp lại",
       [
         "Năm 2017, Mỹ nhập khoảng 505 tỷ USD hàng hóa từ Trung Quốc và xuất sang đó khoảng 130 tỷ USD. Chênh lệch này giới hạn khả năng đáp lại ngang quy mô.",
-        "Theo cách lý giải của Doyle, chọn đậu tương có thể tạo sức ép qua cử tri nông nghiệp Mỹ. Cần phân biệt cách lý giải với động cơ đã được xác nhận.",
+        "Thuế đáp trả làm giảm xuất khẩu đậu tương Mỹ. Thiệt hại thương mại và chi hỗ trợ nông nghiệp là hai đại lượng khác nhau.",
         "Năm 2022, nhiều nước EU phải đẩy nhanh điều chỉnh chính sách năng lượng nhưng vẫn lựa chọn được đối tác. Vị thế chủ động có thể đổi bên qua từng vòng."
       ],
       17
@@ -89,7 +89,7 @@ window.QDATA[7] = {
       "rows": [
         [
           "Tính bị động",
-          "Toàn bộ trục thời gian là một chuỗi phản ứng với khủng hoảng do nước lớn khác tạo ra (trừ chính sách về mở rộng và quy chuẩn)."
+          "EU phải xử lý những cú sốc bên ngoài, song vẫn có thể chủ động đề xuất quy tắc và tập hợp đối tác. Tại COP21, EU tham gia Liên minh Tham vọng cao do Quần đảo Marshall khởi xướng."
         ],
         [
           "Tính phụ thuộc",
@@ -114,7 +114,7 @@ window.QDATA[7] = {
         ],
         [
           "Chuyển đổi từ 2022",
-          "Ba văn kiện chiến lược, năng lực phản công, ngân sách quốc phòng FY2026 tăng 9,4% — chuyển một phần từ phản ứng sang chủ động định hình (FOIP)."
+          "Nhật Bản thông qua ba văn kiện chiến lược tháng 12/2022. Dự toán chi liên quan đến quốc phòng của Nhật Bản cho tài khóa 2026 là khoảng 9,04 nghìn tỷ yên, tăng 3,8% so với tài khóa 2025 nếu tính cả chi phí liên quan đến Okinawa và bố trí lại lực lượng Mỹ."
         ]
       ],
       "note": "Điều 9 Hiến pháp và lựa chọn chính sách sau chiến tranh giới hạn vai trò quân sự của Nhật. Nhật vẫn có Lực lượng Phòng vệ và liên minh với Mỹ. Phạm vi hoạt động đã thay đổi qua nhiều giai đoạn."
@@ -134,7 +134,7 @@ window.QDATA[7] = {
       "k": "chu"
     },
     {
-      "t": "Dẫn dắt liên minh tham vọng cao tại COP21 (2015)",
+      "t": "EU tham gia Liên minh Tham vọng cao do Quần đảo Marshall khởi xướng tại COP21 năm 2015",
       "k": "chu"
     },
     {
@@ -146,7 +146,7 @@ window.QDATA[7] = {
       "k": "ung"
     },
     {
-      "t": "Gói phục hồi NextGenerationEU 750 tỷ euro sau đại dịch COVID-19 (2020)",
+      "t": "Gói phục hồi NextGenerationEU được nhất trí năm 2020, trị giá 750 tỷ euro theo giá năm 2018",
       "k": "ung"
     },
     {
@@ -248,7 +248,13 @@ window.QDATA[7] = {
       "h": "III. Biểu hiện ở từng nước lớn"
     },
     {
-      "widget": "power-limits"
+      "widget": "power-limits",
+      "sources": [
+        "jpBudget",
+        "jp26",
+        "hac",
+        "dualNato"
+      ]
     },
     {
       "h3": "EU: khởi xướng hay phản ứng?"
@@ -257,7 +263,11 @@ window.QDATA[7] = {
       "p": "Thử xếp các tình huống theo mức độ chủ động của EU ở thời điểm bắt đầu. Một chính sách có thể vừa phản ứng với khủng hoảng, vừa mở ra sáng kiến mới."
     },
     {
-      "widget": "eu-sort"
+      "widget": "eu-sort",
+      "sources": [
+        "hac",
+        "recovery"
+      ]
     },
     {
       "china": "Tháng 7/2018, Trung Quốc áp thêm thuế 25% lên đậu tương Mỹ. Nông dân Mỹ chịu áp lực vì khó thay thế một thị trường lớn, còn doanh nghiệp Trung Quốc phải điều chỉnh nguồn cung. Bắc Kinh bị động về thời điểm phát sinh tranh chấp nhưng chủ động chọn mặt hàng để đáp trả."
@@ -312,7 +322,10 @@ window.QDATA[7] = {
           "Đậu tương Mỹ",
           15,
           [
-            13
+            13,
+            14,
+            15,
+            16
           ]
         ]
       ]
@@ -413,7 +426,7 @@ window.QDATA[7] = {
   ],
   "us": {
     "topic": "Ai chủ động trong đợt thuế tháng 7/2018?",
-    "text": "Ngày 6/7/2018, Mỹ bắt đầu áp thuế bổ sung 25% lên nhóm hàng nhập từ Trung Quốc trị giá khoảng 34 tỷ USD. Trung Quốc đáp trả, trong đó có đậu tương Mỹ. Bắc Kinh phản ứng về thời điểm nhưng vẫn chọn mặt hàng. Thiệt hại của nông dân lại tạo sức ép lên Washington.",
+    "text": "Ngày 6/7/2018, Mỹ bắt đầu áp thuế bổ sung 25% lên nhóm hàng nhập từ Trung Quốc trị giá khoảng 34 tỷ USD. Trung Quốc đáp trả, trong đó có đậu tương Mỹ. Bắc Kinh phản ứng về thời điểm nhưng vẫn chọn mặt hàng. Thiệt hại của nông dân lại tạo sức ép lên Washington. Theo USDA, thuế đáp trả của các đối tác từ giữa năm 2018 đến hết năm 2019 khiến xuất khẩu đậu tương Mỹ thiệt hại ước tính 9,4 tỷ USD mỗi năm. Mỹ chi tổng cộng khoảng 23 tỷ USD qua Chương trình hỗ trợ thị trường cho nhiều loại nông sản của hai năm 2018 và 2019. Một bên là tổn thất ước tính theo năm của một mặt hàng, bên kia là tổng hỗ trợ nhiều mặt hàng.",
     "limit": "34 tỷ USD là giá trị hàng thuộc diện áp thuế trong đợt đầu. Nó khác số thuế thu được và khác tổng quy mô các đợt sau. Tách thời điểm Mỹ công bố quyết định tháng 6 khỏi ngày bắt đầu thực hiện.",
     "refs": [
       "tar",
@@ -477,6 +490,18 @@ window.QDATA[7] = {
       [
         "Bộ Nông nghiệp Mỹ · Tác động của thuế trả đũa",
         "https://www.ers.usda.gov/sites/default/files/_laserfiche/publications/102980/ERR-304.pdf#page=23"
+      ],
+      [
+        "USDA · Ước tính thiệt hại hằng năm đối với đậu tương",
+        "https://ers.usda.gov/media/8989/err-304.pdf?v=28127#page=3"
+      ],
+      [
+        "GAO · Tổng số tiền hỗ trợ nông dân qua MFP cho 2018–2019",
+        "https://www.gao.gov/products/gao-22-104259"
+      ],
+      [
+        "NBER · Thuế đáp trả và tác động tới cử tri năm 2018",
+        "https://www.nber.org/papers/w26434"
       ]
     ]
   }

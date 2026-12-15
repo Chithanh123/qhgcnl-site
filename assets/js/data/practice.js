@@ -114,8 +114,12 @@ window.QUIZ = [
       "Đưa mọi tranh chấp ra WTO",
       "Rút khỏi các tổ chức khu vực"
     ],
-    "why": "Điều khoản tham vấn giúp hai nước phối hợp, song không ràng buộc họ tự động tham chiến.",
-    "part": 3
+    "why": "Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung. Điều 9 nêu nghĩa vụ liên hệ và tham vấn.",
+    "part": 3,
+    "sources": [
+      "D.alliance.2",
+      "rusLink"
+    ]
   },
   {
     "n": 10,
@@ -768,15 +772,20 @@ window.QUIZ = [
   },
   {
     "n": 9,
-    "t": "Trong phổ hợp tác, mức cam kết thấp nhất là:",
+    "t": "Trong năm mức hợp tác, mức cam kết thấp nhất là gì?",
     "a": [
       "Đối thoại",
       "Liên minh",
       "Đối tác có thể chế",
       "Hợp tác theo vấn đề"
     ],
-    "why": "Thứ tự cam kết giảm dần: liên minh → liên kết → đối tác có thể chế → hợp tác theo vấn đề → đối thoại.",
-    "part": 4
+    "why": "Mức cam kết giảm dần từ liên minh, liên kết, đối tác có thể chế, hợp tác theo vấn đề đến đối thoại. Nga – Trung Quốc và Bộ tứ minh họa mức liên kết.",
+    "part": 3,
+    "sources": [
+      "rusLink",
+      "aus3",
+      "D.alliance.2"
+    ]
   },
   {
     "n": 9,
@@ -1505,8 +1514,202 @@ window.QUIZ = [
       "Dùng quy tắc thương mại thay cho luật biển"
     ],
     "why": "Hợp tác khu vực, đa dạng hóa quan hệ và cơ sở pháp lý quốc tế hỗ trợ mục tiêu độc lập, tự chủ và phát triển."
+  },
+  {
+    "n": 1,
+    "part": 4,
+    "t": "Vì sao Hội nghị Bretton Woods minh họa cách Mỹ chuyển sức mạnh thành ảnh hưởng?",
+    "a": [
+      "Mỹ cùng 43 nước khác xây dựng khuôn khổ tài chính quốc tế",
+      "Mỹ tự quyết định chính sách của mọi ngân hàng trung ương",
+      "Mỹ ký một hiệp ước quân sự với 43 nước",
+      "Hội nghị thành lập WTO"
+    ],
+    "why": "Năm 1944, đại biểu 44 nước họp tại Bretton Woods. Mỹ góp phần xây dựng các thể chế giúp định hình hợp tác tài chính lâu dài.",
+    "sources": [
+      "woods"
+    ]
+  },
+  {
+    "n": 2,
+    "part": 3,
+    "t": "Trường hợp nào thuộc phạm vi Điều 3 khoản 2 GDPR?",
+    "a": [
+      "Xử lý dữ liệu để theo dõi hành vi của người đang ở EU khi hành vi diễn ra tại EU",
+      "Mọi giao dịch sử dụng đồng euro",
+      "Mọi doanh nghiệp có trang web xem được tại EU",
+      "Mọi hoạt động của công dân EU trên thế giới"
+    ],
+    "why": "Quy định có thể áp dụng khi doanh nghiệp ngoài EU xử lý dữ liệu để cung cấp hàng hóa, dịch vụ cho người đang ở EU hoặc theo dõi hành vi của họ tại EU.",
+    "sources": [
+      "gdpr",
+      "gdprScope"
+    ]
+  },
+  {
+    "n": 3,
+    "part": 2,
+    "t": "Diễn biến nào cho thấy các đối tác có thể chủ động điều chỉnh sau khi Mỹ rút khỏi TPP?",
+    "a": [
+      "11 nước ký CPTPP năm 2018",
+      "Tất cả các nước rút khỏi WTO",
+      "TPP có hiệu lực ở Mỹ năm 2017",
+      "Việt Nam gia nhập CPTPP trước ngày ký"
+    ],
+    "why": "Sau khi Mỹ rút khỏi TPP, 11 nước còn lại ký CPTPP ngày 8/3/2018. Hiệp định có hiệu lực với sáu nước đầu tiên ngày 30/12/2018 và với Việt Nam ngày 14/1/2019.",
+    "sources": [
+      "cptpp",
+      "cptppVN"
+    ]
+  },
+  {
+    "n": 4,
+    "part": 4,
+    "t": "Theo SIPRI, 33% của Mỹ năm 2025 là tỷ trọng trong đại lượng nào?",
+    "a": [
+      "Tổng chi tiêu quân sự thế giới",
+      "GDP của Mỹ",
+      "Ngân sách liên bang Mỹ",
+      "Tổng chi quốc phòng của riêng NATO"
+    ],
+    "why": "Mỹ chi 954 tỷ USD trong tổng số 2.887 tỷ USD toàn thế giới. Con số này cho biết quy mô nguồn lực. Khả năng chuyển thành ảnh hưởng còn tùy cách sử dụng.",
+    "sources": [
+      "sipDetail"
+    ]
+  },
+  {
+    "n": 5,
+    "part": 4,
+    "t": "Khoản 39 tỷ USD trong chương trình CHIPS for America dành cho mục đích nào?",
+    "a": [
+      "Khuyến khích đầu tư",
+      "Mua đậu tương",
+      "Trợ cấp xuất khẩu ô tô",
+      "Tăng hạn ngạch IMF"
+    ],
+    "why": "Chương trình dành 39 tỷ USD cho ưu đãi đầu tư và 11 tỷ USD cho nghiên cứu, phát triển. Đây là số phân bổ cho chương trình.",
+    "sources": [
+      "chips"
+    ]
+  },
+  {
+    "n": 6,
+    "part": 2,
+    "t": "Điểm 6 Giác thư Budapest về Ukraine quy định gì khi có vấn đề liên quan đến các cam kết?",
+    "a": [
+      "Các bên tham vấn",
+      "Ukraine tự động trở thành thành viên NATO",
+      "Các bên tự động tham chiến",
+      "Chuyển vấn đề cho WTO"
+    ],
+    "why": "Ukraine, Nga, Mỹ và Anh ký Giác thư ngày 5/12/1994. Điểm 6 quy định tham vấn. Văn kiện không đặt ra nghĩa vụ phòng thủ tập thể.",
+    "sources": [
+      "bud",
+      "D.alliance.0"
+    ]
+  },
+  {
+    "n": 7,
+    "part": 4,
+    "t": "Vì sao không thể lấy 23 tỷ USD trừ 9,4 tỷ USD để tính lợi ích của người trồng đậu tương Mỹ?",
+    "a": [
+      "Hai số khác phạm vi hàng hóa và kỳ tính",
+      "Hai số đều là thuế suất",
+      "Hai số đều đo GDP",
+      "Cả hai đều là chi hỗ trợ riêng đậu tương"
+    ],
+    "why": "USDA ước tính tổn thất xuất khẩu đậu tương khoảng 9,4 tỷ USD mỗi năm. Khoản hỗ trợ khoảng 23 tỷ USD tính cho nhiều nông sản trong cả hai năm 2018 và 2019.",
+    "sources": [
+      "soy",
+      "mfp"
+    ]
+  },
+  {
+    "n": 8,
+    "part": 3,
+    "t": "Trong tranh chấp máy bay dân dụng, hai bên đã làm gì vào tháng 6/2021?",
+    "a": [
+      "Đình chỉ áp thuế trả đũa trong 5 năm",
+      "Hủy bỏ mọi thuế quan song phương",
+      "Chấm dứt vai trò của WTO",
+      "Thành lập một liên minh phòng thủ"
+    ],
+    "why": "Sau các quyết định của WTO năm 2019 và 2020, Mỹ và EU thống nhất đình chỉ áp thuế trả đũa trong 5 năm. Một tranh chấp có thể được khoanh lại trong quan hệ đối tác rộng hơn.",
+    "sources": [
+      "airbus",
+      "boeing",
+      "aircraft"
+    ]
+  },
+  {
+    "n": 9,
+    "part": 3,
+    "t": "Xét mức độ cam kết, Nga – Trung Quốc và Bộ tứ cùng thuộc mức nào?",
+    "a": [
+      "Liên kết",
+      "Liên minh",
+      "Đối tác có thể chế",
+      "Đối thoại"
+    ],
+    "why": "Cả hai trường hợp đều thuộc mức liên kết vì có phối hợp chiến lược mà không cam kết phòng thủ chung. Đối tác có thể chế được minh họa bằng EU – Ấn Độ.",
+    "sources": [
+      "D.alliance.2",
+      "rusLink",
+      "aus3",
+      "euind"
+    ]
+  },
+  {
+    "n": 9,
+    "part": 3,
+    "t": "Kết quả điều chỉnh thuế quan Mỹ – Trung Quốc sau cuộc gặp Busan năm 2025 thuộc mức nào?",
+    "a": [
+      "Hợp tác theo vấn đề",
+      "Đối thoại đơn thuần",
+      "Liên kết",
+      "Liên minh"
+    ],
+    "why": "Cuộc gặp là kênh đối thoại. Việc điều chỉnh một phần thuế bổ sung với thời điểm áp dụng cụ thể thuộc mức hợp tác theo vấn đề.",
+    "sources": [
+      "busCN",
+      "busUS"
+    ]
+  },
+  {
+    "n": 10,
+    "part": 3,
+    "t": "Đóng góp của Tuyên bố chung Mỹ – Trung Quốc về khí hậu tháng 11/2014 là gì?",
+    "a": [
+      "Công bố trước mục tiêu của hai bên, hỗ trợ đàm phán đa phương",
+      "Thay thế Thỏa thuận Paris",
+      "Áp cùng một chỉ tiêu cho mọi nước",
+      "Ghi nhận kết quả giảm phát thải đã đạt năm 2025"
+    ],
+    "why": "Năm 2014, hai bên cùng công bố mục tiêu riêng, tạo thuận lợi cho đàm phán tại Paris năm 2015. Ngày 3/9/2016, hai nước cùng nộp văn kiện tham gia thỏa thuận.",
+    "sources": [
+      "cl14",
+      "clcn",
+      "cl16"
+    ]
+  },
+  {
+    "n": 10,
+    "part": 4,
+    "t": "Dự án đô thị tại Indonesia năm 2016 cho thấy quan hệ nào giữa AIIB và Ngân hàng Thế giới?",
+    "a": [
+      "Hai ngân hàng cùng tài trợ dự án",
+      "AIIB tiếp nhận toàn bộ chức năng của IMF",
+      "Hai ngân hàng ngừng hợp tác",
+      "Ngân hàng Thế giới rút khỏi châu Á"
+    ],
+    "why": "Theo kế hoạch, mỗi ngân hàng đóng góp 216,5 triệu USD. Tổng phần của hai ngân hàng là 433 triệu USD, cho thấy một thể chế mới có thể bổ sung cho thể chế hiện hành.",
+    "sources": [
+      "indoAIIB",
+      "indoUrban"
+    ]
   }
 ];
+
 window.CARDS = [
   {
     "n": 1,
@@ -2152,14 +2355,23 @@ window.CARDS = [
     "part": 3,
     "f": "Tham vấn và phòng thủ chung",
     "e": "Consultation obligations",
-    "b": "Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 quy định liên hệ và tham vấn. Muốn xác định nghĩa vụ phòng thủ cần xem nội dung hiệp ước."
+    "b": "Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung. Điều 9 nêu nghĩa vụ liên hệ và tham vấn.",
+    "sources": [
+      "D.alliance.2",
+      "rusLink"
+    ]
   },
   {
     "n": 9,
     "part": 4,
     "f": "Tranh chấp máy bay dân dụng",
     "e": "Boeing and Airbus",
-    "b": "Mỹ và EU nhất trí đình chỉ áp thuế trả đũa trong 5 năm từ năm 2021. Hai bên điều chỉnh chính sách để quản lý bất đồng."
+    "b": "Trong tranh chấp máy bay dân dụng, WTO cho phép Mỹ áp dụng biện pháp đối kháng khoảng 7,5 tỷ USD mỗi năm trong vụ Airbus năm 2019 và EU tới gần 4 tỷ USD mỗi năm trong vụ Boeing năm 2020. Tháng 6/2021, hai bên nhất trí đình chỉ áp thuế trả đũa trong 5 năm.",
+    "sources": [
+      "airbus",
+      "boeing",
+      "aircraft"
+    ]
   },
   {
     "n": 10,
@@ -2265,5 +2477,138 @@ window.CARDS = [
     "f": "Việt Nam và các cơ chế khu vực",
     "e": "ASEAN and UNCLOS",
     "b": "Đa dạng hóa đối tác giúp mở rộng lựa chọn. Phát huy vai trò ASEAN và giải quyết tranh chấp bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế, trong đó có UNCLOS 1982."
+  },
+  {
+    "n": 1,
+    "part": 4,
+    "f": "Bretton Woods năm 1944",
+    "e": "Institution building",
+    "b": "Năm 1944, đại biểu 44 nước họp tại Bretton Woods. Mỹ góp phần xây dựng các thể chế giúp định hình hợp tác tài chính lâu dài.",
+    "sources": [
+      "woods"
+    ]
+  },
+  {
+    "n": 2,
+    "part": 3,
+    "f": "Quy định của EU và doanh nghiệp ngoài EU",
+    "e": "Territorial scope",
+    "b": "Quy định có thể áp dụng khi doanh nghiệp ngoài EU xử lý dữ liệu để cung cấp hàng hóa, dịch vụ cho người đang ở EU hoặc theo dõi hành vi của họ tại EU.",
+    "sources": [
+      "gdpr",
+      "gdprScope"
+    ]
+  },
+  {
+    "n": 3,
+    "part": 2,
+    "f": "Các đối tác sau khi Mỹ rút khỏi TPP",
+    "e": "Continuity and change",
+    "b": "Sau khi Mỹ rút khỏi TPP, 11 nước còn lại ký CPTPP ngày 8/3/2018. Hiệp định có hiệu lực với sáu nước đầu tiên ngày 30/12/2018 và với Việt Nam ngày 14/1/2019.",
+    "sources": [
+      "cptpp",
+      "cptppVN"
+    ]
+  },
+  {
+    "n": 4,
+    "part": 4,
+    "f": "Tỷ trọng chi tiêu quân sự năm 2025",
+    "e": "Military expenditure",
+    "b": "Mỹ chi 954 tỷ USD trong tổng số 2.887 tỷ USD toàn thế giới. Con số này cho biết quy mô nguồn lực. Khả năng chuyển thành ảnh hưởng còn tùy cách sử dụng.",
+    "sources": [
+      "sipDetail"
+    ]
+  },
+  {
+    "n": 5,
+    "part": 4,
+    "f": "Phân bổ trong chương trình CHIPS",
+    "e": "Industrial policy",
+    "b": "Chương trình dành 39 tỷ USD cho ưu đãi đầu tư và 11 tỷ USD cho nghiên cứu, phát triển. Đây là số phân bổ cho chương trình.",
+    "sources": [
+      "chips"
+    ]
+  },
+  {
+    "n": 6,
+    "part": 2,
+    "f": "Giác thư Budapest năm 1994",
+    "e": "Security assurances",
+    "b": "Ukraine, Nga, Mỹ và Anh ký Giác thư ngày 5/12/1994. Điểm 6 quy định tham vấn. Văn kiện không đặt ra nghĩa vụ phòng thủ tập thể.",
+    "sources": [
+      "bud",
+      "D.alliance.0"
+    ]
+  },
+  {
+    "n": 7,
+    "part": 4,
+    "f": "Tổn thất và hỗ trợ nông nghiệp Mỹ",
+    "e": "Retaliatory tariffs",
+    "b": "USDA ước tính tổn thất xuất khẩu đậu tương khoảng 9,4 tỷ USD mỗi năm. Khoản hỗ trợ khoảng 23 tỷ USD tính cho nhiều nông sản trong cả hai năm 2018 và 2019.",
+    "sources": [
+      "soy",
+      "mfp"
+    ]
+  },
+  {
+    "n": 8,
+    "part": 3,
+    "f": "Tranh chấp Airbus và Boeing",
+    "e": "Countermeasures",
+    "b": "Sau các quyết định của WTO năm 2019 và 2020, Mỹ và EU thống nhất đình chỉ áp thuế trả đũa trong 5 năm. Một tranh chấp có thể được khoanh lại trong quan hệ đối tác rộng hơn.",
+    "sources": [
+      "airbus",
+      "boeing",
+      "aircraft"
+    ]
+  },
+  {
+    "n": 9,
+    "part": 3,
+    "f": "Nga – Trung Quốc và Bộ tứ",
+    "e": "Strategic alignment",
+    "b": "Cả hai trường hợp đều thuộc mức liên kết vì có phối hợp chiến lược mà không cam kết phòng thủ chung. Đối tác có thể chế được minh họa bằng EU – Ấn Độ.",
+    "sources": [
+      "D.alliance.2",
+      "rusLink",
+      "aus3",
+      "euind"
+    ]
+  },
+  {
+    "n": 9,
+    "part": 3,
+    "f": "Cuộc gặp và kết quả tại Busan",
+    "e": "Issue-specific cooperation",
+    "b": "Cuộc gặp là kênh đối thoại. Việc điều chỉnh một phần thuế bổ sung với thời điểm áp dụng cụ thể thuộc mức hợp tác theo vấn đề.",
+    "sources": [
+      "busCN",
+      "busUS"
+    ]
+  },
+  {
+    "n": 10,
+    "part": 3,
+    "f": "Từ Bắc Kinh đến Paris",
+    "e": "Climate governance",
+    "b": "Năm 2014, hai bên cùng công bố mục tiêu riêng, tạo thuận lợi cho đàm phán tại Paris năm 2015. Ngày 3/9/2016, hai nước cùng nộp văn kiện tham gia thỏa thuận.",
+    "sources": [
+      "cl14",
+      "clcn",
+      "cl16"
+    ]
+  },
+  {
+    "n": 10,
+    "part": 4,
+    "f": "Đồng tài trợ tại Indonesia",
+    "e": "Multilateral development banks",
+    "b": "Theo kế hoạch, mỗi ngân hàng đóng góp 216,5 triệu USD. Tổng phần của hai ngân hàng là 433 triệu USD, cho thấy một thể chế mới có thể bổ sung cho thể chế hiện hành.",
+    "sources": [
+      "indoAIIB",
+      "indoUrban"
+    ]
   }
 ];

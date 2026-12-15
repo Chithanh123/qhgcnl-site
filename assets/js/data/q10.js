@@ -4,7 +4,7 @@ window.QDATA[10] = {
   "short": "Tác động tới QHQT",
   "title": "Quan hệ giữa các nước lớn tác động thế nào đến an ninh, phát triển và luật chơi quốc tế?",
   "time": "8–10 phút",
-  "tldr": "Quan hệ nước lớn tác động qua <b>bốn con đường</b> gồm thay đổi tương quan sức mạnh, xây dựng quy tắc, lan truyền chính sách kinh tế và điều chỉnh tập hợp lực lượng. Về an ninh, phối hợp có thể hỗ trợ gìn giữ hòa bình, còn bất đồng có thể khiến Hội đồng Bảo an bế tắc. Về phát triển, G20 phối hợp ứng phó khủng hoảng năm 2009, trong khi cạnh tranh công nghệ khiến doanh nghiệp tốn thêm chi phí điều chỉnh. Về luật chơi, các nước có thể cải cách thể chế hiện có, chuyển diễn đàn hoặc lập cơ chế mới. Các nước vừa và nhỏ cũng có tiếng nói. Với Việt Nam, cần giữ vững độc lập, tự chủ, đa dạng hóa quan hệ, phát huy vai trò ASEAN và đề cao luật pháp quốc tế.",
+  "tldr": "Quan hệ nước lớn tác động qua <b>bốn con đường</b> gồm thay đổi tương quan sức mạnh, xây dựng quy tắc, lan truyền chính sách kinh tế và điều chỉnh tập hợp lực lượng. Về an ninh, phối hợp có thể hỗ trợ gìn giữ hòa bình, còn bất đồng có thể khiến Hội đồng Bảo an bế tắc. Về phát triển, G20 phối hợp ứng phó khủng hoảng năm 2009, trong khi cạnh tranh công nghệ khiến doanh nghiệp tốn thêm chi phí điều chỉnh. Về luật chơi, các nước có thể cải cách thể chế hiện có, chuyển diễn đàn hoặc lập cơ chế mới. Các nước vừa và nhỏ cũng có tiếng nói. Với Việt Nam, cần giữ vững độc lập, tự chủ, đa dạng hóa quan hệ, phát huy vai trò ASEAN và đề cao luật pháp quốc tế. Tuyên bố khí hậu Mỹ – Trung Quốc năm 2014 góp phần thúc đẩy đàm phán đa phương tại Paris năm 2015.",
   "keywords": [
     "tương quan sức mạnh",
     "hàng hóa công",
@@ -28,7 +28,8 @@ window.QDATA[10] = {
         "Răn đe, đối thoại và phối hợp có thể giảm rủi ro. Phân biệt Tuyên bố chung sáu bên ngày 19/9/2005 với Nghị quyết 1718 năm 2006 của Hội đồng Bảo an theo Điều 41.",
         "Thiếu lòng tin có thể gây thế lưỡng nan an ninh. Khi phân tích xung đột có bên ngoài can dự cần xét quyền tự quyết của các bên tại chỗ.",
         "Nga phủ quyết dự thảo về Ukraine ngày 25/2/2022, Mỹ phủ quyết dự thảo về Gaza ngày 8/12/2023. Khi đồng thuận, Hội đồng Bảo an có thể giao nhiệm vụ gìn giữ hòa bình.",
-        "Các nước khác cũng có thể mở hướng đàm phán. Công ước cấm mìn sát thương được thông qua tại Oslo tháng 9/1997, mở ký tại Ottawa tháng 12/1997."
+        "Các nước khác cũng có thể mở hướng đàm phán. Công ước cấm mìn sát thương được thông qua tại Oslo tháng 9/1997, mở ký tại Ottawa tháng 12/1997.",
+        "Đối chiếu các bảo đảm tại Budapest năm 1994 với kết quả bỏ phiếu về Ukraine ở hai cơ quan Liên Hợp Quốc năm 2022."
       ],
       8
     ],
@@ -36,7 +37,8 @@ window.QDATA[10] = {
       "III. Phát triển và phân bổ chi phí",
       [
         "Thị trường, vốn và công nghệ tạo cơ hội tăng trưởng. Tại Luân Đôn tháng 4/2009, G20 thống nhất chương trình hỗ trợ bổ sung khoảng 1.100 tỷ USD.",
-        "Thỏa thuận Paris 2015 minh họa lợi ích chung và khó khăn khi phân chia trách nhiệm. Cạnh tranh thương mại, công nghệ có thể làm gián đoạn chuỗi cung ứng."
+        "Thỏa thuận Paris 2015 minh họa lợi ích chung và khó khăn khi phân chia trách nhiệm. Cạnh tranh thương mại, công nghệ có thể làm gián đoạn chuỗi cung ứng.",
+        "Tuyên bố chung năm 2014 và việc cùng nộp văn kiện năm 2016 cho thấy vai trò đồng quản trị về khí hậu của Mỹ và Trung Quốc."
       ],
       12
     ],
@@ -45,7 +47,8 @@ window.QDATA[10] = {
       [
         "Đối chiếu lý thuyết ổn định bá quyền với phân tích của Keohane về khả năng duy trì hợp tác qua thể chế. Cải cách hạn ngạch IMF năm 2016 và bế tắc phúc thẩm WTO từ tháng 12/2019 cho thấy hai chiều tác động.",
         "Theo Morse và Keohane, các bên có thể chuyển diễn đàn hoặc lập cơ chế mới. AIIB và Ngân hàng Thế giới vẫn có thể đồng tài trợ.",
-        "So sánh G7, IPEF, sáng kiến Vành đai và Con đường với hợp tác thanh toán tự nguyện trong Tuyên bố Kazan của BRICS năm 2024."
+        "So sánh G7, IPEF, sáng kiến Vành đai và Con đường với hợp tác thanh toán tự nguyện trong Tuyên bố Kazan của BRICS năm 2024.",
+        "Cải cách IMF điều chỉnh hơn 6% tỷ trọng hạn ngạch. WTO thiếu thành viên xét phúc thẩm. Tại Indonesia, AIIB và Ngân hàng Thế giới dự kiến cùng tài trợ 433 triệu USD."
       ],
       17
     ],
@@ -53,7 +56,8 @@ window.QDATA[10] = {
       "V. Dư địa của nước vừa và nhỏ, liên hệ Việt Nam",
       [
         "AOSIS vận động cho mục tiêu 1,5°C trong đàm phán khí hậu. Các nước đang phát triển có thể phối hợp để tăng tiếng nói và đa dạng hóa đối tác.",
-        "Việt Nam cần gắn hòa bình với phát triển, giữ vững độc lập, tự chủ, phát huy vai trò ASEAN và bảo vệ lợi ích trên cơ sở luật pháp quốc tế, trong đó có UNCLOS 1982."
+        "Việt Nam cần gắn hòa bình với phát triển, giữ vững độc lập, tự chủ, phát huy vai trò ASEAN và bảo vệ lợi ích trên cơ sở luật pháp quốc tế, trong đó có UNCLOS 1982.",
+        "Ngày 13/6/2025, BRICS công bố Việt Nam trở thành nước đối tác thứ mười. Quy chế đối tác khác với tư cách thành viên đầy đủ."
       ],
       21
     ]
@@ -241,7 +245,17 @@ window.QDATA[10] = {
       "p": "Bấm vào từng ô để xem cơ chế tác động và tư liệu minh họa."
     },
     {
-      "widget": "impact-matrix"
+      "widget": "impact-matrix",
+      "sources": [
+        "bud",
+        "cl14",
+        "cl16",
+        "g20lon",
+        "imfQuota",
+        "wtoApp",
+        "indoAIIB",
+        "indoUrban"
+      ]
     },
     {
       "h": "III. Mức độ đối đầu ảnh hưởng thế nào đến ổn định?"
@@ -274,6 +288,23 @@ window.QDATA[10] = {
     {
       "cases": [
         [
+          "Các bảo đảm tại Budapest",
+          5,
+          [
+            15,
+            16
+          ]
+        ],
+        [
+          "Hai cơ quan, hai kết quả bỏ phiếu",
+          6,
+          [
+            17,
+            18,
+            19
+          ]
+        ],
+        [
           "Oslo và Ottawa",
           8,
           [
@@ -281,17 +312,37 @@ window.QDATA[10] = {
           ]
         ],
         [
+          "G20 tại London",
+          10,
+          [
+            20
+          ]
+        ],
+        [
+          "Từ Bắc Kinh đến Paris",
+          11,
+          [
+            21,
+            22,
+            23,
+            2,
+            24
+          ]
+        ],
+        [
           "Cải cách IMF",
           14,
           [
-            10
+            10,
+            25
           ]
         ],
         [
           "Phúc thẩm WTO",
           15,
           [
-            11
+            11,
+            26
           ]
         ],
         [
@@ -299,7 +350,9 @@ window.QDATA[10] = {
           16,
           [
             3,
-            12
+            12,
+            27,
+            28
           ]
         ],
         [
@@ -317,6 +370,13 @@ window.QDATA[10] = {
             1,
             2
           ]
+        ],
+        [
+          "Việt Nam và BRICS",
+          20,
+          [
+            29
+          ]
         ]
       ]
     },
@@ -327,7 +387,11 @@ window.QDATA[10] = {
       "p": "Quan hệ nước lớn vừa tạo áp lực “chọn bên” và rủi ro bị kẹt giữa các cực, vừa mở ra không gian để các nước vừa và nhỏ tăng cường liên kết khu vực, đa dạng hóa quan hệ và củng cố <b>tự chủ chiến lược</b>."
     },
     {
-      "widget": "vietnam"
+      "widget": "vietnam",
+      "sources": [
+        "vn25",
+        "Q.10.14"
+      ]
     },
     {
       "h3": "Vận dụng vào Việt Nam"
@@ -496,6 +560,66 @@ window.QDATA[10] = {
       [
         "ASEAN · Thỏa thuận về chuỗi cung ứng trong IPEF",
         "https://asean.org/wp-content/uploads/2025/10/AIR2025_rev17-Okt.pdf#page=216"
+      ],
+      [
+        "Liên Hợp Quốc · Giác thư Budapest ngày 5/12/1994, các điểm 1–6",
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%203007/Part/volume-3007-I-52241.pdf"
+      ],
+      [
+        "NATO · Hiệp ước Bắc Đại Tây Dương, Điều 5 (1949)",
+        "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+      ],
+      [
+        "Hội đồng Bảo an · Biên bản phiên 8979 về Ukraine, 25/2/2022, trang 6",
+        "https://digitallibrary.un.org/record/3963720/files/S_PV.8979-EN.pdf#page=6"
+      ],
+      [
+        "Liên Hợp Quốc · Phiếu của từng nước tại Đại hội đồng ngày 2/3/2022",
+        "https://digitallibrary.un.org/record/3959039?ln=en"
+      ],
+      [
+        "Đại hội đồng · Nghị quyết ES-11/1 ngày 2/3/2022",
+        "https://www.un.org/pga/76/2022/03/02/press-briefing-by-spokesperson-2-march-2022/"
+      ],
+      [
+        "G20 · Tuyên bố của lãnh đạo tại London, 2/4/2009",
+        "https://www.imf.org/external/np/sec/pr/2009/pdf/g20_040209.pdf#page=1"
+      ],
+      [
+        "Mỹ và Trung Quốc · Tuyên bố chung về biến đổi khí hậu tại Bắc Kinh ngày 12/11/2014",
+        "https://obamawhitehouse.archives.gov/the-press-office/2014/11/11/us-china-joint-announcement-climate-change"
+      ],
+      [
+        "Bộ Ngoại giao Trung Quốc · Tuyên bố chung về khí hậu và tiến trình Paris",
+        "https://www.mfa.gov.cn/mfa_eng/zy/gb/202405/t20240531_11367321.html"
+      ],
+      [
+        "UNFCCC · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris ngày 3/9/2016",
+        "https://unfccc.int/news/china-and-us-bring-early-paris-entry-into-force-big-step-closer"
+      ],
+      [
+        "Liên Hợp Quốc · Thông báo về việc Mỹ rút khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026",
+        "https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf"
+      ],
+      [
+        "IMF · Thời điểm và kết quả cải cách hạn ngạch, 27/1/2016",
+        "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr1625a"
+      ],
+      [
+        "WTO · Báo cáo thường niên 2020, mục Cơ quan Phúc thẩm",
+        "https://www.wto.org/english/res_e/booksp_e/anrep_e/anrep20_chap6_e.pdf#page=9"
+      ],
+      [
+        "AIIB · Chi phí và kế hoạch tài chính dự án Indonesia, mục C",
+        "https://www.aiib.org/en/projects/approved/2016/_download/indonesia/document/approved_project_document_national_slum_upgrading.pdf#page=8"
+      ],
+      [
+        "AIIB · Hồ sơ dự án nâng cấp các khu dân cư nghèo đô thị ở Indonesia",
+        "https://www.aiib.org/en/projects/details/2016/approved/Indonesia-National-Slum-Upgrading.html"
+      ],
+      [
+        "BRICS · Việt Nam trở thành nước đối tác, 13/6/2025",
+        "https://brics.br/en/news/vietnam-joins-brics-as-a-partner-country"
       ]
     ]
   }

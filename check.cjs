@@ -118,7 +118,34 @@ assert.equal(TRIANGLE.length,10);
 for(const [i,date,title,body,keys] of TRIANGLE){assert(QH.periods[i]&&date&&title&&body);verifyCitations(keys)}
 assert.deepEqual(Array.from(QDATA[9].coopScale,r=>r[0]),["Liên minh","Liên kết","Đối tác có thể chế","Hợp tác theo vấn đề","Đối thoại"]);
 assert(!/Bộ tứ|Điều 9/i.test(QDATA[9].coopScale[0].slice(1,4).join(" ")));
-assert(QDATA[9].coopScale[1][2].includes("Quad")&&QDATA[9].coopScale[2][2].includes("Điều 9"));
+const levels=QDATA[9].coopScale;
+assert(levels[1][2].includes("Nga – Trung Quốc") && levels[1][2].includes("Quad"));
+assert(levels[1][3].includes("Điều 9") && levels[1][4].includes("rusLink"));
+assert(levels[2][2].includes("Ấn Độ") && !levels[2].join(" ").includes("Nga"));
+assert(levels[3][2].includes("Busan") && levels[3][2].includes("New START"));
+assert(levels[4][2].includes("2026"));
+for(const {n} of QLIST){
+ const q=QDATA[n];
+ q.blocks.filter(b=>b.sources).forEach(b=>verifyCitations(b.sources));
+ for(const pool of [CARDS, QUIZ]){
+   const exercises=pool.filter(x=>x.n===n && x.sources);
+   assert(exercises.length);
+   exercises.forEach(x=>verifyCitations(x.sources));
+ }
+}
+QDATA[6].caseSix.stages.forEach(s=>verifyCitations(s[3]));
+for(const c of [CHINA,USA])assert.equal(c.caseRefs.length,c.cases.length);
+const pairById=id=>PAIRS.find(p=>p.id===id);
+assert.equal(QDATA[6].caseUsRu.length,pairById("us-ru").timeline.length);
+for(const [id,phase,date,ref] of [
+ ["us-ru",0,"5/12/1994","bud"],["us-ru",2,"5/3/2014","bud2"],
+ ["us-cn",2,"12/11/2014","cl14"],["us-cn",2,"3/9/2016","cl16"],
+ ["us-cn",2,"30/10/2025","busUS"],["cn-ru",2,"8/2024","rusLink"]
+]) assert(pairById(id).timeline[phase].some(r=>r[0]===date&&r[2].includes(ref)),id+" "+date);
+assert([6,10].every(n=>READINGS[n].join(" ").includes("Giác thư Budapest")));
+assert([9,10].every(n=>READINGS[n].join(" ").includes("đồng quản trị")));
+assert(QDATA[9].tldr.includes("thuộc mức liên kết") && pairById("cn-ru").sum[2].includes("thuộc mức liên kết"));
+assert(CHINA.cases.some(c=>c.answer.includes("thuộc mức liên kết")));
 QDATA[9].coopScale.forEach(r=>verifyCitations(r[4]));
 QDATA[8].ladder.forEach(r=>verifyCitations(r.refs));
 for(const p of PAIRS){

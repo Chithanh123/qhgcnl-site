@@ -57,60 +57,165 @@ window.MAPPOWERS = {
     "color": "#8dffc4",
     "cap": "Washington, D.C.",
     "tier": "Siêu cường có ảnh hưởng toàn cầu",
-    "q": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "q": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "short": "Mỹ chi khoảng 954 tỷ USD cho quân sự năm 2025, tương đương 33% tổng chi toàn cầu. Liên minh giúp chuyển nguồn lực thành ảnh hưởng. Khó khăn trong việc duy trì một chính quyền ổn định ở Afghanistan cho thấy giới hạn của ảnh hưởng ấy.",
     "metric": "GDP danh nghĩa năm 2025 đạt 30,77 nghìn tỷ USD. USD chiếm 56,77% dự trữ ngoại hối toàn cầu quý IV/2025.",
-    "refs": ["U.gdp", "U.dollar", "sip", "U.nato", "D.alliance.1", "U.afg"]
+    "refs": [
+      "U.gdp",
+      "U.dollar",
+      "sip",
+      "U.nato",
+      "D.alliance.1",
+      "U.afg"
+    ]
   },
   "2": {
     "name": "Trung Quốc",
     "color": "#ffcf6b",
     "cap": "Bắc Kinh",
     "tier": "Cường quốc có ảnh hưởng toàn cầu",
-    "q": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "q": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "short": "Trung Quốc là một trong năm thành viên thường trực Hội đồng Bảo an. Từ gia nhập WTO năm 2001 đến cùng các nước sáng lập AIIB, Trung Quốc vừa thực hiện quy tắc chung vừa góp phần xây dựng thể chế.",
     "metric": "GDP danh nghĩa năm 2025 đạt 19,5 nghìn tỷ USD. Nhân dân tệ chiếm 1,95% dự trữ ngoại hối toàn cầu quý IV/2025.",
-    "refs": ["C.1", "U.dollar", "U.un", "C.0", "C.2", "Q.10.12"]
+    "refs": [
+      "C.1",
+      "U.dollar",
+      "U.un",
+      "C.0",
+      "C.2",
+      "Q.10.12"
+    ]
   },
   "3": {
     "name": "Liên bang Nga",
     "color": "#5fd7ff",
     "cap": "Moskva",
     "tier": "Cường quốc có ảnh hưởng về an ninh",
-    "q": [1, 2, 4, 5, 6, 7, 8, 9, 10],
+    "q": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "short": "Quyền phủ quyết tại Hội đồng Bảo an cho phép Nga ngăn thông qua một dự thảo về vấn đề thực chất, như ngày 25/2/2022. Quyền này không áp dụng tại Đại hội đồng. Trong kinh tế, khả năng tìm nguồn thay thế của EU làm thay đổi ảnh hưởng của Nga.",
     "metric": "Nga chi khoảng 190 tỷ USD cho quân sự năm 2025. Tỷ trọng của Nga trong lượng khí đốt EU nhập khẩu giảm từ 45% năm 2021 xuống 12% năm 2025.",
-    "refs": ["sip", "F.ru-eu", "U.un", "U.ukr", "U.gar"]
+    "refs": [
+      "sip",
+      "F.ru-eu",
+      "U.un",
+      "U.ukr",
+      "U.gar"
+    ]
   },
   "4": {
     "name": "Nhật Bản",
     "color": "#c77dff",
     "cap": "Tokyo",
     "tier": "Cường quốc kinh tế và công nghệ",
-    "q": [1, 2, 3, 4, 5, 6, 8, 9, 10],
+    "q": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
     "short": "Nhật Bản kết hợp đầu tư, vốn vay phát triển và hợp tác khu vực với cam kết an ninh trong liên minh Mỹ – Nhật. Hợp tác kinh tế với Trung Quốc vẫn tiếp diễn khi hai nước có bất đồng trên biển.",
     "metric": "Năm 2025, GDP danh nghĩa đạt khoảng 4,44 nghìn tỷ USD. Chi tiêu quân sự ước đạt 62,2 tỷ USD.",
-    "refs": ["U.gdp", "sip", "F.jp-in", "D.alliance.1", "Q.4.3", "F.cn-jp", "Q.8.3", "Q.8.4"]
+    "refs": [
+      "U.gdp",
+      "sip",
+      "F.jp-in",
+      "D.alliance.1",
+      "Q.4.3",
+      "F.cn-jp",
+      "Q.8.3",
+      "Q.8.4"
+    ]
   },
   "5": {
     "name": "Ấn Độ",
     "color": "#45ff9a",
     "cap": "New Delhi",
     "tier": "Cường quốc đang lên",
-    "q": [1, 2, 3, 4, 5, 6, 8, 9, 10],
+    "q": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
     "short": "Ấn Độ duy trì tự chủ chiến lược. Nước này hợp tác với Mỹ và Nhật Bản trong Quad, cùng Nga và Trung Quốc tham gia BRICS và SCO. Trao đổi với Trung Quốc vẫn lớn dù hai nước chưa giải quyết xong tranh chấp biên giới.",
     "metric": "Năm 2025, Ấn Độ chi khoảng 92,1 tỷ USD cho quân sự. Trong tài khóa 2024–2025, nước này nhập 113,46 tỷ USD hàng hóa từ Trung Quốc.",
-    "refs": ["sip", "F.cn-in", "D.alliance.3", "bric", "sco", "gal"]
+    "refs": [
+      "sip",
+      "F.cn-in",
+      "D.alliance.3",
+      "bric",
+      "sco",
+      "gal"
+    ]
   },
   "6": {
     "name": "Liên minh châu Âu",
     "color": "#4d9dff",
     "cap": "Brussels, nơi đặt nhiều cơ quan của EU",
     "tier": "Chủ thể lớn về kinh tế và thể chế",
-    "q": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "q": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "short": "Quy mô thị trường chung giúp EU có sức thương lượng về thương mại và tiêu chuẩn. Trong an ninh, cần phân biệt EU với các nước thành viên tham gia NATO. Nghĩa vụ theo Điều 5 thuộc về các bên ký Hiệp ước Bắc Đại Tây Dương.",
     "metric": "EU có khoảng 450,4 triệu dân ngày 1/1/2025. Đồng euro chiếm 20,25% dự trữ ngoại hối toàn cầu quý IV/2025.",
-    "refs": ["euchange", "U.dollar", "euTrade", "D.alliance.0", "U.nato"]
+    "refs": [
+      "euchange",
+      "U.dollar",
+      "euTrade",
+      "D.alliance.0",
+      "U.nato"
+    ]
   }
 };
 
@@ -120,13 +225,34 @@ window.MAPHOTSPOTS = [
     "name": "Ukraine",
     "lon": 31.2,
     "lat": 49,
-    "q": [4, 6, 7, 8, 9, 10],
+    "q": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "img": "ukraine-2022-tank.jpg",
-    "desc": "Năm 2014, sau khi Nga tuyên bố sáp nhập Crimea, Đại hội đồng Liên Hợp Quốc thông qua Nghị quyết 68/262, khẳng định toàn vẹn lãnh thổ của Ukraine và kêu gọi không công nhận việc thay đổi quy chế của Crimea và Sevastopol. Xung đột Nga – Ukraine leo thang tháng 2/2022. Ngày 25/2, dự thảo về Ukraine có 11 phiếu thuận tại Hội đồng Bảo an nhưng bị Nga phủ quyết. Ngày 2/3, Đại hội đồng thông qua Nghị quyết ES-11/1 với 141 phiếu thuận. Việt Nam kêu gọi đối thoại và giải quyết bất đồng bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế và Hiến chương Liên Hợp Quốc.",
-    "refs": ["D.ukraine.0", "D.vnUkraine.0", "U.ukr", "U.gar", "U.un"],
+    "desc": "Ngày 5/12/1994, Ukraine, Nga, Mỹ và Anh ký Giác thư Budapest về các bảo đảm an ninh gắn với việc Ukraine gia nhập Hiệp ước Không phổ biến vũ khí hạt nhân với tư cách quốc gia không có vũ khí hạt nhân. Nga, Mỹ và Anh tái khẳng định tôn trọng độc lập, chủ quyền và biên giới hiện có của Ukraine. Điểm 6 quy định tham vấn khi xuất hiện tình huống đặt ra vấn đề về các cam kết. Giác thư không đặt ra nghĩa vụ phòng thủ tập thể như Điều 5 Hiệp ước Bắc Đại Tây Dương. Năm 2014, sau khi Nga tuyên bố sáp nhập Crimea, Đại hội đồng Liên Hợp Quốc thông qua Nghị quyết 68/262, khẳng định toàn vẹn lãnh thổ của Ukraine và kêu gọi không công nhận việc thay đổi quy chế của Crimea và Sevastopol. Xung đột Nga – Ukraine leo thang tháng 2/2022. Ngày 25/2, dự thảo về Ukraine có 11 phiếu thuận tại Hội đồng Bảo an nhưng bị Nga phủ quyết. Ngày 2/3, Đại hội đồng thông qua Nghị quyết ES-11/1 với 141 phiếu thuận. Việt Nam kêu gọi đối thoại và giải quyết bất đồng bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế và Hiến chương Liên Hợp Quốc.",
+    "refs": [
+      "D.ukraine.0",
+      "D.vnUkraine.0",
+      "U.ukr",
+      "U.gar",
+      "U.un",
+      "bud",
+      "D.alliance.0"
+    ],
     "pairs": [
-      ["us-ru", 2],
-      ["ru-eu", 2]
+      [
+        "us-ru",
+        2
+      ],
+      [
+        "ru-eu",
+        2
+      ]
     ]
   },
   {
@@ -134,12 +260,27 @@ window.MAPHOTSPOTS = [
     "name": "Gruzia (Nam Ossetia)",
     "lon": 43.9,
     "lat": 42.2,
-    "q": [4, 6, 8, 9],
+    "q": [
+      4,
+      6,
+      8,
+      9
+    ],
     "desc": "Xung đột Nga – Gruzia tháng 8/2008 liên quan đến Nam Ossetia và Abkhazia làm quan hệ Nga với phương Tây thêm căng thẳng. Hoạt động chính thức của Hội đồng NATO – Nga bị gián đoạn. Cùng với khủng hoảng tài chính, đây là một căn cứ để chọn 2008 làm mốc chuyển tiếp.",
-    "refs": ["Q.4.1", "rnat", "fin08"],
+    "refs": [
+      "Q.4.1",
+      "rnat",
+      "fin08"
+    ],
     "pairs": [
-      ["us-ru", 1],
-      ["ru-eu", 1]
+      [
+        "us-ru",
+        1
+      ],
+      [
+        "ru-eu",
+        1
+      ]
     ]
   },
   {
@@ -147,11 +288,24 @@ window.MAPHOTSPOTS = [
     "name": "Kosovo (Balkan)",
     "lon": 20.9,
     "lat": 42.6,
-    "q": [4, 6, 8, 9, 10],
+    "q": [
+      4,
+      6,
+      8,
+      9,
+      10
+    ],
     "desc": "Từ ngày 24/3 đến 10/6/1999, NATO tiến hành chiến dịch không kích kéo dài 78 ngày tại Nam Tư. Nga phản đối và tạm ngừng một số hoạt động với NATO. Sau Nghị quyết 1244 của Hội đồng Bảo an, Nga vẫn tham gia lực lượng quốc tế KFOR tại Kosovo. Bất đồng về sử dụng vũ lực và phối hợp sau xung đột diễn ra trong cùng một năm.",
-    "refs": ["koso", "rnat", "tri1"],
+    "refs": [
+      "koso",
+      "rnat",
+      "tri1"
+    ],
     "pairs": [
-      ["us-ru", 0]
+      [
+        "us-ru",
+        0
+      ]
     ]
   },
   {
@@ -159,12 +313,26 @@ window.MAPHOTSPOTS = [
     "name": "Trung Đông",
     "lon": 43.5,
     "lat": 33.2,
-    "q": [1, 6, 8, 10],
+    "q": [
+      1,
+      6,
+      8,
+      10
+    ],
     "img": "",
     "desc": "Hội đồng Bảo an có nhiều bất đồng về vấn đề Iraq năm 2003. Ngày 8/12/2023, dự thảo yêu cầu ngừng bắn nhân đạo ngay lập tức tại Gaza nhận 13 phiếu thuận, 1 phiếu trắng và 1 phiếu chống của Mỹ. Do Mỹ là thành viên thường trực, dự thảo không được thông qua. Có thể đối chiếu với lá phiếu của Nga về Ukraine năm 2022.",
-    "refs": ["iraq", "aos", "gaza13", "U.un", "U.ukr"],
+    "refs": [
+      "iraq",
+      "aos",
+      "gaza13",
+      "U.un",
+      "U.ukr"
+    ],
     "pairs": [
-      ["us-ru", 2]
+      [
+        "us-ru",
+        2
+      ]
     ]
   },
   {
@@ -172,12 +340,26 @@ window.MAPHOTSPOTS = [
     "name": "Eo biển Hormuz",
     "lon": 56.5,
     "lat": 26.6,
-    "q": [5, 6, 7, 10],
+    "q": [
+      5,
+      6,
+      7,
+      10
+    ],
     "desc": "Theo Cơ quan Thông tin Năng lượng Mỹ, khoảng 20 triệu thùng dầu mỗi ngày đi qua eo biển Hormuz năm 2024, tương đương khoảng một phần năm tiêu thụ chất lỏng dầu mỏ toàn cầu. Gián đoạn vận chuyển có thể khiến nhiều nước nhập khẩu chịu tác động cùng lúc. Mức độ tổn thương tùy vào dự trữ, nguồn thay thế và chi phí chuyển đổi.",
-    "refs": ["hormuz", "Q.5.1"],
+    "refs": [
+      "hormuz",
+      "Q.5.1"
+    ],
     "pairs": [
-      ["ru-in", 2],
-      ["ru-jp", 2]
+      [
+        "ru-in",
+        2
+      ],
+      [
+        "ru-jp",
+        2
+      ]
     ]
   },
   {
@@ -185,12 +367,27 @@ window.MAPHOTSPOTS = [
     "name": "Bán đảo Triều Tiên",
     "lon": 127.2,
     "lat": 39,
-    "q": [6, 8, 9, 10],
+    "q": [
+      6,
+      8,
+      9,
+      10
+    ],
     "desc": "Trong tiến trình đàm phán sáu bên giai đoạn 2003–2008, Trung Quốc, Mỹ, Nga, Nhật Bản và hai miền Triều Tiên cùng thông qua Tuyên bố chung ngày 19/9/2005 tại Bắc Kinh. Năm 2006, Hội đồng Bảo an thông qua Nghị quyết 1718 theo Điều 41 Hiến chương Liên Hợp Quốc. Đối thoại và biện pháp hạn chế có thể được sử dụng trong cùng một tiến trình.",
-    "refs": ["sgkor", "Q.10.4", "Q.10.5"],
+    "refs": [
+      "sgkor",
+      "Q.10.4",
+      "Q.10.5"
+    ],
     "pairs": [
-      ["us-cn", 1],
-      ["cn-jp", 1]
+      [
+        "us-cn",
+        1
+      ],
+      [
+        "cn-jp",
+        1
+      ]
     ]
   },
   {
@@ -198,12 +395,28 @@ window.MAPHOTSPOTS = [
     "name": "Eo biển Đài Loan",
     "lon": 119.5,
     "lat": 24,
-    "q": [3, 4, 6, 8, 9],
+    "q": [
+      3,
+      4,
+      6,
+      8,
+      9
+    ],
     "desc": "Bắc Kinh đặt mục tiêu thống nhất, còn Đài Loan duy trì chính quyền tự quản. Washington giữ quan hệ không chính thức với Đài Bắc. Khủng hoảng 1995–1996 cho thấy một động thái mà bên này coi là răn đe có thể làm bên kia lo ngại và phản ứng mạnh hơn.",
-    "refs": ["tw", "tw2", "tw3"],
+    "refs": [
+      "tw",
+      "tw2",
+      "tw3"
+    ],
     "pairs": [
-      ["us-cn", 0],
-      ["us-cn", 2]
+      [
+        "us-cn",
+        0
+      ],
+      [
+        "us-cn",
+        2
+      ]
     ]
   },
   {
@@ -211,13 +424,30 @@ window.MAPHOTSPOTS = [
     "name": "Biển Đông",
     "lon": 114,
     "lat": 12,
-    "q": [3, 5, 6, 8, 10],
+    "q": [
+      3,
+      5,
+      6,
+      8,
+      10
+    ],
     "img": "great-wall-of-sand.jpg",
     "desc": "Ngày 12/7/2016, hội đồng trọng tài trong vụ Philippines kiện Trung Quốc bác cơ sở pháp lý cho yêu sách về quyền lịch sử đối với tài nguyên trong đường chín đoạn ở phần vượt quá giới hạn của UNCLOS. Hội đồng không xác định chủ quyền đối với các đảo hay phân định biển. Trung Quốc bác bỏ phán quyết. Việt Nam chủ trương giải quyết tranh chấp bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế, trong đó có UNCLOS 1982, đồng thời tiếp tục hợp tác kinh tế trong RCEP.",
-    "refs": ["C.18", "C.19", "C.20", "C.17"],
+    "refs": [
+      "C.18",
+      "C.19",
+      "C.20",
+      "C.17"
+    ],
     "pairs": [
-      ["us-cn", 2],
-      ["cn-jp", 2]
+      [
+        "us-cn",
+        2
+      ],
+      [
+        "cn-jp",
+        2
+      ]
     ]
   },
   {
@@ -225,12 +455,27 @@ window.MAPHOTSPOTS = [
     "name": "Thung lũng Galwan",
     "lon": 78.2,
     "lat": 34.8,
-    "q": [6, 8, 9, 10],
+    "q": [
+      6,
+      8,
+      9,
+      10
+    ],
     "desc": "Đụng độ tháng 6/2020 gây thương vong và làm suy giảm lòng tin giữa Ấn Độ và Trung Quốc. Hai bên vẫn đối thoại và đạt thỏa thuận về tuần tra tại một số khu vực ngày 21/10/2024. Kiểm soát căng thẳng mới là một bước trong quá trình giải quyết tranh chấp biên giới.",
-    "refs": ["C.16", "gat", "gal"],
+    "refs": [
+      "C.16",
+      "gat",
+      "gal"
+    ],
     "pairs": [
-      ["cn-in", 2],
-      ["cn-in", 0]
+      [
+        "cn-in",
+        2
+      ],
+      [
+        "cn-in",
+        0
+      ]
     ]
   },
   {
@@ -238,12 +483,25 @@ window.MAPHOTSPOTS = [
     "name": "Đông nam đảo Okinawa",
     "lon": 129.2,
     "lat": 25.1,
-    "q": [6, 8, 9],
+    "q": [
+      6,
+      8,
+      9
+    ],
     "desc": "Ngày 6/12/2025, một sự việc trên vùng biển phía đông nam đảo Okinawa dẫn tới các thông báo khác nhau từ Nhật Bản và Trung Quốc. Nhật Bản nêu lo ngại về an toàn, còn Trung Quốc phản đối cách giải thích của Nhật Bản. Đối chiếu hai thông báo giúp phân biệt sự kiện với lập trường của từng bên và lý giải nhu cầu duy trì liên lạc khi có sự cố.",
-    "refs": ["Q.8.3", "Q.8.4"],
+    "refs": [
+      "Q.8.3",
+      "Q.8.4"
+    ],
     "pairs": [
-      ["cn-jp", 2],
-      ["us-jp", 2]
+      [
+        "cn-jp",
+        2
+      ],
+      [
+        "us-jp",
+        2
+      ]
     ]
   }
 ];
@@ -254,11 +512,38 @@ window.PAIRS = [
     "a": 1,
     "b": 2,
     "name": "Mỹ – Trung Quốc",
-    "score": [0, 1, -1],
-    "sum": ["Hội nhập kinh tế và bất đồng an ninh cùng gia tăng.", "Hội nhập tạo lợi ích chung, đồng thời làm rõ chênh lệch thương mại.", "Cạnh tranh về công nghệ và quyền đặt quy tắc chi phối quan hệ, nhưng hai bên vẫn cần phối hợp trong một số lĩnh vực."],
-    "coop": ["Thỏa thuận về mở cửa thị trường tạo đà cho thương mại và tiến trình gia nhập WTO.", "Hai nước cùng các bên liên quan thảo luận về vấn đề hạt nhân trên bán đảo Triều Tiên.", "Thỏa thuận thương mại giai đoạn một, đối thoại cấp cao và hợp tác khí hậu giúp khoanh vùng bất đồng."],
-    "conf": ["Vấn đề Đài Loan tác động trực tiếp đến lòng tin giữa hai nước.", "Mỹ nhập siêu hàng hóa từ Trung Quốc tăng mạnh so với năm 2000.", "Thuế nhập khẩu làm tăng chi phí giao dịch. Kiểm soát xuất khẩu bán dẫn hạn chế khả năng tiếp cận công nghệ."],
-    "q": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "score": [
+      0,
+      1,
+      -1
+    ],
+    "sum": [
+      "Hội nhập kinh tế và bất đồng an ninh cùng gia tăng.",
+      "Hội nhập tạo lợi ích chung, đồng thời làm rõ chênh lệch thương mại.",
+      "Cạnh tranh về công nghệ và quyền đặt quy tắc chi phối quan hệ, nhưng hai bên vẫn cần phối hợp trong một số lĩnh vực."
+    ],
+    "coop": [
+      "Thỏa thuận về mở cửa thị trường tạo đà cho thương mại và tiến trình gia nhập WTO.",
+      "Hai nước cùng các bên liên quan thảo luận về vấn đề hạt nhân trên bán đảo Triều Tiên.",
+      "Hai bên phối hợp về khí hậu từ tuyên bố năm 2014 đến việc cùng nộp văn kiện tham gia Thỏa thuận Paris năm 2016. Trong thương mại, các thỏa thuận năm 2020 và 2025 chỉ giải quyết một phần bất đồng."
+    ],
+    "conf": [
+      "Vấn đề Đài Loan tác động trực tiếp đến lòng tin giữa hai nước.",
+      "Mỹ nhập siêu hàng hóa từ Trung Quốc tăng mạnh so với năm 2000.",
+      "Thuế nhập khẩu làm tăng chi phí giao dịch. Kiểm soát xuất khẩu bán dẫn hạn chế khả năng tiếp cận công nghệ."
+    ],
+    "q": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
@@ -312,6 +597,31 @@ window.PAIRS = [
           ]
         ],
         [
+          "12/11/2014",
+          "Ngày 12/11/2014 tại Bắc Kinh, Mỹ và Trung Quốc công bố Tuyên bố chung về biến đổi khí hậu. Mỹ đặt mục tiêu giảm phát thải khí nhà kính toàn nền kinh tế từ 26% đến 28% vào năm 2025 so với 2005. Trung Quốc đặt mục tiêu đạt đỉnh phát thải CO₂ vào khoảng năm 2030, phấn đấu sớm hơn, và đưa tỷ trọng năng lượng phi hóa thạch trong tiêu thụ năng lượng sơ cấp lên khoảng 20% vào năm 2030. Đây là các mục tiêu công bố khi đó. Bằng cách cùng nêu phần việc của mình, hai bên giúp các nước khác dự liệu mức đóng góp của hai nền kinh tế lớn, giảm tâm lý chờ nhau hành động và tạo thuận lợi cho đàm phán tại Paris năm 2015. Đó là một biểu hiện của vai trò đồng quản trị vấn đề toàn cầu.",
+          [
+            "cl14",
+            "clcn"
+          ]
+        ],
+        [
+          "12/12/2015",
+          "Các bên thông qua Thỏa thuận Paris tại COP21. Những trao đổi trước đó giữa Mỹ và Trung Quốc góp phần tạo đồng thuận, còn quyết định thuộc về các bên tham gia đàm phán đa phương.",
+          [
+            "clcn",
+            "Q.10.2",
+            "cl16"
+          ]
+        ],
+        [
+          "3/9/2016",
+          "Ngày 3/9/2016, hai nước cùng nộp văn kiện tham gia Thỏa thuận Paris. Đây là bước cụ thể để thỏa thuận sớm đạt ngưỡng có hiệu lực, với ít nhất 55 bên chiếm ít nhất 55% tổng phát thải khí nhà kính toàn cầu.",
+          [
+            "cl16",
+            "Q.10.2"
+          ]
+        ],
+        [
           "2/4/2018",
           "Trung Quốc áp thêm thuế với 128 dòng hàng để đáp lại biện pháp của Mỹ về thép và nhôm theo Điều 232.",
           [
@@ -331,9 +641,10 @@ window.PAIRS = [
         ],
         [
           "15/1/2020",
-          "Hai bên ký thỏa thuận thương mại giai đoạn một, tạo khuôn khổ xử lý một số tranh chấp.",
+          "Trong thỏa thuận giai đoạn một ký ngày 15/1/2020, Trung Quốc cam kết mua thêm ít nhất 200 tỷ USD hàng hóa và dịch vụ Mỹ thuộc danh mục trong hai năm 2020–2021 so với mức cơ sở năm 2017. Con số này là mức cam kết, cần phân biệt với giá trị mua thực tế.",
           [
-            "Q.6.4"
+            "Q.6.4",
+            "phase1"
           ]
         ],
         [
@@ -353,9 +664,19 @@ window.PAIRS = [
         ],
         [
           "30/10/2025",
-          "Cuộc gặp tại Busan tiếp tục kênh đàm phán cấp cao về thương mại và các biện pháp hạn chế.",
+          "Sau tham vấn tại Kuala Lumpur và cuộc gặp cấp cao ở Busan, Mỹ công bố giảm 10 điểm phần trăm đối với phần thuế bổ sung liên quan đến fentanyl từ ngày 10/11/2025. Việc giảm này chỉ áp dụng cho một thành phần của tổng thuế suất.",
           [
-            "Q.8.7"
+            "Q.8.7",
+            "busUS",
+            "busCN"
+          ]
+        ],
+        [
+          "27/1/2026",
+          "Việc Mỹ rút khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026. Sự thay đổi này cho thấy giới hạn của phối hợp quốc tế khi ưu tiên trong nước thay đổi.",
+          [
+            "withdraw",
+            "cl16"
           ]
         ],
         [
@@ -374,11 +695,35 @@ window.PAIRS = [
     "a": 2,
     "b": 3,
     "name": "Trung Quốc – Nga",
-    "score": [1, 2, 2],
-    "sum": ["Hai bên ưu tiên ổn định biên giới sau khi Liên Xô tan rã.", "Quan hệ được củng cố qua cả điều ước song phương và tổ chức khu vực.", "Thương mại và phối hợp đa phương mở rộng, trong khi hai nước vẫn giữ quyền tự quyết."],
-    "coop": ["Cơ chế tiếp xúc thường kỳ góp phần xây dựng lòng tin.", "Hai bên có thêm cơ chế để trao đổi khi xuất hiện nguy cơ an ninh.", "Năng lượng, thị trường tiêu thụ và BRICS tạo thêm động lực hợp tác."],
-    "conf": ["Phạm vi hợp tác ban đầu còn hẹp, tập trung vào khu vực biên giới.", "Nghĩa vụ tham vấn khác với nghĩa vụ phòng thủ tập thể.", "Khả năng tìm khách hàng và nhà cung cấp thay thế khác nhau khiến chi phí điều chỉnh không cân xứng."],
-    "q": [2, 3, 5, 6, 8, 9, 10],
+    "score": [
+      1,
+      2,
+      2
+    ],
+    "sum": [
+      "Hai bên ưu tiên ổn định biên giới sau khi Liên Xô tan rã.",
+      "Quan hệ được củng cố qua cả điều ước song phương và tổ chức khu vực.",
+      "Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung. Hai bên mở rộng hợp tác về thương mại, năng lượng và các vấn đề đa phương."
+    ],
+    "coop": [
+      "Cơ chế tiếp xúc thường kỳ góp phần xây dựng lòng tin.",
+      "Hai bên có thêm cơ chế để trao đổi khi xuất hiện nguy cơ an ninh.",
+      "Năng lượng, thị trường tiêu thụ và BRICS tạo thêm động lực hợp tác."
+    ],
+    "conf": [
+      "Phạm vi hợp tác ban đầu còn hẹp, tập trung vào khu vực biên giới.",
+      "Nghĩa vụ tham vấn khác với nghĩa vụ phòng thủ tập thể.",
+      "Khả năng tìm khách hàng và nhà cung cấp thay thế khác nhau khiến chi phí điều chỉnh không cân xứng."
+    ],
+    "q": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
@@ -387,6 +732,13 @@ window.PAIRS = [
           [
             "c_ru",
             "sco"
+          ]
+        ],
+        [
+          "23/4/1997",
+          "Ngày 23/4/1997, Nga và Trung Quốc thông qua tuyên bố chung về một thế giới đa cực và việc thiết lập trật tự quốc tế mới. Đây là sự phối hợp về quan niệm trật tự thế giới từ trước cuộc khủng hoảng Kosovo năm 1999.",
+          [
+            "multi97"
           ]
         ]
       ],
@@ -400,9 +752,10 @@ window.PAIRS = [
         ],
         [
           "16/7/2001",
-          "Hai nước ký Hiệp ước láng giềng hữu nghị và hợp tác. Điều 9 quy định liên hệ và tham vấn khi xảy ra những tình huống đe dọa an ninh nêu trong hiệp ước.",
+          "Hai nước ký Hiệp ước láng giềng hữu nghị và hợp tác. Điều 9 quy định liên hệ và tham vấn khi xảy ra những tình huống đe dọa an ninh nêu trong hiệp ước. Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung.",
           [
-            "D.alliance.2"
+            "D.alliance.2",
+            "rusLink"
           ]
         ]
       ],
@@ -418,6 +771,15 @@ window.PAIRS = [
           "16/5/2024",
           "Tại Bắc Kinh, Chủ tịch Tập Cận Bình và Tổng thống Vladimir Putin ký tuyên bố chung về làm sâu sắc hơn quan hệ đối tác phối hợp chiến lược toàn diện trong thời đại mới.",
           [
+            "rucn"
+          ]
+        ],
+        [
+          "8/2024",
+          "Thông cáo chung của hai chính phủ tái khẳng định nguyên tắc không liên minh, không đối đầu và không nhằm vào bên thứ ba. Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung.",
+          [
+            "rusLink",
+            "D.alliance.2",
             "rucn"
           ]
         ],
@@ -444,11 +806,34 @@ window.PAIRS = [
     "a": 2,
     "b": 6,
     "name": "Trung Quốc – EU",
-    "score": [1, 2, 0],
-    "sum": ["Thương mại có thêm kênh đối thoại chính trị trực tiếp.", "Quan hệ kinh tế được đặt trong khuôn khổ đối tác rộng hơn.", "EU tiếp tục giao thương trong khi tìm cách giảm rủi ro ở những ngành có nguồn cung tập trung."],
-    "coop": ["Hai bên tìm lợi ích chung trong khoa học và công nghệ.", "Đối thoại thường kỳ tạo điều kiện thương lượng về quy tắc.", "Ứng phó biến đổi khí hậu và bảo tồn đa dạng sinh học là những lợi ích chung."],
-    "conf": ["Đối thoại về quyền con người cho thấy khác biệt về giá trị vẫn tồn tại.", "EU nhập từ Trung Quốc nhiều hơn xuất sang thị trường này. Lợi ích về tiếp cận thị trường khác nhau.", "Mức độ tập trung nguồn cung đầu vào và nhập siêu lớn khiến EU quan tâm tới đa dạng hóa."],
-    "q": [2, 3, 5, 6, 7, 9],
+    "score": [
+      1,
+      2,
+      0
+    ],
+    "sum": [
+      "Thương mại có thêm kênh đối thoại chính trị trực tiếp.",
+      "Quan hệ kinh tế được đặt trong khuôn khổ đối tác rộng hơn.",
+      "EU tiếp tục giao thương trong khi tìm cách giảm rủi ro ở những ngành có nguồn cung tập trung."
+    ],
+    "coop": [
+      "Hai bên tìm lợi ích chung trong khoa học và công nghệ.",
+      "Đối thoại thường kỳ tạo điều kiện thương lượng về quy tắc.",
+      "Ứng phó biến đổi khí hậu và bảo tồn đa dạng sinh học là những lợi ích chung."
+    ],
+    "conf": [
+      "Đối thoại về quyền con người cho thấy khác biệt về giá trị vẫn tồn tại.",
+      "EU nhập từ Trung Quốc nhiều hơn xuất sang thị trường này. Lợi ích về tiếp cận thị trường khác nhau.",
+      "Mức độ tập trung nguồn cung đầu vào và nhập siêu lớn khiến EU quan tâm tới đa dạng hóa."
+    ],
+    "q": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      9
+    ],
     "timeline": [
       [
         [
@@ -514,11 +899,34 @@ window.PAIRS = [
     "a": 2,
     "b": 4,
     "name": "Trung Quốc – Nhật Bản",
-    "score": [1, 0, -1],
-    "sum": ["Hợp tác kinh tế phát triển trong khi ký ức lịch sử tiếp tục ảnh hưởng đến lòng tin.", "Trao đổi hàng hóa tăng cùng với hội nhập khu vực.", "Quan hệ thương mại gắn bó cùng tồn tại với bất đồng an ninh trên biển."],
-    "coop": ["Hai bên coi trao đổi khoa học và công nghệ là lợi ích chung.", "Đối thoại cấp cao góp phần nối lại trao đổi về lợi ích dài hạn.", "Thị trường và mạng lưới sản xuất tạo động lực duy trì trao đổi."],
-    "conf": ["Khác biệt trong cách nhìn nhận lịch sử còn tác động tới dư luận.", "Thống nhất phương hướng hợp tác chưa giải quyết các bất đồng về lịch sử và trên biển.", "Nhận thức khác nhau về sự cố trên biển làm gia tăng nguy cơ hiểu lầm."],
-    "q": [2, 3, 5, 6, 8, 9],
+    "score": [
+      1,
+      0,
+      -1
+    ],
+    "sum": [
+      "Hợp tác kinh tế phát triển trong khi ký ức lịch sử tiếp tục ảnh hưởng đến lòng tin.",
+      "Trao đổi hàng hóa tăng cùng với hội nhập khu vực.",
+      "Quan hệ thương mại gắn bó cùng tồn tại với bất đồng an ninh trên biển."
+    ],
+    "coop": [
+      "Hai bên coi trao đổi khoa học và công nghệ là lợi ích chung.",
+      "Đối thoại cấp cao góp phần nối lại trao đổi về lợi ích dài hạn.",
+      "Thị trường và mạng lưới sản xuất tạo động lực duy trì trao đổi."
+    ],
+    "conf": [
+      "Khác biệt trong cách nhìn nhận lịch sử còn tác động tới dư luận.",
+      "Thống nhất phương hướng hợp tác chưa giải quyết các bất đồng về lịch sử và trên biển.",
+      "Nhận thức khác nhau về sự cố trên biển làm gia tăng nguy cơ hiểu lầm."
+    ],
+    "q": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9
+    ],
     "timeline": [
       [
         [
@@ -576,11 +984,35 @@ window.PAIRS = [
     "a": 2,
     "b": 5,
     "name": "Trung Quốc – Ấn Độ",
-    "score": [0, 1, -1],
-    "sum": ["Hai nước tìm cách ổn định biên giới để tạo điều kiện phát triển.", "Đàm phán chính trị đi cùng mở rộng thương mại.", "Căng thẳng biên giới làm giảm lòng tin, song hợp tác kinh tế và đa phương vẫn tiếp diễn."],
-    "coop": ["Các biện pháp xây dựng lòng tin giúp giảm nguy cơ sự cố.", "Hai bên thống nhất một số nguyên tắc để tiếp tục đàm phán.", "Cả hai cùng tham gia BRICS và SCO, duy trì đối thoại về quản lý biên giới."],
-    "conf": ["Quản lý tình hình dọc Đường Kiểm soát thực tế khác với việc thống nhất đường biên giới cuối cùng.", "Đồng thuận về nguyên tắc vẫn cần được cụ thể hóa. Chênh lệch thương mại cũng tăng so với năm 2000.", "Thỏa thuận tuần tra chỉ xử lý một phần bất đồng. Thương mại cũng chênh lệch lớn giữa hai chiều."],
-    "q": [2, 5, 6, 7, 8, 9, 10],
+    "score": [
+      0,
+      1,
+      -1
+    ],
+    "sum": [
+      "Hai nước tìm cách ổn định biên giới để tạo điều kiện phát triển.",
+      "Đàm phán chính trị đi cùng mở rộng thương mại.",
+      "Căng thẳng biên giới làm giảm lòng tin, song hợp tác kinh tế và đa phương vẫn tiếp diễn."
+    ],
+    "coop": [
+      "Các biện pháp xây dựng lòng tin giúp giảm nguy cơ sự cố.",
+      "Hai bên thống nhất một số nguyên tắc để tiếp tục đàm phán.",
+      "Cả hai cùng tham gia BRICS và SCO, duy trì đối thoại về quản lý biên giới."
+    ],
+    "conf": [
+      "Quản lý tình hình dọc Đường Kiểm soát thực tế khác với việc thống nhất đường biên giới cuối cùng.",
+      "Đồng thuận về nguyên tắc vẫn cần được cụ thể hóa. Chênh lệch thương mại cũng tăng so với năm 2000.",
+      "Thỏa thuận tuần tra chỉ xử lý một phần bất đồng. Thương mại cũng chênh lệch lớn giữa hai chiều."
+    ],
+    "q": [
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
@@ -604,7 +1036,10 @@ window.PAIRS = [
         [
           "2017",
           "Ấn Độ trở thành thành viên chính thức của SCO, có thêm diễn đàn tiếp xúc với Trung Quốc.",
-          ["sco", "bric"]
+          [
+            "sco",
+            "bric"
+          ]
         ],
         [
           "6/2020",
@@ -628,13 +1063,52 @@ window.PAIRS = [
     "a": 1,
     "b": 3,
     "name": "Mỹ – Nga",
-    "score": [1, 0, -2],
-    "sum": ["Nga và Mỹ tìm kiếm cách phối hợp trong trật tự an ninh châu Âu sau Chiến tranh Lạnh.", "Lợi ích an ninh chung giúp duy trì tham vấn nhưng quan niệm về trật tự châu Âu vẫn khác nhau.", "Bất đồng về an ninh châu Âu lan sang kinh tế và ngoại giao."],
-    "coop": ["Nga tham gia lực lượng quốc tế KFOR dù từng phản đối chiến dịch không kích.", "Chống khủng bố và quản lý khủng hoảng tạo cơ sở phối hợp.", "New START từng tạo khuôn khổ song phương để giảm rủi ro chiến lược."],
-    "conf": ["Việc NATO mở rộng và bất đồng về Kosovo làm suy giảm lòng tin.", "Bất đồng về mở rộng NATO và xung đột Nga – Gruzia thu hẹp dư địa hợp tác.", "Mỹ mở rộng các biện pháp hạn chế đối với Nga. Hai nước khác biệt sâu sắc trong vấn đề Ukraine."],
-    "q": [1, 2, 4, 6, 7, 8, 9, 10],
+    "score": [
+      1,
+      0,
+      -2
+    ],
+    "sum": [
+      "Nga và Mỹ tìm kiếm cách phối hợp trong trật tự an ninh châu Âu sau Chiến tranh Lạnh.",
+      "Lợi ích an ninh chung giúp duy trì tham vấn nhưng quan niệm về trật tự châu Âu vẫn khác nhau.",
+      "Bất đồng về an ninh châu Âu lan sang kinh tế và ngoại giao."
+    ],
+    "coop": [
+      "Hai bên phối hợp về kiểm soát vũ khí và không phổ biến vũ khí hạt nhân, trong đó có việc cùng ký Giác thư Budapest với Anh và Ukraine năm 1994.",
+      "Chống khủng bố và quản lý khủng hoảng tạo cơ sở phối hợp.",
+      "New START từng tạo khuôn khổ song phương để giảm rủi ro chiến lược."
+    ],
+    "conf": [
+      "Việc NATO mở rộng và bất đồng về Kosovo làm suy giảm lòng tin.",
+      "Bất đồng về mở rộng NATO và xung đột Nga – Gruzia thu hẹp dư địa hợp tác.",
+      "Mỹ mở rộng các biện pháp hạn chế đối với Nga. Hai nước khác biệt sâu sắc trong vấn đề Ukraine."
+    ],
+    "q": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
+        [
+          "7/1991",
+          "Mỹ và Liên Xô ký START I. Sau khi Liên Xô tan rã, vấn đề kế thừa các cam kết trở thành một nội dung quan trọng trong quan hệ Mỹ – Nga.",
+          [
+            "timeline"
+          ]
+        ],
+        [
+          "1/2/1992",
+          "Tại Trại David, hai tổng thống tuyên bố Mỹ và Nga không còn coi nhau là đối thủ.",
+          [
+            "c92"
+          ]
+        ],
         [
           "1993",
           "Mỹ và Nga ký START II. Hiệp ước không có hiệu lực. Trường hợp này cho thấy cần tách mốc ký kết khỏi thời điểm phát sinh nghĩa vụ theo hiệp ước.",
@@ -643,10 +1117,33 @@ window.PAIRS = [
           ]
         ],
         [
-          "1997",
+          "6/1994",
+          "Nga tham gia chương trình Đối tác vì hòa bình của NATO.",
+          [
+            "rnat",
+            "timeline"
+          ]
+        ],
+        [
+          "5/12/1994",
+          "Ngày 5/12/1994, Ukraine, Nga, Mỹ và Anh ký Giác thư Budapest về các bảo đảm an ninh gắn với việc Ukraine gia nhập Hiệp ước Không phổ biến vũ khí hạt nhân với tư cách quốc gia không có vũ khí hạt nhân. Nga, Mỹ và Anh tái khẳng định tôn trọng độc lập, chủ quyền và biên giới hiện có của Ukraine. Điểm 6 quy định tham vấn khi xuất hiện tình huống đặt ra vấn đề về các cam kết. Giác thư không đặt ra nghĩa vụ phòng thủ tập thể như Điều 5 Hiệp ước Bắc Đại Tây Dương.",
+          [
+            "bud",
+            "D.alliance.0"
+          ]
+        ],
+        [
+          "5/1997",
           "Văn kiện sáng lập NATO – Nga mở kênh tham vấn giữa Nga với Mỹ và các đồng minh.",
           [
             "rnat"
+          ]
+        ],
+        [
+          "6/1997",
+          "Tổng thống Nga dự hội nghị cấp cao tám nước tại Denver. Đây là một bước mở rộng vai trò của Nga trong cơ chế tham vấn giữa các nền kinh tế lớn.",
+          [
+            "denver"
           ]
         ],
         [
@@ -661,14 +1158,22 @@ window.PAIRS = [
       ],
       [
         [
-          "2002",
-          "Hội đồng NATO – Nga ra đời, tạo diễn đàn thường trực để trao đổi về an ninh.",
+          "9/2001",
+          "Sau vụ khủng bố ngày 11/9, Nga bày tỏ đoàn kết với Mỹ. Chống khủng bố trở thành một ưu tiên hợp tác.",
           [
+            "timeline",
             "rnat"
           ]
         ],
         [
-          "2002",
+          "13/12/2001",
+          "Mỹ thông báo rút khỏi Hiệp ước ABM. Việc rút khỏi hiệp ước có hiệu lực ngày 13/6/2002.",
+          [
+            "abm"
+          ]
+        ],
+        [
+          "24/5/2002",
           "Hai nước ký Hiệp ước Moskva về cắt giảm vũ khí chiến lược. Kênh song phương tồn tại song song với tham vấn trong Hội đồng NATO – Nga.",
           [
             "startii",
@@ -676,16 +1181,67 @@ window.PAIRS = [
           ]
         ],
         [
-          "2004–2008",
-          "NATO tiếp tục mở rộng năm 2004. Xung đột Nga – Gruzia tháng 8/2008 làm gián đoạn hoạt động chính thức của Hội đồng.",
+          "28/5/2002",
+          "Hội đồng NATO – Nga ra đời, tạo diễn đàn thường trực để trao đổi về an ninh.",
           [
-            "U.nato1999",
-            "Q.4.1",
             "rnat"
+          ]
+        ],
+        [
+          "3/2003",
+          "Nga cùng Pháp và Đức phản đối việc sử dụng vũ lực tại Iraq. Bất đồng về thẩm quyền quyết định nổi lên dù hai bên vẫn hợp tác chống khủng bố.",
+          [
+            "iraq",
+            "timeline"
+          ]
+        ],
+        [
+          "2003–2005",
+          "Những biến động chính trị ở Gruzia và Ukraine khiến khác biệt giữa Mỹ và Nga về tương lai khu vực hậu Xô viết bộc lộ rõ hơn.",
+          [
+            "timeline"
+          ]
+        ],
+        [
+          "3/2004",
+          "NATO kết nạp bảy thành viên, trong đó có ba nước Baltic.",
+          [
+            "rnat",
+            "timeline"
+          ]
+        ],
+        [
+          "2/2007",
+          "Tại Hội nghị An ninh Munich, Tổng thống Vladimir Putin phê phán xu hướng đơn cực và việc NATO mở rộng.",
+          [
+            "timeline"
+          ]
+        ],
+        [
+          "3/4/2008",
+          "Tuyên bố Bucharest của NATO nêu triển vọng Ukraine và Gruzia trở thành thành viên, chưa ấn định thời điểm kết nạp.",
+          [
+            "nato08"
+          ]
+        ],
+        [
+          "8/2008",
+          "Xung đột Nga – Gruzia làm gián đoạn các cuộc họp chính thức của Hội đồng NATO – Nga.",
+          [
+            "rnat",
+            "timeline"
           ]
         ]
       ],
       [
+        [
+          "3/2009",
+          "Tại Geneva, ngoại trưởng hai nước khởi động nỗ lực điều chỉnh quan hệ, tập trung vào các lĩnh vực còn lợi ích chung.",
+          [
+            "obama",
+            "timeline"
+          ]
+        ],
         [
           "8/4/2010",
           "Trong quá trình điều chỉnh quan hệ dưới thời Tổng thống Obama, hai nước ký New START tại Praha.",
@@ -694,7 +1250,59 @@ window.PAIRS = [
           ]
         ],
         [
-          "2014–2022",
+          "17/3/2011",
+          "Mỹ bỏ phiếu thuận và Nga bỏ phiếu trắng khi Hội đồng Bảo an thông qua Nghị quyết 1973 về Libya. Việc nghị quyết được thông qua chưa đồng nghĩa các bên thống nhất về cách thực hiện.",
+          [
+            "lby",
+            "timeline"
+          ]
+        ],
+        [
+          "2013",
+          "Việc Nga cho Edward Snowden tạm trú làm gia tăng căng thẳng ngoại giao.",
+          [
+            "timeline"
+          ]
+        ],
+        [
+          "5/3/2014",
+          "Ngày 5/3/2014 tại Paris, đại diện Mỹ, Anh và Ukraine họp tham vấn về Giác thư Budapest. Theo thông cáo của ba bên, Nga được mời nhưng không tham dự.",
+          [
+            "bud",
+            "bud2"
+          ]
+        ],
+        [
+          "24/3/2014",
+          "Sau khi Nga tuyên bố sáp nhập Crimea, lãnh đạo G7 ra Tuyên bố La Hay, đình chỉ tham gia khuôn khổ G8. Nghị quyết 68/262 ngày 27/3 khẳng định toàn vẹn lãnh thổ của Ukraine.",
+          [
+            "g7h",
+            "D.ukraine.0"
+          ]
+        ],
+        [
+          "7/2014",
+          "Trong bối cảnh khủng hoảng Ukraine và vụ máy bay MH17 bị bắn rơi, Mỹ mở rộng các biện pháp hạn chế theo lĩnh vực đối với Nga.",
+          [
+            "timeline"
+          ]
+        ],
+        [
+          "9/2015",
+          "Nga can thiệp quân sự tại Syria. Hai bên có ưu tiên khác nhau về tương lai chính trị của Syria.",
+          [
+            "timeline"
+          ]
+        ],
+        [
+          "2/8/2019",
+          "Hiệp ước INF chấm dứt hiệu lực. Một khuôn khổ quản lý cạnh tranh chiến lược giữa hai nước không còn.",
+          [
+            "timeline"
+          ]
+        ],
+        [
+          "2/2022",
           "Sau sự kiện Crimea năm 2014, xung đột Nga – Ukraine leo thang tháng 2/2022. Mỹ áp dụng thêm các biện pháp hạn chế đối với Nga.",
           [
             "D.ukraine.0",
@@ -708,6 +1316,28 @@ window.PAIRS = [
             "U.ger",
             "U.ukr",
             "tri3"
+          ]
+        ],
+        [
+          "2/2023",
+          "Nga tuyên bố đình chỉ tham gia New START. Cần phân biệt việc đình chỉ tham gia với thời điểm hiệp ước hết hiệu lực.",
+          [
+            "timeline",
+            "Suun"
+          ]
+        ],
+        [
+          "18/2/2025",
+          "Đại diện Mỹ và Nga gặp tại Riyadh, thảo luận về quan hệ song phương và vấn đề Ukraine.",
+          [
+            "riadh"
+          ]
+        ],
+        [
+          "15/8/2025",
+          "Tổng thống Mỹ và Tổng thống Nga gặp tại Alaska. Tiếp xúc cấp cao cho thấy hai bên còn kênh đối thoại dù chưa giải quyết được những bất đồng cơ bản.",
+          [
+            "as25"
           ]
         ],
         [
@@ -725,17 +1355,46 @@ window.PAIRS = [
     "a": 1,
     "b": 6,
     "name": "Mỹ – EU",
-    "score": [1, 1, 1],
-    "sum": ["Quan hệ xuyên Đại Tây Dương có nhiều khuôn khổ khác nhau.", "Đồng thuận về an ninh giữa các đồng minh vẫn đi cùng tranh chấp thương mại Mỹ – EU.", "Hai bên tìm cách khoanh vùng tranh chấp để tiếp tục hợp tác."],
-    "coop": ["Mỹ và EU phối hợp về thị trường và các vấn đề quốc tế.", "Cơ chế giải quyết tranh chấp của WTO cho phép các bên nêu yêu cầu dựa trên quy tắc chung.", "Đình chỉ thuế trả đũa giúp giảm chi phí của tranh chấp máy bay dân dụng."],
-    "conf": ["Nghĩa vụ theo Điều 5 thuộc về các nước thành viên NATO. EU với tư cách tổ chức không phải bên ký hiệp ước.", "Chính sách hỗ trợ công nghiệp gây tranh chấp kéo dài trong ngành máy bay dân dụng.", "Khác biệt trong tiếp cận thị trường vẫn đòi hỏi đàm phán theo ngành."],
-    "q": [1, 2, 4, 5, 6, 7, 8, 9, 10],
+    "score": [
+      1,
+      1,
+      1
+    ],
+    "sum": [
+      "Quan hệ xuyên Đại Tây Dương có nhiều khuôn khổ khác nhau.",
+      "Đồng thuận về an ninh giữa các đồng minh vẫn đi cùng tranh chấp thương mại Mỹ – EU.",
+      "Hai bên tìm cách khoanh vùng tranh chấp để tiếp tục hợp tác."
+    ],
+    "coop": [
+      "Mỹ và EU phối hợp về thị trường và các vấn đề quốc tế.",
+      "Cơ chế giải quyết tranh chấp của WTO cho phép các bên nêu yêu cầu dựa trên quy tắc chung.",
+      "Đình chỉ thuế trả đũa giúp giảm chi phí của tranh chấp máy bay dân dụng."
+    ],
+    "conf": [
+      "Nghĩa vụ theo Điều 5 thuộc về các nước thành viên NATO. EU với tư cách tổ chức không phải bên ký hiệp ước.",
+      "Chính sách hỗ trợ công nghiệp gây tranh chấp kéo dài trong ngành máy bay dân dụng.",
+      "Khác biệt trong tiếp cận thị trường vẫn đòi hỏi đàm phán theo ngành."
+    ],
+    "q": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
           "3/12/1995",
           "Tại Madrid, Mỹ và EU thông qua Chương trình nghị sự mới xuyên Đại Tây Dương, tạo khuôn khổ hợp tác kinh tế và chính trị.",
-          ["euus95", "D.alliance.0"]
+          [
+            "euus95",
+            "D.alliance.0"
+          ]
         ]
       ],
       [
@@ -756,10 +1415,19 @@ window.PAIRS = [
       ],
       [
         [
+          "2019–2020",
+          "Trong tranh chấp máy bay dân dụng, WTO cho phép Mỹ áp dụng biện pháp đối kháng khoảng 7,5 tỷ USD mỗi năm trong vụ Airbus năm 2019 và EU tới gần 4 tỷ USD mỗi năm trong vụ Boeing năm 2020.",
+          [
+            "airbus",
+            "boeing"
+          ]
+        ],
+        [
           "6/2021",
           "Mỹ và EU nhất trí đình chỉ áp thuế trả đũa liên quan tới tranh chấp máy bay dân dụng trong 5 năm.",
           [
-            "Q.8.8"
+            "Q.8.8",
+            "aircraft"
           ]
         ],
         [
@@ -777,11 +1445,35 @@ window.PAIRS = [
     "a": 1,
     "b": 4,
     "name": "Mỹ – Nhật Bản",
-    "score": [2, 2, 2],
-    "sum": ["Hai nước điều chỉnh cách phối hợp trong liên minh có từ năm 1960.", "Điều chỉnh sự hiện diện của Mỹ đặt ra yêu cầu chia sẻ trách nhiệm.", "Liên minh là một kênh để Mỹ chuyển nguồn lực thành ảnh hưởng ở châu Á."],
-    "coop": ["Cam kết dài hạn giúp hai bên xác định trách nhiệm trong môi trường mới.", "Tham vấn giữa các bộ trưởng ngoại giao và quốc phòng giúp thống nhất mục tiêu.", "Hai nước tham vấn định kỳ nhằm củng cố độ tin cậy của cam kết an ninh."],
-    "conf": ["Điều V gắn với lãnh thổ do Nhật Bản quản lý. Mỗi nước hành động theo quy định và thủ tục hiến pháp của mình.", "Giảm gánh nặng cho các địa phương, nhất là Okinawa, đòi hỏi thỏa thuận về địa điểm, chi phí và tiến độ.", "Mỹ vẫn nhập siêu hàng hóa từ Nhật Bản. Cán cân thương mại và cam kết an ninh phản ánh hai mặt khác nhau."],
-    "q": [1, 2, 3, 4, 6, 8, 9],
+    "score": [
+      2,
+      2,
+      2
+    ],
+    "sum": [
+      "Hai nước điều chỉnh cách phối hợp trong liên minh có từ năm 1960.",
+      "Điều chỉnh sự hiện diện của Mỹ đặt ra yêu cầu chia sẻ trách nhiệm.",
+      "Liên minh là một kênh để Mỹ chuyển nguồn lực thành ảnh hưởng ở châu Á."
+    ],
+    "coop": [
+      "Cam kết dài hạn giúp hai bên xác định trách nhiệm trong môi trường mới.",
+      "Tham vấn giữa các bộ trưởng ngoại giao và quốc phòng giúp thống nhất mục tiêu.",
+      "Hai nước tham vấn định kỳ nhằm củng cố độ tin cậy của cam kết an ninh."
+    ],
+    "conf": [
+      "Điều V gắn với lãnh thổ do Nhật Bản quản lý. Mỗi nước hành động theo quy định và thủ tục hiến pháp của mình.",
+      "Giảm gánh nặng cho các địa phương, nhất là Okinawa, đòi hỏi thỏa thuận về địa điểm, chi phí và tiến độ.",
+      "Mỹ vẫn nhập siêu hàng hóa từ Nhật Bản. Cán cân thương mại và cam kết an ninh phản ánh hai mặt khác nhau."
+    ],
+    "q": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+    ],
     "timeline": [
       [
         [
@@ -835,11 +1527,35 @@ window.PAIRS = [
     "a": 1,
     "b": 5,
     "name": "Mỹ – Ấn Độ",
-    "score": [-1, 1, 1],
-    "sum": ["Bất đồng về không phổ biến vũ khí hạt nhân ảnh hưởng đến hợp tác kinh tế.", "Hai bên điều chỉnh chính sách để tháo gỡ một trở ngại trong quan hệ.", "Đối tác chiến lược với Mỹ là một phần trong chính sách đa dạng hóa của Ấn Độ."],
-    "coop": ["Tiếp xúc cấp cao giúp nối lại trao đổi chính trị.", "Nhu cầu điện năng của Ấn Độ tạo động lực cho thỏa thuận sử dụng năng lượng hạt nhân vì mục đích hòa bình.", "Công nghệ, kết nối và lợi ích ở Ấn Độ Dương – Thái Bình Dương tạo cơ sở phối hợp."],
-    "conf": ["Các biện pháp hạn chế của Mỹ làm thu hẹp khả năng hợp tác tài chính.", "Thỏa thuận chuyên ngành cần các thủ tục phê chuẩn và giám sát riêng.", "Ấn Độ duy trì tự chủ chiến lược, quan hệ với Nga và tư cách thành viên BRICS. Quad không đặt ra nghĩa vụ phòng thủ tập thể."],
-    "q": [2, 3, 4, 6, 8, 9, 10],
+    "score": [
+      -1,
+      1,
+      1
+    ],
+    "sum": [
+      "Bất đồng về không phổ biến vũ khí hạt nhân ảnh hưởng đến hợp tác kinh tế.",
+      "Hai bên điều chỉnh chính sách để tháo gỡ một trở ngại trong quan hệ.",
+      "Đối tác chiến lược với Mỹ là một phần trong chính sách đa dạng hóa của Ấn Độ."
+    ],
+    "coop": [
+      "Tiếp xúc cấp cao giúp nối lại trao đổi chính trị.",
+      "Nhu cầu điện năng của Ấn Độ tạo động lực cho thỏa thuận sử dụng năng lượng hạt nhân vì mục đích hòa bình.",
+      "Công nghệ, kết nối và lợi ích ở Ấn Độ Dương – Thái Bình Dương tạo cơ sở phối hợp."
+    ],
+    "conf": [
+      "Các biện pháp hạn chế của Mỹ làm thu hẹp khả năng hợp tác tài chính.",
+      "Thỏa thuận chuyên ngành cần các thủ tục phê chuẩn và giám sát riêng.",
+      "Ấn Độ duy trì tự chủ chiến lược, quan hệ với Nga và tư cách thành viên BRICS. Quad không đặt ra nghĩa vụ phòng thủ tập thể."
+    ],
+    "q": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
@@ -877,7 +1593,11 @@ window.PAIRS = [
         [
           "2021",
           "Ngoại trưởng Mỹ phân biệt phối hợp trong Bộ tứ (Quad) với liên minh quân sự.",
-          ["D.alliance.3", "bric", "ruinsummit"]
+          [
+            "D.alliance.3",
+            "bric",
+            "ruinsummit"
+          ]
         ]
       ]
     ]
@@ -887,11 +1607,36 @@ window.PAIRS = [
     "a": 3,
     "b": 6,
     "name": "Nga – EU",
-    "score": [1, 1, -2],
-    "sum": ["Hai bên xây dựng nền tảng pháp lý cho quan hệ sau Chiến tranh Lạnh.", "Hai bên mở rộng hợp tác từ kinh tế sang an ninh và giao lưu xã hội.", "Bất đồng về Ukraine làm thay đổi mức độ tuỳ thuộc lẫn nhau trong lĩnh vực năng lượng."],
-    "coop": ["Đối thoại chính trị và trao đổi hàng hóa có khuôn khổ chung.", "Các lộ trình giúp xác định chương trình chung về kinh tế, tư pháp, an ninh đối ngoại, nghiên cứu và giáo dục.", "Khí đốt vẫn được trao đổi với khối lượng nhỏ hơn trước."],
-    "conf": ["Hiệp định hợp tác chưa tạo ra thị trường thống nhất với Nga.", "Xung đột Nga – Gruzia năm 2008 bộc lộ giới hạn của đồng thuận về an ninh khu vực.", "EU áp dụng các biện pháp hạn chế và đẩy mạnh tìm nguồn thay thế."],
-    "q": [2, 4, 5, 6, 7, 8, 9, 10],
+    "score": [
+      1,
+      1,
+      -2
+    ],
+    "sum": [
+      "Hai bên xây dựng nền tảng pháp lý cho quan hệ sau Chiến tranh Lạnh.",
+      "Hai bên mở rộng hợp tác từ kinh tế sang an ninh và giao lưu xã hội.",
+      "Bất đồng về Ukraine làm thay đổi mức độ tuỳ thuộc lẫn nhau trong lĩnh vực năng lượng."
+    ],
+    "coop": [
+      "Đối thoại chính trị và trao đổi hàng hóa có khuôn khổ chung.",
+      "Các lộ trình giúp xác định chương trình chung về kinh tế, tư pháp, an ninh đối ngoại, nghiên cứu và giáo dục.",
+      "Khí đốt vẫn được trao đổi với khối lượng nhỏ hơn trước."
+    ],
+    "conf": [
+      "Hiệp định hợp tác chưa tạo ra thị trường thống nhất với Nga.",
+      "Xung đột Nga – Gruzia năm 2008 bộc lộ giới hạn của đồng thuận về an ninh khu vực.",
+      "EU áp dụng các biện pháp hạn chế và đẩy mạnh tìm nguồn thay thế."
+    ],
+    "q": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
@@ -951,11 +1696,33 @@ window.PAIRS = [
     "a": 3,
     "b": 4,
     "name": "Nga – Nhật Bản",
-    "score": [0, 1, -1],
-    "sum": ["Vấn đề lãnh thổ gắn với đàm phán hiệp ước hòa bình.", "Trao đổi kinh tế đi cùng đàm phán chính trị.", "Tranh chấp lãnh thổ đan xen với khác biệt về an ninh châu Âu."],
-    "coop": ["Hai bên tiếp tục đối thoại sau khi Liên Xô tan rã.", "Hai nước xây dựng chương trình hợp tác trên nhiều lĩnh vực.", "Nhật Bản vẫn nhập khí tự nhiên hóa lỏng từ Nga do nhu cầu bảo đảm nguồn cung."],
-    "conf": ["Khác biệt về chủ quyền cản trở việc ký hiệp ước.", "Tiến triển kinh tế chưa tạo được đồng thuận về lãnh thổ.", "Các biện pháp hạn chế và đình trệ đàm phán làm thu hẹp dư địa thỏa hiệp."],
-    "q": [4, 5, 6, 8, 9],
+    "score": [
+      0,
+      1,
+      -1
+    ],
+    "sum": [
+      "Vấn đề lãnh thổ gắn với đàm phán hiệp ước hòa bình.",
+      "Trao đổi kinh tế đi cùng đàm phán chính trị.",
+      "Tranh chấp lãnh thổ đan xen với khác biệt về an ninh châu Âu."
+    ],
+    "coop": [
+      "Hai bên tiếp tục đối thoại sau khi Liên Xô tan rã.",
+      "Hai nước xây dựng chương trình hợp tác trên nhiều lĩnh vực.",
+      "Nhật Bản vẫn nhập khí tự nhiên hóa lỏng từ Nga do nhu cầu bảo đảm nguồn cung."
+    ],
+    "conf": [
+      "Khác biệt về chủ quyền cản trở việc ký hiệp ước.",
+      "Tiến triển kinh tế chưa tạo được đồng thuận về lãnh thổ.",
+      "Các biện pháp hạn chế và đình trệ đàm phán làm thu hẹp dư địa thỏa hiệp."
+    ],
+    "q": [
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
     "timeline": [
       [
         [
@@ -998,11 +1765,35 @@ window.PAIRS = [
     "a": 3,
     "b": 5,
     "name": "Nga – Ấn Độ",
-    "score": [1, 2, 2],
-    "sum": ["Ấn Độ và Nga xác lập lại cơ sở quan hệ sau khi Liên Xô tan rã.", "Đối thoại thường kỳ giúp chuyển định hướng đối tác thành các chương trình cụ thể.", "Ấn Độ tiếp tục hợp tác với Nga đồng thời mở rộng quan hệ với Mỹ và Nhật Bản."],
-    "coop": ["Hai bên cùng muốn duy trì hợp tác lâu dài.", "Nhu cầu điện năng dài hạn của Ấn Độ gắn với năng lực công nghệ của Nga.", "Năng lượng và BRICS là hai kênh gắn kết kinh tế và ngoại giao."],
-    "conf": ["Tên gọi đối tác chiến lược chưa đủ để xác định nghĩa vụ phòng thủ.", "Các dự án dài hạn đòi hỏi cam kết về vốn và công nghệ vượt ra ngoài trao đổi hàng hóa một năm.", "Chênh lệch xuất nhập khẩu lớn khiến ưu tiên thương mại của hai bên khác nhau."],
-    "q": [2, 4, 5, 6, 8, 9, 10],
+    "score": [
+      1,
+      2,
+      2
+    ],
+    "sum": [
+      "Ấn Độ và Nga xác lập lại cơ sở quan hệ sau khi Liên Xô tan rã.",
+      "Đối thoại thường kỳ giúp chuyển định hướng đối tác thành các chương trình cụ thể.",
+      "Ấn Độ tiếp tục hợp tác với Nga đồng thời mở rộng quan hệ với Mỹ và Nhật Bản."
+    ],
+    "coop": [
+      "Hai bên cùng muốn duy trì hợp tác lâu dài.",
+      "Nhu cầu điện năng dài hạn của Ấn Độ gắn với năng lực công nghệ của Nga.",
+      "Năng lượng và BRICS là hai kênh gắn kết kinh tế và ngoại giao."
+    ],
+    "conf": [
+      "Tên gọi đối tác chiến lược chưa đủ để xác định nghĩa vụ phòng thủ.",
+      "Các dự án dài hạn đòi hỏi cam kết về vốn và công nghệ vượt ra ngoài trao đổi hàng hóa một năm.",
+      "Chênh lệch xuất nhập khẩu lớn khiến ưu tiên thương mại của hai bên khác nhau."
+    ],
+    "q": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
@@ -1040,7 +1831,12 @@ window.PAIRS = [
         [
           "2024–2025",
           "Trong tài khóa này, Ấn Độ nhập từ Nga lượng hàng trị giá gấp khoảng 13 lần giá trị hàng xuất sang Nga.",
-          ["F.ru-in", "bric", "U.india", "inj"]
+          [
+            "F.ru-in",
+            "bric",
+            "U.india",
+            "inj"
+          ]
         ]
       ]
     ]
@@ -1050,11 +1846,35 @@ window.PAIRS = [
     "a": 4,
     "b": 5,
     "name": "Nhật Bản – Ấn Độ",
-    "score": [0, 1, 2],
-    "sum": ["Bất đồng an ninh từng tác động trực tiếp tới hợp tác phát triển.", "Hợp tác kinh tế gắn dần với tham vấn khu vực.", "Hợp tác về hạ tầng, nhân lực và khu vực tạo nhiều lợi ích chung."],
-    "coop": ["Đối thoại cấp cao năm 2000 mở lại triển vọng hợp tác.", "Tiếp xúc cấp cao và hợp tác phát triển tạo kênh trao đổi dài hạn.", "Vốn vay của Nhật Bản hỗ trợ các dự án tại Ấn Độ. Cả hai cũng tham gia Quad."],
-    "conf": ["Khác biệt về không phổ biến vũ khí hạt nhân ảnh hưởng tới các khoản vay mới.", "Nâng cấp quan hệ chưa tạo ra cam kết về phòng thủ tập thể.", "Nhật Bản là đồng minh hiệp ước của Mỹ, còn Ấn Độ coi trọng tự chủ chiến lược."],
-    "q": [2, 3, 4, 6, 8, 9, 10],
+    "score": [
+      0,
+      1,
+      2
+    ],
+    "sum": [
+      "Bất đồng an ninh từng tác động trực tiếp tới hợp tác phát triển.",
+      "Hợp tác kinh tế gắn dần với tham vấn khu vực.",
+      "Hợp tác về hạ tầng, nhân lực và khu vực tạo nhiều lợi ích chung."
+    ],
+    "coop": [
+      "Đối thoại cấp cao năm 2000 mở lại triển vọng hợp tác.",
+      "Tiếp xúc cấp cao và hợp tác phát triển tạo kênh trao đổi dài hạn.",
+      "Vốn vay của Nhật Bản hỗ trợ các dự án tại Ấn Độ. Cả hai cũng tham gia Quad."
+    ],
+    "conf": [
+      "Khác biệt về không phổ biến vũ khí hạt nhân ảnh hưởng tới các khoản vay mới.",
+      "Nâng cấp quan hệ chưa tạo ra cam kết về phòng thủ tập thể.",
+      "Nhật Bản là đồng minh hiệp ước của Mỹ, còn Ấn Độ coi trọng tự chủ chiến lược."
+    ],
+    "q": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
@@ -1120,11 +1940,35 @@ window.PAIRS = [
     "a": 6,
     "b": 4,
     "name": "EU – Nhật Bản",
-    "score": [1, 1, 2],
-    "sum": ["Đối thoại vượt ra ngoài khuôn khổ thương mại.", "Phối hợp chính trị đi cùng hợp tác kinh tế và giao lưu giữa người dân.", "Thương mại và quan hệ chính trị có các hiệp định riêng."],
-    "coop": ["Hai bên thống nhất tham vấn về các vấn đề quốc tế.", "Kế hoạch hợp tác bao quát hòa bình, kinh tế, thách thức toàn cầu và giao lưu xã hội.", "Quy tắc chung giúp doanh nghiệp tiếp cận thị trường và tạo thêm kênh ngoại giao."],
-    "conf": ["Tuyên bố định hướng cần được cụ thể hóa bằng thỏa thuận chuyên ngành.", "Mức độ mở cửa thị trường từng ngành vẫn cần thương lượng.", "Xuất khẩu hàng hóa của EU sang Nhật Bản năm 2025 giảm 2,5% so với 2024. Hiệp định không bảo đảm kim ngạch năm nào cũng tăng."],
-    "q": [2, 3, 5, 6, 8, 9, 10],
+    "score": [
+      1,
+      1,
+      2
+    ],
+    "sum": [
+      "Đối thoại vượt ra ngoài khuôn khổ thương mại.",
+      "Phối hợp chính trị đi cùng hợp tác kinh tế và giao lưu giữa người dân.",
+      "Thương mại và quan hệ chính trị có các hiệp định riêng."
+    ],
+    "coop": [
+      "Hai bên thống nhất tham vấn về các vấn đề quốc tế.",
+      "Kế hoạch hợp tác bao quát hòa bình, kinh tế, thách thức toàn cầu và giao lưu xã hội.",
+      "Quy tắc chung giúp doanh nghiệp tiếp cận thị trường và tạo thêm kênh ngoại giao."
+    ],
+    "conf": [
+      "Tuyên bố định hướng cần được cụ thể hóa bằng thỏa thuận chuyên ngành.",
+      "Mức độ mở cửa thị trường từng ngành vẫn cần thương lượng.",
+      "Xuất khẩu hàng hóa của EU sang Nhật Bản năm 2025 giảm 2,5% so với 2024. Hiệp định không bảo đảm kim ngạch năm nào cũng tăng."
+    ],
+    "q": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
@@ -1155,7 +1999,10 @@ window.PAIRS = [
         [
           "1/1/2025",
           "Hiệp định Đối tác chiến lược có hiệu lực đầy đủ, bổ sung khuôn khổ hợp tác chính trị.",
-          ["japEU", "F.eu-jp"]
+          [
+            "japEU",
+            "F.eu-jp"
+          ]
         ]
       ]
     ]
@@ -1165,11 +2012,35 @@ window.PAIRS = [
     "a": 6,
     "b": 5,
     "name": "EU – Ấn Độ",
-    "score": [1, 1, 1],
-    "sum": ["Thương mại gắn với hợp tác phát triển.", "Hai bên phát triển quan hệ đối tác và chuẩn bị đàm phán mở cửa thị trường.", "Đàm phán thương mại trải qua nhiều năm gián đoạn và nối lại."],
-    "coop": ["Đối thoại chính trị phát triển cùng nhu cầu tiếp cận thị trường.", "Kế hoạch hành động giúp chuyển mục tiêu chung thành chương trình hợp tác.", "Máy móc, thiết bị vận tải và hóa chất là các nhóm hàng EU bán sang Ấn Độ."],
-    "conf": ["Thỏa thuận hợp tác chung chưa tạo thành khu vực thương mại tự do.", "Khởi động đàm phán chưa mang lại ưu đãi thuế quan ngay cho doanh nghiệp.", "Kết thúc đàm phán, ký kết và có hiệu lực là ba mốc pháp lý khác nhau."],
-    "q": [2, 3, 5, 6, 7, 9, 10],
+    "score": [
+      1,
+      1,
+      1
+    ],
+    "sum": [
+      "Thương mại gắn với hợp tác phát triển.",
+      "Hai bên phát triển quan hệ đối tác và chuẩn bị đàm phán mở cửa thị trường.",
+      "Đàm phán thương mại trải qua nhiều năm gián đoạn và nối lại."
+    ],
+    "coop": [
+      "Đối thoại chính trị phát triển cùng nhu cầu tiếp cận thị trường.",
+      "Kế hoạch hành động giúp chuyển mục tiêu chung thành chương trình hợp tác.",
+      "Máy móc, thiết bị vận tải và hóa chất là các nhóm hàng EU bán sang Ấn Độ."
+    ],
+    "conf": [
+      "Thỏa thuận hợp tác chung chưa tạo thành khu vực thương mại tự do.",
+      "Khởi động đàm phán chưa mang lại ưu đãi thuế quan ngay cho doanh nghiệp.",
+      "Kết thúc đàm phán, ký kết và có hiệu lực là ba mốc pháp lý khác nhau."
+    ],
+    "q": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
     "timeline": [
       [
         [
@@ -1191,7 +2062,11 @@ window.PAIRS = [
         [
           "2007",
           "Hai bên khởi động đàm phán thương mại và đầu tư.",
-          ["ein", "ein22", "F.eu-in"]
+          [
+            "ein",
+            "ein22",
+            "F.eu-in"
+          ]
         ]
       ],
       [

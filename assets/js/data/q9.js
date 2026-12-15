@@ -4,7 +4,7 @@ window.QDATA[9] = {
   "short": "Đặc điểm xung đột – hợp tác",
   "title": "Xung đột và hợp tác giữa các nước lớn đan xen ra sao sau Chiến tranh Lạnh?",
   "time": "8–10 phút",
-  "tldr": "Sau Chiến tranh Lạnh, quan hệ nước lớn có <b>ba đặc điểm</b>. Thứ nhất, hợp tác và xung đột đan xen. Các bên cùng muốn tránh tổn thất nhưng còn bất đồng về phân chia lợi ích và chi phí. Thứ hai, cả hai xu hướng đều có giới hạn. Trong sáu chủ thể được xét, chưa hình thành liên minh phòng thủ chính thức mới giữa họ, dù NATO và liên minh Mỹ – Nhật Bản vẫn tồn tại. Chi phí leo thang cũng góp phần kiềm chế chiến tranh trực tiếp quy mô lớn. Thứ ba, các nước liên kết linh hoạt theo vấn đề. Mỹ và Trung Quốc cạnh tranh công nghệ nhưng vẫn phối hợp về khí hậu. Qua các kỳ Đại hội XII, XIII và XIV, cạnh tranh ngày càng gay gắt được nhấn mạnh cùng nhu cầu hợp tác.",
+  "tldr": "Sau Chiến tranh Lạnh, quan hệ nước lớn có <b>ba đặc điểm</b>. Thứ nhất, hợp tác và xung đột đan xen. Mỹ và Trung Quốc cạnh tranh công nghệ nhưng vẫn cùng công bố mục tiêu khí hậu năm 2014. Thứ hai, cả hai xu hướng đều có giới hạn. Giữa sáu chủ thể được xét, chưa hình thành liên minh phòng thủ chính thức mới. NATO và liên minh Mỹ – Nhật Bản đã có từ trước. Nga – Trung Quốc và Bộ tứ thuộc mức liên kết vì phối hợp chiến lược mà không cam kết phòng thủ chung. Chi phí leo thang góp phần kiềm chế chiến tranh trực tiếp quy mô lớn. Thứ ba, các nước phối hợp linh hoạt theo vấn đề. Chẳng hạn, Ấn Độ vừa tham gia Bộ tứ, vừa tham gia BRICS.",
   "keywords": [
     "hai ngưỡng",
     "lưỡng nan liên minh",
@@ -26,7 +26,8 @@ window.QDATA[9] = {
       "II. Động cơ hỗn hợp",
       [
         "Mỗi nước vừa muốn duy trì điều kiện chung có lợi vừa muốn cải thiện vị thế tương đối.",
-        "Trong đàm phán khí hậu, lợi ích chung về giảm phát thải đi cùng bất đồng về trách nhiệm và chi phí. Cần xét cả mức hợp tác lẫn mức xung đột."
+        "Trong đàm phán khí hậu, lợi ích chung về giảm phát thải đi cùng bất đồng về trách nhiệm và chi phí. Cần xét cả mức hợp tác lẫn mức xung đột.",
+        "Tuyên bố chung về khí hậu năm 2014 cho thấy Mỹ và Trung Quốc có thể cùng thúc đẩy hợp tác đa phương dù còn khác biệt về cách phân bổ trách nhiệm."
       ],
       7
     ],
@@ -35,6 +36,7 @@ window.QDATA[9] = {
       [
         "NATO năm 1949 và hiệp ước Mỹ – Nhật Bản năm 1960 có từ trước. NATO mở rộng thành viên. Sau Chiến tranh Lạnh, chưa hình thành liên minh phòng thủ chính thức mới giữa sáu chủ thể được xét.",
         "Lo bị bỏ rơi và lo bị lôi kéo khiến đối tác cân nhắc mức cam kết. Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 quy định tham vấn, chưa tạo nghĩa vụ phòng thủ chung.",
+        "Nga – Trung Quốc và Bộ tứ thuộc mức liên kết. EU – Ấn Độ là ví dụ về đối tác có thể chế. New START và kết quả thương mại tại Busan thuộc mức hợp tác theo vấn đề. Tiếp xúc cấp cao tự nó thể hiện đối thoại.",
         "Phí tổn và nguy cơ leo thang góp phần hạn chế chiến tranh trực tiếp quy mô lớn. Đây là nhận xét lịch sử có giới hạn về phạm vi và thời gian."
       ],
       11
@@ -78,45 +80,52 @@ window.QDATA[9] = {
     ],
     [
       "Liên kết",
-      "Các bên phối hợp chiến lược trong những lĩnh vực cùng quan tâm và giữ quyền quyết định riêng.",
-      "Bộ tứ (Quad) gồm Mỹ, Nhật Bản, Ấn Độ và Australia.",
-      "Bốn nước phối hợp về các vấn đề khu vực. Việc tham gia Bộ tứ không tạo nghĩa vụ phòng thủ tập thể. Mỹ và Nhật Bản có hiệp ước riêng giữa hai nước.",
-      [
-        "D.alliance.3",
-        "D.alliance.1"
-      ],
-      "us-in"
-    ],
-    [
-      "Đối tác có thể chế",
-      "Hợp tác được duy trì qua văn kiện và cơ chế tham vấn có quy định cụ thể.",
-      "Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 quy định hai bên liên hệ và tham vấn khi an ninh bị đe dọa.",
-      "Điểm cần đọc là hành động mà mỗi bên cam kết thực hiện. Điều 9 yêu cầu tham vấn, không quy định nghĩa vụ phòng thủ chung. Hai nước có thể phối hợp chặt chẽ mà vẫn tự quyết cách ứng phó.",
+      "Các bên phối hợp chiến lược nhưng không cam kết phòng thủ chung.",
+      "Nga – Trung Quốc và Bộ tứ (Quad) gồm Mỹ, Nhật Bản, Ấn Độ và Australia.",
+      "Nga và Trung Quốc phối hợp về nhiều vấn đề quốc tế. Điều 9 Hiệp ước năm 2001 yêu cầu liên hệ và tham vấn ngay trong những tình huống đe dọa an ninh được nêu trong điều khoản. Hai nước không nhận nghĩa vụ phòng thủ chung. Tương tự, các cam kết riêng giữa một số thành viên Bộ tứ không ràng buộc cả bốn nước.",
       [
         "D.alliance.2",
-        "rucn"
+        "rucn",
+        "rusLink",
+        "D.alliance.3",
+        "aus3"
       ],
       "cn-ru"
     ],
     [
-      "Hợp tác theo vấn đề",
-      "Các bên điều chỉnh chính sách để cùng giải quyết một vấn đề xác định.",
-      "Tuyên bố Sunnylands tháng 11/2023 xác định các hướng hợp tác khí hậu giữa Mỹ và Trung Quốc.",
-      "Hai bên có lợi ích chung về giảm phát thải trong khi vẫn cạnh tranh về công nghệ. Để đánh giá kết quả cần đối chiếu tuyên bố với việc triển khai.",
+      "Đối tác có thể chế",
+      "Các bên duy trì hợp tác định kỳ trên nhiều lĩnh vực qua hội nghị cấp cao, đối thoại chuyên ngành và kế hoạch hành động.",
+      "EU và Ấn Độ xác lập quan hệ đối tác chiến lược năm 2004 và thông qua Kế hoạch hành động chung năm 2005.",
+      "Nhiều quan hệ mang tên đối tác chiến lược có đặc điểm này. Hãy xét cơ chế làm việc và mức độ phối hợp thực tế. Riêng cụm từ “đối tác chiến lược” chưa đủ để xác định mức cam kết.",
       [
-        "U.climate",
-        "U.bis"
+        "ein",
+        "euind",
+        "pollEU"
+      ],
+      "eu-in"
+    ],
+    [
+      "Hợp tác theo vấn đề",
+      "Các bên đạt thỏa thuận về một lĩnh vực cụ thể, có thể kèm thời hạn và lộ trình thực hiện.",
+      "New START giữa Mỹ và Nga ký năm 2010. Kết quả thương mại Mỹ – Trung Quốc tại Busan năm 2025.",
+      "New START có phạm vi riêng về kiểm soát vũ khí chiến lược và hết hiệu lực ngày 5/2/2026. Sau tham vấn ở Kuala Lumpur và cuộc gặp tại Busan, Mỹ công bố giảm 10 điểm phần trăm đối với phần thuế bổ sung liên quan đến fentanyl từ ngày 10/11/2025. Đây là điều chỉnh cụ thể, khác với việc chỉ duy trì tiếp xúc.",
+      [
+        "obama",
+        "Suun",
+        "Q.8.7",
+        "busCN",
+        "busUS"
       ],
       "us-cn"
     ],
     [
       "Đối thoại",
-      "Các bên duy trì tiếp xúc để trao đổi lập trường, hạn chế hiểu lầm và kiểm soát rủi ro.",
-      "Tại Woodside tháng 11/2023, Mỹ và Trung Quốc nhất trí nối lại các kênh liên lạc quân sự cấp cao.",
-      "Việc duy trì đối thoại, kể cả qua cuộc gặp tại Busan năm 2025, cho thấy nhu cầu quản lý bất đồng. Mức độ đồng thuận thực tế còn tùy từng vấn đề.",
+      "Các bên trao đổi lập trường qua tiếp xúc cấp cao hoặc đường dây liên lạc để ngăn ngừa sự cố và hạn chế hiểu lầm.",
+      "Các cuộc gặp cấp cao Mỹ – Trung Quốc năm 2026 tại Bắc Kinh, Washington và Thâm Quyến.",
+      "Ở đây chỉ xét việc hai bên duy trì kênh trao đổi. Nếu một cuộc gặp dẫn đến thỏa thuận cụ thể, có thể đánh giá riêng thỏa thuận đó ở mức hợp tác theo vấn đề.",
       [
-        "Q.8.6",
-        "Q.8.7"
+        "C.11",
+        "C.12"
       ],
       "us-cn"
     ]
@@ -157,12 +166,12 @@ window.QDATA[9] = {
     [
       "Hợp tác và xung đột đan xen",
       "Các bên có thể cùng muốn tránh tổn thất nhưng khác nhau về lợi ích tương đối và cách phân bổ chi phí.",
-      "Trong đàm phán khí hậu, mục tiêu giảm phát thải đi cùng bất đồng về mức đóng góp của từng nước."
+      "Năm 2014, Mỹ và Trung Quốc cùng công bố mục tiêu khí hậu với mốc thời gian và cách tính khác nhau, góp phần thúc đẩy đàm phán đa phương tại Paris."
     ],
     [
       "Hai ngưỡng trong quan hệ",
       "Sau Chiến tranh Lạnh, giữa sáu chủ thể được xét chưa hình thành liên minh phòng thủ chính thức mới và chưa xảy ra chiến tranh trực tiếp quy mô lớn.",
-      "NATO mở rộng thành viên. Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 quy định liên hệ và tham vấn."
+      "NATO mở rộng thành viên trong khuôn khổ liên minh đã có. Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung."
     ],
     [
       "Liên kết linh hoạt theo vấn đề",
@@ -184,7 +193,7 @@ window.QDATA[9] = {
     [
       "Tính khép kín",
       "Hai hệ thống kinh tế gần như tách biệt",
-      "Phụ thuộc chéo nhau sâu sắc"
+      "Mức độ tuỳ thuộc lẫn nhau cao trong nhiều lĩnh vực"
     ],
     [
       "Cấu trúc bên trong",
@@ -194,7 +203,7 @@ window.QDATA[9] = {
     [
       "Thành viên",
       "Hiếm khi ở cả hai phía; không liên kết là lựa chọn thứ ba",
-      "Chồng lấn: Ấn Độ ở Bộ Tứ và BRICS; Thổ Nhĩ Kỳ ở NATO và là đối tác đối thoại của SCO"
+      "Ấn Độ tham gia cả Bộ tứ và BRICS. Thổ Nhĩ Kỳ gia nhập NATO năm 1952 và được SCO trao quy chế đối tác đối thoại năm 2012. Ngày 1/9/2025, SCO quyết định hợp nhất quy chế quan sát viên và đối tác đối thoại thành quy chế đối tác."
     ]
   ],
   "tiers": [
@@ -258,13 +267,28 @@ window.QDATA[9] = {
         "rows": null,
         "ref": "features",
         "first": true
-      }
+      },
+      "sources": [
+        "cl14",
+        "clcn",
+        "rusLink",
+        "D.alliance.2",
+        "aircraft"
+      ]
     },
     {
       "h3": "Vì sao cùng một cặp nước có thể vừa hợp tác vừa cạnh tranh?"
     },
     {
       "widget": "twogoals"
+    },
+    {
+      "callout": "<b>Đồng quản trị về khí hậu.</b> Năm 2014, Mỹ và Trung Quốc cùng công bố mục tiêu giảm phát thải và chuyển đổi năng lượng tại Bắc Kinh. Việc công bố trước giúp các bên khác dự liệu mức đóng góp của hai nước, tạo thuận lợi cho đàm phán tại Paris năm 2015. Ngày 3/9/2016, hai nước cùng nộp văn kiện tham gia Thỏa thuận Paris.",
+      "sources": [
+        "cl14",
+        "clcn",
+        "cl16"
+      ]
     },
     {
       "table": {
@@ -275,7 +299,11 @@ window.QDATA[9] = {
         "rows": null,
         "ref": "reasons",
         "first": true
-      }
+      },
+      "sources": [
+        "wa",
+        "snyd"
+      ]
     },
     {
       "table": {
@@ -307,7 +335,14 @@ window.QDATA[9] = {
         "rows": null,
         "ref": "compareCold",
         "first": true
-      }
+      },
+      "sources": [
+        "tur52",
+        "turSco",
+        "sco25",
+        "g20au",
+        "g20members"
+      ]
     },
     {
       "widget": "tiers"
@@ -321,6 +356,15 @@ window.QDATA[9] = {
     {
       "cases": [
         [
+          "Mỹ – Trung Quốc và đồng quản trị khí hậu",
+          6,
+          [
+            12,
+            13,
+            14
+          ]
+        ],
+        [
           "Liên minh có từ trước",
           8,
           [
@@ -329,10 +373,26 @@ window.QDATA[9] = {
           ]
         ],
         [
+          "Lưỡng nan liên minh",
+          9,
+          [
+            15,
+            16
+          ]
+        ],
+        [
           "Tham vấn Trung Quốc – Nga",
           10,
           [
-            9
+            9,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
           ]
         ],
         [
@@ -341,7 +401,9 @@ window.QDATA[9] = {
           [
             5,
             6,
-            10
+            10,
+            25,
+            26
           ]
         ],
         [
@@ -363,7 +425,7 @@ window.QDATA[9] = {
       "widget": "pairs"
     },
     {
-      "china": "So sánh hai cặp ở giai đoạn gần đây. Trung Quốc và Nga phối hợp sâu hơn về năng lượng nhưng hiệp ước năm 2001 chỉ quy định tham vấn khi có đe dọa an ninh. Trung Quốc và Ấn Độ tranh chấp biên giới nhưng vẫn cùng tham gia BRICS và SCO. Mức độ hợp tác thay đổi theo vấn đề và nghĩa vụ mà các bên chấp nhận."
+      "china": "Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung. Điều 9 Hiệp ước năm 2001 yêu cầu liên hệ và tham vấn khi có tình huống đe dọa an ninh theo quy định của hiệp ước. Trung Quốc và Ấn Độ có tranh chấp biên giới nhưng vẫn cùng tham gia BRICS và SCO. Để đánh giá mức cam kết, cần xét cả nội dung phối hợp lẫn nghĩa vụ mà các bên chấp nhận."
     },
     {
       "h": "V. Kết luận"
@@ -451,7 +513,7 @@ window.QDATA[9] = {
   ],
   "us": {
     "topic": "Một cặp quan hệ, ba lát cắt",
-    "text": "Mỹ và Trung Quốc đàm phán về việc gia nhập WTO trong thập niên 1990. Sau khi Trung Quốc gia nhập năm 2001, thương mại mở rộng. Từ 2009, hai bên vừa phối hợp ở G20, vừa gia tăng cạnh tranh. Đối chiếu thuế quan năm 2018 với hợp tác khí hậu năm 2023 để thấy hai xu hướng cùng tồn tại.",
+    "text": "Mỹ và Trung Quốc đàm phán về việc gia nhập WTO trong thập niên 1990. Sau khi Trung Quốc gia nhập năm 2001, thương mại mở rộng. Từ 2009, hai bên vừa phối hợp ở G20, vừa gia tăng cạnh tranh. Tuyên bố khí hậu chung tại Bắc Kinh năm 2014 góp phần thúc đẩy đàm phán tại Paris. Cạnh tranh thương mại từ năm 2018 vẫn đi cùng hợp tác khí hậu ở Sunnylands năm 2023.",
     "limit": "Tham gia cùng một tổ chức không tự động chứng minh hợp tác. Hãy chỉ ra hai bên đã điều chỉnh chính sách hoặc cùng thống nhất làm gì. Liên minh Mỹ – Nhật vẫn tồn tại, trong khi quan hệ Mỹ – Ấn có hình thức khác.",
     "refs": [
       "wtoCN",
@@ -508,6 +570,66 @@ window.QDATA[9] = {
       [
         "USTR · Thỏa thuận Mỹ – EU về máy bay dân dụng tháng 6/2021",
         "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2021/june/ustr-announces-joint-us-eu-cooperative-framework-large-civil-aircraft"
+      ],
+      [
+        "Mỹ và Trung Quốc · Tuyên bố chung về biến đổi khí hậu tại Bắc Kinh ngày 12/11/2014",
+        "https://obamawhitehouse.archives.gov/the-press-office/2014/11/11/us-china-joint-announcement-climate-change"
+      ],
+      [
+        "Bộ Ngoại giao Trung Quốc · Tuyên bố chung về khí hậu và tiến trình Paris",
+        "https://www.mfa.gov.cn/mfa_eng/zy/gb/202405/t20240531_11367321.html"
+      ],
+      [
+        "UNFCCC · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris ngày 3/9/2016",
+        "https://unfccc.int/news/china-and-us-bring-early-paris-entry-into-force-big-step-closer"
+      ],
+      [
+        "Stephen Walt · The Origins of Alliances, 1987",
+        "https://web.stanford.edu/class/ips198/docs/Walt.pdf#page=10"
+      ],
+      [
+        "Glenn Snyder · Thế lưỡng nan trong liên minh, 1984",
+        "https://www.cambridge.org/core/journals/world-politics/article/abs/security-dilemma-in-alliance-politics/681B1AF11D96E61995028026205CE783"
+      ],
+      [
+        "Chính phủ Trung Quốc · Thông cáo chung Trung Quốc – Nga tháng 8/2024 về nguyên tắc không liên minh",
+        "https://english.www.gov.cn/news/202408/22/content_WS66c63422c6d0868f4e8ea242.html"
+      ],
+      [
+        "Australia · Hội nghị cấp cao Bộ tứ năm 2024",
+        "https://www.pm.gov.au/media/2024-quad-leaders-summit"
+      ],
+      [
+        "Cơ quan Đối ngoại EU · Cơ chế hợp tác của Đối tác chiến lược EU – Ấn Độ",
+        "https://www.eeas.europa.eu/sites/default/files/eu_india_factsheet.pdf#page=1"
+      ],
+      [
+        "Nhà Trắng · Điều chỉnh quan hệ Mỹ – Nga thời Tổng thống Obama",
+        "https://obamawhitehouse.archives.gov/the-press-office/us-russia-relations-reset-fact-sheet"
+      ],
+      [
+        "Tổng Thư ký Liên Hợp Quốc · New START hết hiệu lực ngày 5/2/2026",
+        "https://www.un.org/sg/en/content/sg/statements/2026-02-05/statement-the-secretary-general-the-occasion-of-the-expiration-of-the-treaty-measures-for-the-further-reduction-and-limitation-of-strategic-offensive-arms-%28new-start%29"
+      ],
+      [
+        "Bộ Thương mại Trung Quốc · Tham vấn tại Kuala Lumpur và cuộc gặp Busan, 31/10/2025",
+        "https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2025/art_d3b018b922a4458989e43a46a04be6fe.html"
+      ],
+      [
+        "Nhà Trắng · Kết quả thương mại sau cuộc gặp Busan, công bố tháng 11/2025",
+        "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/"
+      ],
+      [
+        "Bộ Ngoại giao Trung Quốc · Cuộc gặp Thâm Quyến tháng 11/2026",
+        "https://www.mfa.gov.cn/eng./xw/zyxw/202611/t20261119_12063139.html"
+      ],
+      [
+        "Tuyên bố New Delhi của G20 năm 2023 · Liên minh châu Phi",
+        "https://www.mea.gov.in/Images/CPV/G20-New-Delhi-Leaders-Declaration.pdf#page=31"
+      ],
+      [
+        "Bộ Ngoại giao Canada · Thành phần G20",
+        "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng"
       ]
     ]
   }

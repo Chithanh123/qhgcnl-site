@@ -266,6 +266,7 @@ $("#source-btn").onclick=sources;
       }
       else if (b.media) (mediaRoot || root).appendChild(QH.mediaGrid(b.media));
       else if (b.china) root.appendChild(QH.chinaBox(b.china+QH.chinaEvidence(n)));
+      if (b.sources) root.appendChild(el("p", "small", QH.doc(b.sources, "Nguồn đối chiếu")));
     });
   }
   // The third outline field is the last paragraph, numbered from one.
@@ -273,7 +274,12 @@ $("#source-btn").onclick=sources;
     const items=QDATA[n].outline;
     const start=part===1?0:items[part-2][2], [title,,end]=items[part-1];
     const range=start+1===end?String(end):[start+1,end].join("–");
-    const body=READINGS[n].slice(start,end).map(s=>"<p>"+esc(s)+"</p>").join("");
+    const q=QDATA[n];
+    const sources=new Map(q.blocks.flatMap(b=>b.cases||[]).map(([,paragraph,ids])=>[paragraph,ids]));
+    const body=READINGS[n].slice(start,end).map((s,i)=>{
+      const ids=sources.get(start+i+1);
+      return "<p>"+esc(s)+(ids?QH.cite(ids.map(id=>q.review.reading[id-1])):"")+"</p>";
+    }).join("");
     return {title:esc(title),range,body};
   }
   function practiceReading({n,part,us,china,review}) {
@@ -335,6 +341,7 @@ $("#source-btn").onclick=sources;
           if (o.ok) { S.right++; S.streak++; g("msg").innerHTML = "Đúng — <span class='muted'>" + q.why + "</span>"; g("msg").classList.add("granted"); }
           else { b.classList.remove("right"); b.classList.add("wrong"); S.streak = 0; S.lives--; g("msg").innerHTML = "Chưa đúng — <span class='muted'>" + q.why + "</span>"; g("msg").classList.add("denied"); }
           $$(".ans", g("a")).forEach(function (x) { if (!x.classList.contains("right") && !x.classList.contains("wrong")) x.classList.add("dim"); });
+          if(q.sources) g("msg").append(el("span","",QH.doc(q.sources)));
           g("msg").append(practiceReading(q));
           stats(); g("next").style.display = "inline-block"; g("next").textContent=S.i+1>=S.deck.length||S.lives<=0?"Xem kết quả":"Tiếp theo"; g("next").focus({preventScroll:true});
         });
@@ -489,6 +496,7 @@ function practice(presetN){
       shuffle(poolFor(window.CARDS,n)).forEach(function (c) {
         const unit=el("div","study-card");
         unit.append(QH.flip(esc(c.f) + '<span class="en">' + esc(c.e) + "</span>", esc(c.b)),practiceReading(c));
+        if(c.sources) unit.append(el("div","small",QH.doc(c.sources)));
         cHolder.appendChild(unit);
       });
     }

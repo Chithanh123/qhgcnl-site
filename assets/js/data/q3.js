@@ -4,7 +4,7 @@ window.QDATA[3] = {
   "short": "Đặc trưng CSĐN",
   "title": "Chính sách đối ngoại của các nước lớn có những đặc trưng gì?",
   "time": "7–9 phút",
-  "tldr": "Bối cảnh quốc tế tạo cơ hội và ràng buộc, lợi ích định hướng mục tiêu, còn sức mạnh quyết định những phương án khả thi. <b>Phần dư sức mạnh</b> cho phép nước lớn theo đuổi mục tiêu rộng hơn nhu cầu an ninh trước mắt. Có bốn đặc trưng. Một là mong muốn định hình trật tự. Hai là khả năng kết hợp nhiều công cụ để xây dựng và duy trì quy tắc. Ba là phải dự liệu đối tác đáp trả hoặc tìm đối trọng. Bốn là chính trị trong nước ảnh hưởng đến lựa chọn, như việc Mỹ ký TPP năm 2016 rồi rút năm 2017. Với Trung Quốc, cần đối chiếu ưu tiên ổn định trong nước với hành động đối ngoại và phản ứng của các nước trong khu vực.",
+  "tldr": "Bối cảnh quốc tế tạo cơ hội và ràng buộc, lợi ích định hướng mục tiêu, còn sức mạnh quyết định những phương án khả thi. <b>Phần dư sức mạnh</b> cho phép nước lớn theo đuổi mục tiêu rộng hơn nhu cầu an ninh trước mắt. Có bốn đặc trưng. Một là mong muốn định hình trật tự. Hai là khả năng kết hợp nhiều công cụ để xây dựng và duy trì quy tắc. Ba là phải dự liệu đối tác đáp trả hoặc tìm đối trọng. Bốn là chính trị trong nước ảnh hưởng đến lựa chọn, như việc Mỹ ký TPP năm 2016 rồi rút năm 2017. Với Trung Quốc, cần đối chiếu ưu tiên ổn định trong nước với hành động đối ngoại và phản ứng của các nước trong khu vực. Sau khi Mỹ rút khỏi TPP, 11 nước còn lại ký CPTPP năm 2018.",
   "keywords": [
     "phần dư sức mạnh",
     "tư duy bá quyền",
@@ -28,7 +28,7 @@ window.QDATA[3] = {
         "Mục tiêu định hình trật tự. Đàm phán thương mại còn là dịp xây dựng tiêu chuẩn lâu dài. Nguyễn Vũ Tùng lưu ý nguy cơ coi nhẹ lợi ích của bên yếu hơn trong quan hệ bất đối xứng.",
         "Công cụ đặt và giữ luật chơi. Barnett và Duvall phân biệt quyền lực cưỡng chế, thể chế, cấu trúc và kiến tạo. Cùng một nguồn lực có thể tác động qua các cơ chế khác nhau.",
         "Khả năng bị đáp trả. Đối tác có thể điều chỉnh chính sách, tìm nguồn thay thế hoặc liên kết với bên thứ ba, làm thay đổi chi phí của sáng kiến ban đầu.",
-        "Chính trị trong nước chi phối lựa chọn. Mỹ ký TPP năm 2016 rồi rút năm 2017 khi chính quyền thay đổi."
+        "Chính trị trong nước chi phối lựa chọn. Mỹ ký TPP năm 2016 rồi rút năm 2017 khi chính quyền thay đổi. Mười một nước còn lại ký CPTPP năm 2018."
       ],
       9
     ],
@@ -188,7 +188,11 @@ window.QDATA[3] = {
       "p": "Barnett và Duvall (2005) xem xét hai vấn đề. Quyền lực vận hành qua tương tác giữa các chủ thể hay qua những quan hệ xã hội tạo nên vị trí và năng lực của họ? Quan hệ đó trực tiếp, cụ thể hay gián tiếp, lan tỏa? Bốn dạng quyền lực có thể cùng hiện diện trong một trường hợp."
     },
     {
-      "widget": "mechanisms"
+      "widget": "mechanisms",
+      "sources": [
+        "cptpp",
+        "cptppVN"
+      ]
     },
     {
       "h3": "Chi phí vận hành qua ví dụ thực tế"
@@ -245,6 +249,15 @@ window.QDATA[3] = {
     },
     {
       "cases": [
+        [
+          "Mỹ rút khỏi TPP và lựa chọn của 11 nước",
+          9,
+          [
+            11,
+            12,
+            9
+          ]
+        ],
         [
           "Ưu tiên trong nước",
           10,
@@ -347,7 +360,7 @@ window.QDATA[3] = {
   "us": {
     "topic": "Mỹ tái cân bằng sang châu Á để làm gì?",
     "text": "Dưới thời Obama, Mỹ ưu tiên hiện diện lâu dài ở châu Á, củng cố liên minh, tham gia các cơ chế do ASEAN dẫn dắt và thúc đẩy TPP. Mục tiêu gồm tiếp cận thị trường, duy trì vai trò dẫn dắt và ứng phó với thay đổi tương quan khu vực.",
-    "limit": "Mỹ ký TPP năm 2016 rồi rút năm 2017. Phản ứng trong nước có thể làm thay đổi công cụ đối ngoại ngay cả khi lợi ích dài hạn tại khu vực vẫn còn.",
+    "limit": "Mỹ ký TPP năm 2016 rồi rút năm 2017. Phản ứng trong nước có thể làm thay đổi công cụ đối ngoại ngay cả khi lợi ích dài hạn tại khu vực vẫn còn. Sau khi Mỹ rút khỏi TPP, 11 nước còn lại ký CPTPP ngày 8/3/2018. Hiệp định có hiệu lực với sáu nước đầu tiên ngày 30/12/2018 và với Việt Nam ngày 14/1/2019.",
     "refs": [
       "asia",
       "tp",
@@ -399,6 +412,14 @@ window.QDATA[3] = {
       [
         "Nhà Trắng · Rút khỏi TPP năm 2017",
         "https://trumpwhitehouse.archives.gov/presidential-actions/presidential-memorandum-regarding-withdrawal-united-states-trans-pacific-partnership-negotiations-agreement/"
+      ],
+      [
+        "Bộ Ngoại giao và Thương mại New Zealand · Ngày ký, phê chuẩn và có hiệu lực của CPTPP",
+        "https://www.mfat.govt.nz/en/about-us/who-we-are/treaties/comprehensive-and-progressive-agreement-for-tpp"
+      ],
+      [
+        "New Zealand · Sáu thành viên đầu tiên thực thi CPTPP",
+        "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp/common-questions"
       ]
     ]
   }

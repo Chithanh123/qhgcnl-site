@@ -2,9 +2,9 @@ window.CHINA = {
   "title": "Trung Quốc và các nước lớn",
   "intro": "Năm 2001, Trung Quốc gia nhập WTO. Mười lăm năm sau, Ngân hàng Đầu tư Cơ sở hạ tầng châu Á do Bắc Kinh đề xuất đi vào hoạt động. Điều gì giúp một nước từng cần vốn đầu tư từ bên ngoài trở thành bên khởi xướng một ngân hàng đa phương?",
   "stages": [
-    ["1991–2000", "Giữ môi trường ổn định để phát triển", "Thỏa thuận với Ấn Độ năm 1993 và 1996 góp phần quản lý bất đồng biên giới. Khủng hoảng eo biển Đài Loan năm 1995–1996 làm gia tăng nghi kỵ với Mỹ. Tuy vậy, đến năm 1999, Bắc Kinh và Washington đạt thỏa thuận về tiếp cận thị trường trong quá trình đàm phán gia nhập WTO."],
-    ["2001–2008", "Tận dụng cơ hội từ hội nhập", "Ngày 11/12/2001, Trung Quốc trở thành thành viên thứ 143 của WTO. Doanh nghiệp nước ngoài tìm đến thị trường và cơ sở sản xuất ở Trung Quốc. Bắc Kinh cùng Moskva và bốn nước Trung Á lập Tổ chức Hợp tác Thượng Hải năm 2001, rồi chủ trì đàm phán sáu bên từ năm 2003. Hội nhập kinh tế và ngoại giao khu vực cùng mở rộng."],
-    ["Từ 2008", "Chủ động định hình môi trường quốc tế", "Khủng hoảng tài chính 2008 đánh dấu bước ngoặt. Năm 2010, GDP danh nghĩa Trung Quốc đạt khoảng 6,19 nghìn tỷ USD, vượt Nhật Bản ở mức 5,81 nghìn tỷ USD. Bắc Kinh đề xuất Vành đai và Con đường năm 2013, rồi cùng các nước khác sáng lập AIIB. Trong khi Nga xích lại gần Trung Quốc, Mỹ kiểm soát xuất khẩu công nghệ và EU tìm cách giảm phụ thuộc vào một số chuỗi cung ứng."]
+    ["1991–2000","Giữ môi trường ổn định để phát triển","Thỏa thuận với Ấn Độ năm 1993 và 1996 góp phần quản lý bất đồng biên giới. Khủng hoảng eo biển Đài Loan năm 1995–1996 làm gia tăng nghi kỵ với Mỹ. Tuy vậy, đến năm 1999, Bắc Kinh và Washington đạt thỏa thuận về tiếp cận thị trường trong quá trình đàm phán gia nhập WTO."],
+    ["2001–2008","Tận dụng cơ hội từ hội nhập","Ngày 11/12/2001, Trung Quốc trở thành thành viên thứ 143 của WTO. Doanh nghiệp nước ngoài tìm đến thị trường và cơ sở sản xuất ở Trung Quốc. Bắc Kinh cùng Moskva và bốn nước Trung Á lập Tổ chức Hợp tác Thượng Hải năm 2001, rồi chủ trì đàm phán sáu bên từ năm 2003. Hội nhập kinh tế và ngoại giao khu vực cùng mở rộng."],
+    ["Từ 2008","Chủ động định hình môi trường quốc tế","Khủng hoảng tài chính 2008 đánh dấu bước ngoặt. Năm 2010, GDP danh nghĩa Trung Quốc đạt khoảng 6,19 nghìn tỷ USD, vượt Nhật Bản ở mức 5,81 nghìn tỷ USD. Bắc Kinh đề xuất Vành đai và Con đường năm 2013, rồi cùng các nước khác sáng lập AIIB. Trong khi Nga xích lại gần Trung Quốc, Mỹ kiểm soát xuất khẩu công nghệ và EU tìm cách giảm phụ thuộc vào một số chuỗi cung ứng. Tuyên bố chung Mỹ – Trung Quốc về khí hậu năm 2014 và việc cùng nộp văn kiện tham gia Thỏa thuận Paris năm 2016 cho thấy khả năng phối hợp trong một lĩnh vực cụ thể."]
   ],
   "gdp": [
     [1991, 0.385, 3.725, 6.158],
@@ -44,42 +44,13 @@ window.CHINA = {
     [2025, 19.498, 4.435, 30.77]
   ],
   "cases": [
-    {
-      "title": "Động lực trong nước",
-      "text": "Trong mô hình mười vòng tròn đồng tâm, Kevin Rudd đặt việc duy trì quyền lãnh đạo của Đảng Cộng sản Trung Quốc ở trung tâm, tiếp đó là thống nhất quốc gia và phát triển kinh tế. Nghiên cứu của Kang, Wong và Chan năm 2025 về diễn ngôn chính trị Trung Quốc cũng nhấn mạnh ổn định chế độ. Đây là hai cách lý giải ưu tiên của lãnh đạo, cần đối chiếu với hành vi thực tế.",
-      "question": "Tại sao mục tiêu ổn định trong nước có thể khiến chính sách đối ngoại cứng rắn hơn?",
-      "answer": "Một nhượng bộ về vấn đề lãnh thổ có thể khiến lãnh đạo chịu sức ép trong nước. Ngược lại, căng thẳng kéo dài có thể ảnh hưởng đến đầu tư và việc làm. Cần nêu cả hai chi phí trước khi dự đoán phản ứng của Bắc Kinh."
-    },
-    {
-      "title": "Đậu tương Mỹ và thương chiến 2018",
-      "text": "Năm 2017, trước đợt tăng thuế, Mỹ nhập khoảng 505 tỷ USD hàng hóa từ Trung Quốc nhưng chỉ xuất khoảng 130 tỷ USD sang Trung Quốc. Bắc Kinh có ít hàng nhập từ Mỹ hơn để đánh thuế đối ứng. Ngày 6/7/2018, Trung Quốc áp thêm thuế 25% lên đậu tương Mỹ.",
-      "question": "Trung Quốc bị động hay chủ động trong trường hợp này?",
-      "answer": "Bắc Kinh phải phản ứng trước quyết định của Washington, nhưng tự chọn mặt hàng có tác động lớn đến người bán Mỹ. Doanh nghiệp nhập khẩu Trung Quốc cũng chịu chi phí khi phải đổi nguồn hàng. Đó là giới hạn của việc dùng phụ thuộc kinh tế để gây sức ép."
-    },
-    {
-      "title": "Cạnh tranh công nghệ và hợp tác khí hậu",
-      "text": "Mỹ hạn chế xuất khẩu một số chip tiên tiến sang Trung Quốc năm 2022. Tháng 11/2023, hai nước công bố Tuyên bố Sunnylands về hợp tác khí hậu và nhất trí nối lại liên lạc quân sự cấp cao tại cuộc gặp riêng ở California. Tháng 4/2025, Trung Quốc kiểm soát xuất khẩu một số đất hiếm và nam châm, khiến nhiều hãng ô tô nước ngoài gặp khó.",
-      "question": "Đối thoại cấp cao có chứng minh cạnh tranh đã kết thúc?",
-      "answer": "Các cuộc gặp tại Woodside năm 2023, Busan năm 2025 và Thâm Quyến ngày 19/11/2026 cho thấy hai bên muốn duy trì liên lạc. Để đánh giá cạnh tranh đã thay đổi đến đâu, cần kiểm tra việc thực hiện cam kết và các biện pháp cụ thể về thương mại, công nghệ và an ninh."
-    },
-    {
-      "title": "Trung Quốc đã là siêu cường?",
-      "text": "Năm 2025, GDP danh nghĩa Trung Quốc khoảng 19,5 nghìn tỷ USD, so với 30,8 nghìn tỷ USD của Mỹ. SIPRI ước tính chi tiêu quân sự Trung Quốc là 336 tỷ USD, còn Mỹ chi 954 tỷ USD. Trung Quốc có ảnh hưởng toàn cầu về sản xuất và thương mại. Để đánh giá khả năng dẫn dắt hệ thống, cần xem thêm tài chính, công nghệ và khả năng duy trì hợp tác với đối tác.",
-      "question": "Đà tăng trưởng chậm lại có đồng nghĩa với ảnh hưởng suy giảm?",
-      "answer": "Cần phân biệt tốc độ tăng với quy mô tích lũy. Ngay cả khi tốc độ tăng chậm lại, tổng sản lượng vẫn có thể tăng. So sánh quy mô kinh tế cần nói rõ phương pháp tính. So sánh vị thế còn phải xét khả năng tác động tới quyết định của các đối tác và duy trì cam kết ở nhiều khu vực."
-    },
-    {
-      "title": "Nga – Trung có phải là liên minh?",
-      "text": "Năm 2024, thương mại Trung Quốc – Nga đạt 244,8 tỷ USD theo thống kê Trung Quốc. Hai nước cũng phối hợp trong BRICS và SCO. Mức độ tuỳ thuộc lẫn nhau có thể bất đối xứng do mỗi bên có số đối tác thay thế khác nhau.",
-      "question": "Nên dùng tiêu chí nào để phân biệt phối hợp chiến lược với liên minh phòng thủ?",
-      "answer": "Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 yêu cầu liên hệ và tham vấn khi an ninh bị đe dọa. Điều khoản này không đặt ra nghĩa vụ phòng thủ chung. Trong phạm vi sáu chủ thể trên bản đồ, từ sau Chiến tranh Lạnh chưa hình thành liên minh phòng thủ chính thức mới giữa họ. Việc mở rộng NATO là sự phát triển của một liên minh đã có."
-    },
-    {
-      "title": "Việt Nam, Biển Đông và hợp tác kinh tế",
-      "text": "Năm 2025, Việt Nam xuất sang Trung Quốc 70,4 tỷ USD hàng hóa và nhập 186 tỷ USD, tổng cộng 256,4 tỷ USD. RCEP tạo điều kiện để doanh nghiệp Việt Nam kết nối với thị trường và nguồn nguyên liệu Trung Quốc. Tại Biển Đông, Việt Nam chủ trương giải quyết hòa bình tranh chấp trên cơ sở luật pháp quốc tế, trong đó có UNCLOS 1982. Việt Nam có thể duy trì hợp tác thương mại đồng thời bảo vệ quyền và lợi ích hợp pháp trên biển.",
-      "question": "Phán quyết ngày 12/7/2016 trong vụ Philippines kiện Trung Quốc đã giải quyết những gì?",
-      "answer": "Hội đồng trọng tài theo Phụ lục VII UNCLOS bác cơ sở pháp lý cho quyền lịch sử đối với tài nguyên trong đường chín đoạn ở phần vượt quá giới hạn do Công ước quy định. Hội đồng không xác định chủ quyền lãnh thổ đối với đảo và không phân định biển. Trung Quốc bác bỏ phán quyết. Cần phân biệt nội dung phán quyết với phản ứng chính trị của các bên."
-    }
+    {"title":"Động lực trong nước","text":"Trong mô hình mười vòng tròn đồng tâm, Kevin Rudd đặt việc duy trì quyền lãnh đạo của Đảng Cộng sản Trung Quốc ở trung tâm, tiếp đó là thống nhất quốc gia và phát triển kinh tế. Nghiên cứu của Kang, Wong và Chan năm 2025 về diễn ngôn chính trị Trung Quốc cũng nhấn mạnh ổn định chế độ. Đây là hai cách lý giải ưu tiên của lãnh đạo, cần đối chiếu với hành vi thực tế.","question":"Tại sao mục tiêu ổn định trong nước có thể khiến chính sách đối ngoại cứng rắn hơn?","answer":"Một nhượng bộ về vấn đề lãnh thổ có thể khiến lãnh đạo chịu sức ép trong nước. Ngược lại, căng thẳng kéo dài có thể ảnh hưởng đến đầu tư và việc làm. Cần nêu cả hai chi phí trước khi dự đoán phản ứng của Bắc Kinh."},
+    {"title":"Đậu tương Mỹ và thương chiến 2018","text":"Năm 2017, trước đợt tăng thuế, Mỹ nhập khoảng 505 tỷ USD hàng hóa từ Trung Quốc nhưng chỉ xuất khoảng 130 tỷ USD sang Trung Quốc. Bắc Kinh có ít hàng nhập từ Mỹ hơn để đánh thuế đối ứng. Ngày 6/7/2018, Trung Quốc áp thêm thuế 25% lên đậu tương Mỹ.","question":"Trung Quốc bị động hay chủ động trong trường hợp này?","answer":"Bắc Kinh phải phản ứng trước quyết định của Washington, nhưng tự chọn mặt hàng có tác động lớn đến người bán Mỹ. Doanh nghiệp nhập khẩu Trung Quốc cũng chịu chi phí khi phải đổi nguồn hàng. Đó là giới hạn của việc dùng phụ thuộc kinh tế để gây sức ép."},
+    {"title":"Cạnh tranh công nghệ và hợp tác khí hậu","text":"Mỹ hạn chế xuất khẩu một số chip tiên tiến sang Trung Quốc năm 2022. Tháng 11/2023, hai nước công bố Tuyên bố Sunnylands về hợp tác khí hậu và nhất trí nối lại liên lạc quân sự cấp cao tại cuộc gặp riêng ở California. Tháng 4/2025, Trung Quốc kiểm soát xuất khẩu một số đất hiếm và nam châm, khiến nhiều hãng ô tô nước ngoài gặp khó.","question":"Đối thoại cấp cao có chứng minh cạnh tranh đã kết thúc?","answer":"Các cuộc gặp tại Woodside năm 2023, Busan năm 2025 và Thâm Quyến ngày 19/11/2026 cho thấy hai bên muốn duy trì liên lạc. Để đánh giá cạnh tranh đã thay đổi đến đâu, cần kiểm tra việc thực hiện cam kết và các biện pháp cụ thể về thương mại, công nghệ và an ninh."},
+    {"title":"Trung Quốc đã là siêu cường?","text":"Năm 2025, GDP danh nghĩa Trung Quốc khoảng 19,5 nghìn tỷ USD, so với 30,8 nghìn tỷ USD của Mỹ. SIPRI ước tính chi tiêu quân sự Trung Quốc là 336 tỷ USD, còn Mỹ chi 954 tỷ USD. Trung Quốc có ảnh hưởng toàn cầu về sản xuất và thương mại. Để đánh giá khả năng dẫn dắt hệ thống, cần xem thêm tài chính, công nghệ và khả năng duy trì hợp tác với đối tác.","question":"Đà tăng trưởng chậm lại có đồng nghĩa với ảnh hưởng suy giảm?","answer":"Cần phân biệt tốc độ tăng với quy mô tích lũy. Ngay cả khi tốc độ tăng chậm lại, tổng sản lượng vẫn có thể tăng. So sánh quy mô kinh tế cần nói rõ phương pháp tính. So sánh vị thế còn phải xét khả năng tác động tới quyết định của các đối tác và duy trì cam kết ở nhiều khu vực."},
+    {"title":"Nga – Trung Quốc thuộc mức hợp tác nào?","text":"Năm 2024, thương mại Trung Quốc – Nga đạt 244,8 tỷ USD theo thống kê Trung Quốc. Hai nước cũng phối hợp trong BRICS và SCO. Mức độ tuỳ thuộc lẫn nhau có thể bất đối xứng do mỗi bên có số đối tác thay thế khác nhau.","question":"Nên dùng tiêu chí nào để phân biệt phối hợp chiến lược với liên minh phòng thủ?","answer":"Hai nước thuộc mức liên kết vì phối hợp chiến lược mà không cam kết phòng thủ chung. Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 yêu cầu liên hệ và tham vấn khi an ninh bị đe dọa. Điều khoản này không đặt ra nghĩa vụ phòng thủ chung. Trong phạm vi sáu chủ thể trên bản đồ, từ sau Chiến tranh Lạnh chưa hình thành liên minh phòng thủ chính thức mới giữa họ. Việc mở rộng NATO là sự phát triển của một liên minh đã có."},
+    {"title":"Việt Nam, Biển Đông và hợp tác kinh tế","text":"Năm 2025, Việt Nam xuất sang Trung Quốc 70,4 tỷ USD hàng hóa và nhập 186 tỷ USD, tổng cộng 256,4 tỷ USD. RCEP tạo điều kiện để doanh nghiệp Việt Nam kết nối với thị trường và nguồn nguyên liệu Trung Quốc. Tại Biển Đông, Việt Nam chủ trương giải quyết hòa bình tranh chấp trên cơ sở luật pháp quốc tế, trong đó có UNCLOS 1982. Việt Nam có thể duy trì hợp tác thương mại đồng thời bảo vệ quyền và lợi ích hợp pháp trên biển.","question":"Phán quyết ngày 12/7/2016 trong vụ Philippines kiện Trung Quốc đã giải quyết những gì?","answer":"Hội đồng trọng tài theo Phụ lục VII UNCLOS bác cơ sở pháp lý cho quyền lịch sử đối với tài nguyên trong đường chín đoạn ở phần vượt quá giới hạn do Công ước quy định. Hội đồng không xác định chủ quyền lãnh thổ đối với đảo và không phân định biển. Trung Quốc bác bỏ phán quyết. Cần phân biệt nội dung phán quyết với phản ứng chính trị của các bên."},
+    {"title":"Mỹ – Trung Quốc và quản trị khí hậu","text":"Ngày 12/11/2014 tại Bắc Kinh, Mỹ và Trung Quốc công bố Tuyên bố chung về biến đổi khí hậu. Mỹ đặt mục tiêu giảm phát thải khí nhà kính toàn nền kinh tế từ 26% đến 28% vào năm 2025 so với 2005. Trung Quốc đặt mục tiêu đạt đỉnh phát thải CO₂ vào khoảng năm 2030, phấn đấu sớm hơn, và đưa tỷ trọng năng lượng phi hóa thạch trong tiêu thụ năng lượng sơ cấp lên khoảng 20% vào năm 2030.","question":"Hai nước góp phần thế nào vào kết quả của Hội nghị Paris?","answer":"Đây là các mục tiêu công bố khi đó. Bằng cách cùng nêu phần việc của mình, hai bên giúp các nước khác dự liệu mức đóng góp của hai nền kinh tế lớn, giảm tâm lý chờ nhau hành động và tạo thuận lợi cho đàm phán tại Paris năm 2015. Đó là một biểu hiện của vai trò đồng quản trị vấn đề toàn cầu. Ngày 3/9/2016, hai nước cùng nộp văn kiện tham gia Thỏa thuận Paris. Đây là bước cụ thể để thỏa thuận sớm đạt ngưỡng có hiệu lực, với ít nhất 55 bên chiếm ít nhất 55% tổng phát thải khí nhà kính toàn cầu. Việc Mỹ rút khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026. Sự thay đổi này cho thấy giới hạn của phối hợp quốc tế khi ưu tiên trong nước thay đổi."}
   ],
   "media": [
     ["img", "wto-geneva.jpg", "Trụ sở WTO tại Geneva. Trung Quốc trở thành thành viên ngày 11/12/2001."],
@@ -123,44 +94,45 @@ window.CHINA = {
   "statRefs": ["C.1", "sip", "U.dollar", "aiib"],
   "statNote": "AIIB là ngân hàng đa phương do Trung Quốc đề xuất. Số dự án do ngân hàng phê duyệt phản ánh hoạt động của cả thể chế.",
   "channels": [
-    ["Thương mại", "Thị trường lớn tạo ảnh hưởng như thế nào?", "Theo Cục Thống kê quốc gia Trung Quốc, năm 2025 nước này xuất khẩu 26.989 tỷ nhân dân tệ hàng hóa và nhập khẩu 18.479,5 tỷ. Tổng kim ngạch với các thành viên RCEP đạt 13.850,3 tỷ nhân dân tệ. Lợi ích từ việc tiếp cận thị trường và nguồn cung lớn giúp duy trì hợp tác dù còn bất đồng.", "Tổng kim ngạch không cho biết bên nào dễ tổn thương hơn. Cần xét từng mặt hàng, chi phí tìm nguồn thay thế và thời gian điều chỉnh."],
-    ["Tài chính", "Vì sao tỷ trọng GDP khác tỷ trọng tiền dự trữ?", "Năm 2010, GDP danh nghĩa Trung Quốc vượt Nhật Bản. Trong quý IV/2025, nhân dân tệ chiếm 1,95% dự trữ ngoại hối toàn cầu, trong khi tỷ trọng USD là 56,77%. Khả năng mua bán tài sản và thanh khoản của thị trường cũng ảnh hưởng đến lựa chọn đồng tiền dự trữ.", "Số liệu của IMF phản ánh cơ cấu dự trữ ngoại hối. Không thể dùng hai tỷ lệ này để suy ra tỷ trọng thanh toán trong thương mại song phương."],
-    ["Thể chế", "Từ gia nhập WTO đến cùng sáng lập AIIB", "Trung Quốc gia nhập WTO ngày 11/12/2001 và tham gia hệ thống quy tắc sẵn có. Năm 2016, AIIB đi vào hoạt động và phê duyệt 9 dự án. Năm 2025, con số này là 57. Hợp tác đồng tài trợ giữa AIIB và Ngân hàng Thế giới cho thấy một thể chế mới có thể bổ sung cho thể chế hiện hành.", "Muốn đánh giá ảnh hưởng riêng của Bắc Kinh cần xét biểu quyết và quyết định cụ thể. Số dự án được phê duyệt không đo số tiền đã giải ngân."],
-    ["Công nghệ", "Một khâu tập trung có thể ảnh hưởng đến cả chuỗi", "Theo IEA, năm 2024 Trung Quốc chiếm 60% sản lượng khai thác và 91% sản lượng tinh luyện đất hiếm dùng cho nam châm trên thế giới. Nước này cũng sản xuất 94% nam châm vĩnh cửu thiêu kết. Sau khi một số mặt hàng bị kiểm soát xuất khẩu tháng 4/2025, một số hãng ô tô ở nước ngoài phải giảm sản xuất.", "Tỷ trọng từng khâu có mẫu số khác nhau. Sức ép ngắn hạn còn có thể thúc đẩy đầu tư vào nguồn thay thế. Với một số thiết bị sản xuất bán dẫn, chính Trung Quốc cũng chịu hạn chế từ bên ngoài."],
-    ["Đối ngoại", "Từ ưu tiên trong nước đến hoạt động đối ngoại", "Nhu cầu phát triển và ổn định trong nước giúp giải thích lợi ích của kết nối hạ tầng qua sáng kiến Vành đai và Con đường từ năm 2013. Chủ trương tuần hoàn kép từ năm 2020 lấy thị trường trong nước làm chỗ dựa chính và phát huy sự hỗ trợ qua lại giữa thị trường trong nước và quốc tế.", "Kevin Rudd và nhóm Kang, Wong, Chan chú ý đến an ninh chính trị trong nước. Mearsheimer nhấn mạnh cạnh tranh vị thế ở châu Á. Muốn kiểm tra hai cách lý giải này cần đối chiếu với lựa chọn và phản ứng của đối tác."],
-    ["An ninh", "Khi nào các bên vẫn phối hợp?", "Trung Quốc, Mỹ, Nga và ba bên còn lại thống nhất Tuyên bố chung ngày 19/9/2005 tại Bắc Kinh về vấn đề hạt nhân trên bán đảo Triều Tiên. Năm 2006, Hội đồng Bảo an thông qua Nghị quyết 1718. Lợi ích chung giúp các nước lớn phối hợp ngay cả khi còn khác biệt về cách thức xử lý.", "Quan hệ đối tác và nghĩa vụ liên minh có phạm vi khác nhau. Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 quy định liên hệ và tham vấn trong những trường hợp nhất định. Hãy so sánh với Điều V Hiệp ước an ninh Mỹ – Nhật Bản."]
+    ["Thương mại","Thị trường lớn tạo ảnh hưởng như thế nào?","Theo Cục Thống kê quốc gia Trung Quốc, năm 2025 nước này xuất khẩu 26.989 tỷ nhân dân tệ hàng hóa và nhập khẩu 18.479,5 tỷ. Tổng kim ngạch với các thành viên RCEP đạt 13.850,3 tỷ nhân dân tệ. Lợi ích từ việc tiếp cận thị trường và nguồn cung lớn giúp duy trì hợp tác dù còn bất đồng.","Tổng kim ngạch không cho biết bên nào dễ tổn thương hơn. Cần xét từng mặt hàng, chi phí tìm nguồn thay thế và thời gian điều chỉnh."],
+    ["Tài chính","Vì sao tỷ trọng GDP khác tỷ trọng tiền dự trữ?","Năm 2010, GDP danh nghĩa Trung Quốc vượt Nhật Bản. Trong quý IV/2025, nhân dân tệ chiếm 1,95% dự trữ ngoại hối toàn cầu, trong khi tỷ trọng USD là 56,77%. Khả năng mua bán tài sản và thanh khoản của thị trường cũng ảnh hưởng đến lựa chọn đồng tiền dự trữ.","Số liệu của IMF phản ánh cơ cấu dự trữ ngoại hối. Không thể dùng hai tỷ lệ này để suy ra tỷ trọng thanh toán trong thương mại song phương."],
+    ["Thể chế","Từ gia nhập WTO đến cùng sáng lập AIIB","Trung Quốc gia nhập WTO ngày 11/12/2001 và tham gia hệ thống quy tắc sẵn có. Năm 2016, AIIB đi vào hoạt động và phê duyệt 9 dự án. Năm 2025, con số này là 57. Hợp tác đồng tài trợ giữa AIIB và Ngân hàng Thế giới cho thấy một thể chế mới có thể bổ sung cho thể chế hiện hành. Trong kế hoạch tài chính năm 2016 cho dự án nâng cấp các khu dân cư nghèo đô thị ở Indonesia, AIIB và Ngân hàng Thế giới mỗi bên dự kiến cấp 216,5 triệu USD. Hai ngân hàng cùng tài trợ 433 triệu USD trong tổng kinh phí dự kiến của dự án.","Muốn đánh giá ảnh hưởng riêng của Bắc Kinh cần xét biểu quyết và quyết định cụ thể. Số dự án được phê duyệt không đo số tiền đã giải ngân."],
+    ["Công nghệ","Một khâu tập trung có thể ảnh hưởng đến cả chuỗi","Theo IEA, năm 2024 Trung Quốc chiếm 60% sản lượng khai thác và 91% sản lượng tinh luyện đất hiếm dùng cho nam châm trên thế giới. Nước này cũng sản xuất 94% nam châm vĩnh cửu thiêu kết. Sau khi một số mặt hàng bị kiểm soát xuất khẩu tháng 4/2025, một số hãng ô tô ở nước ngoài phải giảm sản xuất.","Tỷ trọng từng khâu có mẫu số khác nhau. Sức ép ngắn hạn còn có thể thúc đẩy đầu tư vào nguồn thay thế. Với một số thiết bị sản xuất bán dẫn, chính Trung Quốc cũng chịu hạn chế từ bên ngoài."],
+    ["Đối ngoại","Từ ưu tiên trong nước đến hoạt động đối ngoại","Nhu cầu phát triển và ổn định trong nước giúp giải thích lợi ích của kết nối hạ tầng qua sáng kiến Vành đai và Con đường từ năm 2013. Chủ trương tuần hoàn kép từ năm 2020 lấy thị trường trong nước làm chỗ dựa chính và phát huy sự hỗ trợ qua lại giữa thị trường trong nước và quốc tế.","Kevin Rudd và nhóm Kang, Wong, Chan chú ý đến an ninh chính trị trong nước. Mearsheimer nhấn mạnh cạnh tranh vị thế ở châu Á. Muốn kiểm tra hai cách lý giải này cần đối chiếu với lựa chọn và phản ứng của đối tác."],
+    ["An ninh","Khi nào các bên vẫn phối hợp?","Trung Quốc, Mỹ, Nga và ba bên còn lại thống nhất Tuyên bố chung ngày 19/9/2005 tại Bắc Kinh về vấn đề hạt nhân trên bán đảo Triều Tiên. Năm 2006, Hội đồng Bảo an thông qua Nghị quyết 1718. Lợi ích chung giúp các nước lớn phối hợp ngay cả khi còn khác biệt về cách thức xử lý.","Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung. Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 quy định liên hệ và tham vấn trong những trường hợp nhất định. Có thể đối chiếu nghĩa vụ này với Điều V Hiệp ước an ninh Mỹ – Nhật Bản."]
   ],
   "channelRefs": [
-    ["mktcn", "C.17", "Q.5.1"],
-    ["C.1", "U.dollar", "U.fed"],
-    ["C.0", "C.2", "aiib", "Q.10.12"],
-    ["C.10", "U.bis", "Q.5.5"],
-    ["C.4", "C.5", "Q.3.6", "bri", "Q.5.3"],
-    ["Q.10.4", "Q.10.5", "D.alliance.2", "D.alliance.1"]
+    ["mktcn","C.17","Q.5.1"],
+    ["C.1","U.dollar","U.fed"],
+    ["C.0","C.2","aiib","Q.10.12","indoAIIB","indoUrban"],
+    ["C.10","U.bis","Q.5.5"],
+    ["C.4","C.5","Q.3.6","bri","Q.5.3"],
+    ["Q.10.4","Q.10.5","D.alliance.2","D.alliance.1","rusLink"]
   ],
   "stageRefs": [
-    ["C.16", "tw", "p98"],
-    ["C.0", "sco", "sgkor", "Q.10.4"],
-    ["fin08", "C.1", "bri", "C.2", "C.8", "C.14", "F.cn-ru"]
+    ["C.16","tw","p98"],
+    ["C.0","sco","sgkor","Q.10.4"],
+    ["fin08","C.1","bri","C.2","C.8","C.14","F.cn-ru","cl14","clcn","cl16"]
   ],
   "caseRefs": [
-    ["C.4", "C.5", "Q.3.6"],
-    ["C.6", "C.7", "Q.7.11", "Q.7.13"],
-    ["C.8", "C.9", "C.10", "Q.8.6", "Q.8.7", "C.11", "C.12"],
-    ["C.1", "sip", "U.dollar", "Q.4.8", "Q.2.1"],
-    ["F.cn-ru", "bric", "sco", "D.alliance.2", "D.alliance.0", "D.alliance.1", "U.nato1999"],
-    ["vnc", "C.17", "C.20", "C.18", "C.19"]
+    ["C.4","C.5","Q.3.6"],
+    ["C.6","C.7","Q.7.11","Q.7.13"],
+    ["C.8","C.9","C.10","Q.8.6","Q.8.7","C.11","C.12"],
+    ["C.1","sip","U.dollar","Q.4.8","Q.2.1"],
+    ["F.cn-ru","bric","sco","D.alliance.2","D.alliance.0","D.alliance.1","U.nato1999","rusLink"],
+    ["vnc","C.17","C.20","C.18","C.19"],
+    ["cl14","clcn","cl16","Q.10.2","withdraw"]
   ],
   "appRefs": [
-    ["C.1", "C.2", "U.un", "aiib"],
-    ["C.1", "U.dollar", "Q.2.1"],
-    ["C.4", "C.5", "bri", "Q.3.6"],
-    ["C.0", "C.2", "Q.10.12"],
-    ["C.10", "Q.5.3"],
-    ["C.8", "C.9"],
-    ["C.6", "C.7", "Q.7.11", "Q.7.13"],
-    ["U.ga2017", "C.8", "Q.5.3", "Q.8.6", "Q.8.7"],
-    ["C.13", "F.cn-ru", "C.16", "gal", "bric", "sco"],
-    ["C.17", "C.18", "C.19", "C.20", "vnc"]
+    ["C.1","C.2","U.un","aiib"],
+    ["C.1","U.dollar","Q.2.1"],
+    ["C.4","C.5","bri","Q.3.6"],
+    ["C.0","C.2","Q.10.12"],
+    ["C.10","Q.5.3"],
+    ["C.8","C.9","phase1","cl14","clcn"],
+    ["C.6","C.7","Q.7.11","Q.7.13","soy","mfp"],
+    ["U.ga2017","C.8","Q.5.3","Q.8.6","Q.8.7","busUS","busCN"],
+    ["C.13","F.cn-ru","C.16","gal","bric","sco","rusLink","rucn","D.alliance.2","cl14","clcn"],
+    ["C.17","C.18","C.19","C.20","vnc","indoAIIB","indoUrban","cl14","clcn"]
   ]
 };

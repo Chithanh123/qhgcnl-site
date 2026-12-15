@@ -550,11 +550,11 @@
     var wrap = el("div", "bars");
     var max = qd.sipri[0][1];
     qd.sipri.forEach(function (s, i) {
-      var col = ["#8dffc4", "#ffcf6b", "#5fd7ff", "#4d9dff"][i];
+      var col = ["#8dffc4", "#ffcf6b", "#5fd7ff", "#4d9dff", "#f4ad7e", "#c1bcff"][i];
       wrap.appendChild(el("div", "bar-row", "<div class='bar-name'>" + s[0] + "</div><div class='bar'><div class='bar-fill' style='width:" + Math.round(s[1] / max * 100) + "%;background:" + col + "'></div></div><div class='bar-val'>" + s[1] + " tỷ USD <span class='muted'>(" + s[2] + ")</span></div>"));
     });
     root.appendChild(wrap);
-    root.appendChild(el("p", "muted small", "Nguồn: SIPRI Fact Sheet 4/2026 (số liệu năm 2025). Trung Quốc: số liệu ước tính của SIPRI."));
+    root.appendChild(el("p", "muted small", "Chi tiêu quân sự năm 2025 theo giá hiện hành. Số liệu của Trung Quốc và Nga là ước tính của SIPRI." + QH.doc(["sipDetail"])));
   };
   W.matrix = function (root, qd) {
     var M = qd.matrix;
@@ -656,18 +656,20 @@
     root.appendChild(g);
   };
   W["case-usru"] = function (root, qd) {
-    root.appendChild(QH.accordion(qd.caseUsRu.map(function (c) {
-      return { tag: "", t: c.t, build: function (b) { b.appendChild(QH.timeline(c.events)); b.appendChild(QH.callout("<b>Phân tích theo sáu điều kiện:</b> " + c.why)); } };
+    const {timeline} = window.PAIRS.find(p => p.id === "us-ru");
+    root.appendChild(QH.accordion(qd.caseUsRu.map(function (c, i) {
+      return { tag: "", t: c.t, build: function (b) { b.appendChild(el("div", "", QH.timeList(timeline[i]))); b.appendChild(QH.callout(c.why)); } };
     }), true));
   };
   W["case-six"] = function (root, qd) {
     var c = qd.caseSix;
-    root.appendChild(el("p", "small muted", "Một chu kỳ: đồng thuận và mâu thuẫn nối nhau (10/2002 – 4/2009). Bấm để mở từng giai đoạn."));
+    root.appendChild(el("p", "small muted", "Đồng thuận và mâu thuẫn trong đàm phán sáu bên từ tháng 10/2002 đến tháng 12/2008. Chọn từng giai đoạn để xem diễn biến."));
     root.appendChild(QH.accordion(c.stages.map(function (s) {
-      return { tag: s[0], t: s[1], build: function (b) { b.appendChild(el("p", "small", s[2])); } };
+      return { tag: s[0], t: s[1], build: function (b) { b.appendChild(el("p", "small", s[2] + QH.doc(s[3]))); } };
     }), true));
     root.appendChild(el("h3", "sub", "Lợi ích và mục tiêu của từng chủ thể"));
     root.appendChild(QH.tbl(["Chủ thể", "Muốn", "Tránh"], c.actors, true));
+    root.appendChild(el("p", "small", QH.doc(["bilateral", "Q.10.4", "kr07"])));
     root.appendChild(el("h3", "sub", "Ba điều rút ra"));
     root.appendChild(QH.tbl(["", "Nội dung"], c.lessons, true));
   };

@@ -95,41 +95,18 @@
     ]
   ],
   "stages": [
-    ["1991–2000", "Ưu thế sau khi Liên Xô tan rã", "Mỹ có khoảng cách lớn về năng lực tổng hợp với từng đối thủ riêng lẻ. Washington tận dụng ưu thế đó để thúc đẩy mở cửa thương mại, duy trì liên minh và mở rộng NATO. Hãy phân biệt vị trí đơn cực của hệ thống với mức độ đồng thuận dành cho từng chính sách Mỹ. Năm 1999, Washington đạt thỏa thuận với Bắc Kinh về tiếp cận thị trường và đàm phán gia nhập WTO, trong khi chiến dịch tại Kosovo vấp phải phản ứng từ Nga."],
-    ["2001–2008", "Chống khủng bố và hội nhập kinh tế", "Sau ngày 11/9/2001, Mỹ dành nhiều nguồn lực cho Afghanistan rồi Iraq. Cùng thời gian đó, Trung Quốc gia nhập WTO và mở rộng sản xuất, thương mại. Chi phí can dự của Mỹ tăng trong khi năng lực kinh tế tương đối của Trung Quốc cải thiện. Khủng hoảng tài chính năm 2008 làm lộ rõ sự tuỳ thuộc lẫn nhau giữa các nền kinh tế."],
-    ["Từ 2008", "Ưu thế còn lớn, cạnh tranh tăng", "Khủng hoảng tài chính và chiến tranh Nga – Gruzia đánh dấu bước chuyển năm 2008. Khi phần dư sức mạnh thu hẹp, Mỹ phải lựa chọn ưu tiên và tính nhiều hơn đến phản ứng của các đối tác. Chính quyền Obama tái cân bằng sang châu Á. Mỹ ký TPP năm 2016 rồi rút năm 2017. Chiến lược an ninh quốc gia 2017 nhấn mạnh cạnh tranh nước lớn. Thuế quan năm 2018 và kiểm soát xuất khẩu năm 2022 đi cùng những nỗ lực hợp tác có chọn lọc như Tuyên bố Sunnylands về khí hậu năm 2023. Cuộc gặp Woodside năm 2023 và Busan năm 2025 cho thấy nhu cầu kiểm soát bất đồng vẫn còn."]
+    ["1991–2000","Ưu thế sau khi Liên Xô tan rã","Mỹ có khoảng cách lớn về năng lực tổng hợp với từng đối thủ riêng lẻ. Washington tận dụng ưu thế đó để thúc đẩy mở cửa thương mại, duy trì liên minh và mở rộng NATO. Hãy phân biệt vị trí đơn cực của hệ thống với mức độ đồng thuận dành cho từng chính sách Mỹ. Năm 1999, Washington đạt thỏa thuận với Bắc Kinh về tiếp cận thị trường và đàm phán gia nhập WTO, trong khi chiến dịch tại Kosovo vấp phải phản ứng từ Nga. Ngày 5/12/1994, Ukraine, Nga, Mỹ và Anh ký Giác thư Budapest về các bảo đảm an ninh gắn với việc Ukraine gia nhập Hiệp ước Không phổ biến vũ khí hạt nhân với tư cách quốc gia không có vũ khí hạt nhân."],
+    ["2001–2008","Chống khủng bố và hội nhập kinh tế","Sau ngày 11/9/2001, Mỹ dành nhiều nguồn lực cho Afghanistan rồi Iraq. Cùng thời gian đó, Trung Quốc gia nhập WTO và mở rộng sản xuất, thương mại. Chi phí can dự của Mỹ tăng trong khi năng lực kinh tế tương đối của Trung Quốc cải thiện. Khủng hoảng tài chính năm 2008 làm lộ rõ sự tuỳ thuộc lẫn nhau giữa các nền kinh tế."],
+    ["Từ 2008","Ưu thế còn lớn, cạnh tranh tăng","Khủng hoảng tài chính và chiến tranh Nga – Gruzia đánh dấu bước chuyển năm 2008. Khi phần dư sức mạnh thu hẹp, Mỹ phải lựa chọn ưu tiên và tính nhiều hơn đến phản ứng của các đối tác. Chính quyền Obama tái cân bằng sang châu Á. Mỹ ký TPP năm 2016 rồi rút năm 2017. Chiến lược an ninh quốc gia 2017 nhấn mạnh cạnh tranh nước lớn. Thuế quan năm 2018 và kiểm soát xuất khẩu năm 2022 đi cùng những nỗ lực hợp tác có chọn lọc như Tuyên bố Sunnylands về khí hậu năm 2023. Cuộc gặp Woodside năm 2023 và Busan năm 2025 cho thấy nhu cầu kiểm soát bất đồng vẫn còn. Tuyên bố chung Mỹ – Trung Quốc về khí hậu năm 2014 và việc cùng nộp văn kiện tham gia Thỏa thuận Paris năm 2016 cho thấy khả năng phối hợp trong một lĩnh vực cụ thể."]
   ],
   "cases": [
-    {
-      "title": "Mỹ còn là siêu cường khi khoảng cách GDP thu hẹp?",
-      "text": "Từ năm 2000 đến 2025, GDP danh nghĩa của Mỹ tăng từ 10,25 lên 30,77 nghìn tỷ USD. Tỷ lệ GDP Mỹ so với Trung Quốc lại giảm từ gần 8,4 lần xuống 1,58 lần. Mỹ vẫn kết hợp được sức mạnh tài chính, công nghệ và mạng lưới liên minh để duy trì ảnh hưởng toàn cầu dù lợi thế kinh tế tương đối thu hẹp. Khi bàn về bá quyền, cần xem nước đó có thể định hình và duy trì một trật tự đến đâu, với mức chấp nhận nào của các nước khác.",
-      "question": "Vì sao GDP lớn nhất chưa đủ để khẳng định vị thế bá quyền?",
-      "answer": "Đồng USD cho thấy một trật tự tài chính có thể tự củng cố khi nhiều chủ thể cùng hưởng lợi từ tính thanh khoản. Nhưng ngay cả Mỹ cũng cần lá phiếu của đối tác ở Hội đồng Bảo an. Khi so sánh, phải nói rõ dùng GDP danh nghĩa theo tỷ giá thị trường hay GDP theo sức mua tương đương."
-    },
-    {
-      "title": "Vì sao Mỹ gặp giới hạn ở Afghanistan?",
-      "text": "Năm 2001, chính quyền Taliban ở Afghanistan sụp đổ sau khi Mỹ và các đối tác tiến hành hoạt động quân sự tại nước này. Tháng 8/2021, khi Mỹ đang rút quân, chính quyền tại Kabul sụp đổ và Taliban trở lại nắm quyền.",
-      "question": "Sự kiện này có bác bỏ vị thế siêu cường của Mỹ?",
-      "answer": "Kết quả phụ thuộc vào mục tiêu. Thay đổi chính quyền trong thời gian ngắn khác với xây dựng thể chế tự vận hành lâu dài. SIGAR chỉ ra các vấn đề về tính bền vững, hiểu biết bối cảnh địa phương và khả năng tự chủ của thể chế Afghanistan. Một thất bại chính sách chưa đủ để kết luận về toàn bộ vị thế Mỹ."
-    },
-    {
-      "title": "Mở rộng ảnh hưởng khiến Mỹ bị động hơn ở điểm nào?",
-      "text": "Mạng lưới đồng minh, thương mại và thể chế giúp Mỹ gây ảnh hưởng ở nhiều nơi. Mỗi quan hệ cũng tạo lợi ích cần bảo vệ và cam kết phải cân nhắc khi đối tác đổi chính sách. Đây là nghịch lý bá quyền.",
-      "question": "Làm sao phân biệt bị động với phụ thuộc?",
-      "answer": "Xác định biến cố nào buộc Washington phản ứng, sau đó xét chi phí nếu thay đổi quan hệ. Ví dụ, thuế đáp trả của Trung Quốc khiến Mỹ phải tính lại chính sách với nông dân. Khó tìm thị trường khác cho đậu tương cho thấy mức độ phụ thuộc. USDA ước tính thuế đáp trả từ các đối tác thương mại trong giai đoạn từ giữa năm 2018 đến hết năm 2019 khiến xuất khẩu đậu tương Mỹ thiệt hại khoảng 9,4 tỷ USD mỗi năm."
-    },
-    {
-      "title": "Mỹ có thể duy trì cam kết qua các đời tổng thống?",
-      "text": "Mỹ ký TPP năm 2016 rồi rút năm 2017. Lần rút thứ hai của Mỹ khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026.",
-      "question": "Đối tác rút ra điều gì khi đàm phán với Washington?",
-      "answer": "Thay đổi liên minh cầm quyền và ưu tiên trong nước có thể đảo chiều chính sách. Các đối tác có lý do để xem xét độ bền của cam kết và chuẩn bị phương án khác. Mười một nước còn lại đã tiếp tục hợp tác qua CPTPP."
-    },
-    {
-      "title": "Mỹ mạnh hơn mà vẫn phải điều chỉnh trước Trung Quốc?",
-      "text": "Ngày 2/4/2018, Trung Quốc áp thuế bổ sung với 128 dòng hàng để đáp lại biện pháp của Mỹ theo Điều 232 về thép và nhôm. Trong tiến trình riêng theo Điều 301, Mỹ công bố quyết định tháng 6 và từ ngày 6/7 áp thêm thuế 25% lên 818 dòng hàng trị giá khoảng 34 tỷ USD. Đợt tiếp theo ngày 23/8 áp dụng với khoảng 16 tỷ USD hàng hóa. Đây là giá trị hàng thuộc diện áp thuế.",
-      "question": "Ai là bên bị động?",
-      "answer": "Phải xác định thời điểm và lĩnh vực. Mỹ lựa chọn thời điểm của đợt thuế này. Bắc Kinh phản ứng nhưng có quyền chọn mặt hàng và đã áp thêm thuế 25% lên đậu tương Mỹ. Sau đó Washington phải tính thiệt hại của nông dân trong nước. Vai trò chủ động có thể đổi theo từng vòng."
-    }
+    {"title":"Mỹ còn là siêu cường khi khoảng cách GDP thu hẹp?","text":"Từ năm 2000 đến 2025, GDP danh nghĩa của Mỹ tăng từ 10,25 lên 30,77 nghìn tỷ USD. Tỷ lệ GDP Mỹ so với Trung Quốc lại giảm từ gần 8,4 lần xuống 1,58 lần. Mỹ vẫn kết hợp được sức mạnh tài chính, công nghệ và mạng lưới liên minh để duy trì ảnh hưởng toàn cầu dù lợi thế kinh tế tương đối thu hẹp. Khi bàn về bá quyền, cần xem nước đó có thể định hình và duy trì một trật tự đến đâu, với mức chấp nhận nào của các nước khác.","question":"Vì sao GDP lớn nhất chưa đủ để khẳng định vị thế bá quyền?","answer":"Đồng USD cho thấy một trật tự tài chính có thể tự củng cố khi nhiều chủ thể cùng hưởng lợi từ tính thanh khoản. Nhưng ngay cả Mỹ cũng cần lá phiếu của đối tác ở Hội đồng Bảo an. Khi so sánh, phải nói rõ dùng GDP danh nghĩa theo tỷ giá thị trường hay GDP theo sức mua tương đương."},
+    {"title":"Vì sao Mỹ gặp giới hạn ở Afghanistan?","text":"Năm 2001, chính quyền Taliban ở Afghanistan sụp đổ sau khi Mỹ và các đối tác tiến hành hoạt động quân sự tại nước này. Tháng 8/2021, khi Mỹ đang rút quân, chính quyền tại Kabul sụp đổ và Taliban trở lại nắm quyền.","question":"Sự kiện này có bác bỏ vị thế siêu cường của Mỹ?","answer":"Kết quả phụ thuộc vào mục tiêu. Thay đổi chính quyền trong thời gian ngắn khác với xây dựng thể chế tự vận hành lâu dài. SIGAR chỉ ra các vấn đề về tính bền vững, hiểu biết bối cảnh địa phương và khả năng tự chủ của thể chế Afghanistan. Một thất bại chính sách chưa đủ để kết luận về toàn bộ vị thế Mỹ."},
+    {"title":"Mở rộng ảnh hưởng khiến Mỹ bị động hơn ở điểm nào?","text":"Mạng lưới đồng minh, thương mại và thể chế giúp Mỹ gây ảnh hưởng ở nhiều nơi. Mỗi quan hệ cũng tạo lợi ích cần bảo vệ và cam kết phải cân nhắc khi đối tác đổi chính sách. Đây là nghịch lý bá quyền.","question":"Làm sao phân biệt bị động với phụ thuộc?","answer":"Xác định biến cố nào buộc Washington phản ứng, sau đó xét chi phí nếu thay đổi quan hệ. Ví dụ, thuế đáp trả của Trung Quốc khiến Mỹ phải tính lại chính sách với nông dân. Khó tìm thị trường khác cho đậu tương cho thấy mức độ phụ thuộc. USDA ước tính thuế đáp trả từ các đối tác thương mại trong giai đoạn từ giữa năm 2018 đến hết năm 2019 khiến xuất khẩu đậu tương Mỹ thiệt hại khoảng 9,4 tỷ USD mỗi năm."},
+    {"title":"Mỹ có thể duy trì cam kết qua các đời tổng thống?","text":"Mỹ ký TPP năm 2016 rồi rút năm 2017. Lần rút thứ hai của Mỹ khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026.","question":"Đối tác rút ra điều gì khi đàm phán với Washington?","answer":"Thay đổi liên minh cầm quyền và ưu tiên trong nước có thể đảo chiều chính sách. Các đối tác có lý do để xem xét độ bền của cam kết và chuẩn bị phương án khác. Sau khi Mỹ rút khỏi TPP, 11 nước còn lại ký CPTPP ngày 8/3/2018. Hiệp định có hiệu lực với sáu nước đầu tiên ngày 30/12/2018 và với Việt Nam ngày 14/1/2019."},
+    {"title":"Mỹ mạnh hơn mà vẫn phải điều chỉnh trước Trung Quốc?","text":"Ngày 2/4/2018, Trung Quốc áp thuế bổ sung với 128 dòng hàng để đáp lại biện pháp của Mỹ theo Điều 232 về thép và nhôm. Trong tiến trình riêng theo Điều 301, Mỹ công bố quyết định tháng 6 và từ ngày 6/7 áp thêm thuế 25% lên 818 dòng hàng trị giá khoảng 34 tỷ USD. Đợt tiếp theo ngày 23/8 áp dụng với khoảng 16 tỷ USD hàng hóa. Đây là giá trị hàng thuộc diện áp thuế.","question":"Ai là bên bị động?","answer":"Phải xác định thời điểm và lĩnh vực. Mỹ lựa chọn thời điểm của đợt thuế này. Bắc Kinh phản ứng nhưng có quyền chọn mặt hàng và đã áp thêm thuế 25% lên đậu tương Mỹ. Sau đó Washington phải tính thiệt hại của nông dân trong nước. Vai trò chủ động có thể đổi theo từng vòng."},
+    {"title":"Mỹ – Trung Quốc và quản trị khí hậu","text":"Ngày 12/11/2014 tại Bắc Kinh, Mỹ và Trung Quốc công bố Tuyên bố chung về biến đổi khí hậu. Mỹ đặt mục tiêu giảm phát thải khí nhà kính toàn nền kinh tế từ 26% đến 28% vào năm 2025 so với 2005. Trung Quốc đặt mục tiêu đạt đỉnh phát thải CO₂ vào khoảng năm 2030, phấn đấu sớm hơn, và đưa tỷ trọng năng lượng phi hóa thạch trong tiêu thụ năng lượng sơ cấp lên khoảng 20% vào năm 2030.","question":"Hai nước góp phần thế nào vào kết quả của Hội nghị Paris?","answer":"Đây là các mục tiêu công bố khi đó. Bằng cách cùng nêu phần việc của mình, hai bên giúp các nước khác dự liệu mức đóng góp của hai nền kinh tế lớn, giảm tâm lý chờ nhau hành động và tạo thuận lợi cho đàm phán tại Paris năm 2015. Đó là một biểu hiện của vai trò đồng quản trị vấn đề toàn cầu. Ngày 3/9/2016, hai nước cùng nộp văn kiện tham gia Thỏa thuận Paris. Đây là bước cụ thể để thỏa thuận sớm đạt ngưỡng có hiệu lực, với ít nhất 55 bên chiếm ít nhất 55% tổng phát thải khí nhà kính toàn cầu. Việc Mỹ rút khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026. Sự thay đổi này cho thấy giới hạn của phối hợp quốc tế khi ưu tiên trong nước thay đổi."},
+    {"title":"Cam kết tại Budapest năm 1994","text":"Ngày 5/12/1994, Ukraine, Nga, Mỹ và Anh ký Giác thư Budapest về các bảo đảm an ninh gắn với việc Ukraine gia nhập Hiệp ước Không phổ biến vũ khí hạt nhân với tư cách quốc gia không có vũ khí hạt nhân.","question":"Giác thư quy định gì khi phát sinh vấn đề về các cam kết?","answer":"Nga, Mỹ và Anh tái khẳng định tôn trọng độc lập, chủ quyền và biên giới hiện có của Ukraine. Điểm 6 quy định tham vấn khi xuất hiện tình huống đặt ra vấn đề về các cam kết. Giác thư không đặt ra nghĩa vụ phòng thủ tập thể như Điều 5 Hiệp ước Bắc Đại Tây Dương. Ngày 5/3/2014 tại Paris, đại diện Mỹ, Anh và Ukraine họp tham vấn về Giác thư Budapest. Theo thông cáo của ba bên, Nga được mời nhưng không tham dự."}
   ],
   "media": [
     ["img", "white-house.jpg", "Nhà Trắng · Chính sách thay đổi thế nào khi chính quyền thay đổi?"],
@@ -157,36 +134,30 @@
     ["U.edu", "U.pew", "U.edu"]
   ],
   "stageRefs": [
-    ["U.nato1999", "p98", "koso", "rnat", "U.gdp"],
-    ["U.nato", "U.wtoCN", "U.af", "iraq", "U.gdp", "fin08"],
-    ["Q.4.1", "fin08", "U.asia", "U.tp", "U.stv", "U.ga2017", "U.tar", "U.bis", "U.climate", "Q.8.6", "Q.8.7"]
+    ["U.nato1999","p98","koso","rnat","U.gdp","bud"],
+    ["U.nato","U.wtoCN","U.af","iraq","U.gdp","fin08"],
+    ["Q.4.1","fin08","U.asia","U.tp","U.stv","U.ga2017","U.tar","U.bis","U.climate","Q.8.6","Q.8.7","cl14","clcn","cl16"]
   ],
   "caseRefs": [
-    ["U.gdp", "U.fed", "U.nato", "U.un", "Q.4.8"],
-    ["U.af", "U.afg"],
-    ["usagr", "U.agri", "U.nato"],
-    ["U.tp", "U.stv", "U.no", "U.vnm"],
-    ["U.trade", "U.nes", "U.tar", "Q.7.6", "Q.7.7", "Q.7.8", "Q.7.10", "Q.7.11", "Q.7.13"]
+    ["U.gdp","U.fed","U.nato","U.un","Q.4.8"],
+    ["U.af","U.afg"],
+    ["usagr","U.agri","U.nato"],
+    ["U.tp","U.stv","U.no","U.vnm","cptpp","cptppVN","withdraw"],
+    ["U.trade","U.nes","U.tar","Q.7.6","Q.7.7","Q.7.8","Q.7.10","Q.7.11","Q.7.13"],
+    ["cl14","clcn","cl16","Q.10.2","withdraw"],
+    ["bud","bud2","D.alliance.0"]
   ],
   "appRefs": [
-    ["Q.1.4", "Q.1.5"],
-    ["euTrade", "D.alliance.0"],
-    ["Q.3.9", "Q.3.10"],
-    [
-      "Q.4.8"
-    ],
-    [
-      "Q.5.5"
-    ],
-    [
-      "Q.6.4"
-    ],
-    ["Q.7.11", "usagr"],
-    ["Q.8.6", "Q.8.7"],
-    ["p98", "D.alliance.1", "D.alliance.3"],
-    [
-      "Q.10.6"
-    ]
+    ["Q.1.4","Q.1.5","woods"],
+    ["euTrade","D.alliance.0","gdpr","gdprScope","dualNato"],
+    ["Q.3.9","Q.3.10","cptpp","cptppVN"],
+    ["Q.4.8","sipDetail"],
+    ["Q.5.5","chips","gvc"],
+    ["Q.6.4","phase1","bud","bud2","cl14"],
+    ["Q.7.11","usagr","soy","mfp","soybeanStudy"],
+    ["Q.8.6","Q.8.7","busUS","busCN","airbus","boeing","aircraft"],
+    ["p98","D.alliance.1","D.alliance.3","cl14","clcn","cl16","aus3"],
+    ["Q.10.6","g20lon","bud","cl14","imfQuota"]
   ]
 };
 })();

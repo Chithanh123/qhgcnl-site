@@ -4,7 +4,7 @@ window.QDATA[5] = {
   "short": "Toàn cầu hóa",
   "title": "Toàn cầu hóa tác động thế nào đến chính sách đối ngoại của các nước lớn?",
   "time": "6–8 phút",
-  "tldr": "Toàn cầu hóa gắn kết các nền kinh tế và xã hội qua dòng hàng hóa, vốn, con người, công nghệ và thông tin. Điều đó làm thay đổi chính sách đối ngoại theo <b>bốn hướng</b>. Nước lớn phải phối hợp xử lý vấn đề chung, coi trọng ngoại giao kinh tế, tính đến an ninh nguồn cung và dung hòa lợi ích trong nước. Keohane và Nye phân biệt độ nhạy trước cú sốc với mức dễ tổn thương sau khi đã điều chỉnh chính sách. Bên khó tìm nguồn thay thế thường chịu sức ép lớn hơn. Trong ngành bán dẫn, Mỹ vừa hỗ trợ sản xuất trong nước vừa kiểm soát một số mặt hàng xuất khẩu từ năm 2022. Hiệu quả còn tùy thuộc lựa chọn của các nước cung cấp thiết bị như Hà Lan.",
+  "tldr": "Toàn cầu hóa gắn kết các nền kinh tế và xã hội qua dòng hàng hóa, vốn, con người, công nghệ và thông tin. Điều đó làm thay đổi chính sách đối ngoại theo <b>bốn hướng</b>. Nước lớn phải phối hợp xử lý vấn đề chung, coi trọng ngoại giao kinh tế, tính đến an ninh nguồn cung và dung hòa lợi ích trong nước. Keohane và Nye phân biệt độ nhạy trước cú sốc với mức dễ tổn thương sau khi đã điều chỉnh chính sách. Bên khó tìm nguồn thay thế thường chịu sức ép lớn hơn. Trong ngành bán dẫn, Mỹ vừa hỗ trợ sản xuất trong nước vừa kiểm soát một số mặt hàng xuất khẩu từ năm 2022. Hiệu quả còn tùy thuộc lựa chọn của các nước cung cấp thiết bị như Hà Lan. Chương trình CHIPS của Mỹ dành 39 tỷ USD cho ưu đãi đầu tư.",
   "keywords": [
     "tuỳ thuộc lẫn nhau phức hợp",
     "độ nhạy",
@@ -18,7 +18,8 @@ window.QDATA[5] = {
       "I. Liên kết xuyên biên giới và quản trị chung",
       [
         "Giao thông, công nghệ thông tin và mở cửa sau Chiến tranh Lạnh thúc đẩy giao lưu. Khủng hoảng, dịch bệnh và biến đổi khí hậu cũng tác động qua biên giới.",
-        "Lợi ích quốc gia gắn với khả năng cùng xử lý rủi ro. G20 tại Luân Đôn năm 2009 phối hợp hỗ trợ tín dụng và thương mại."
+        "Lợi ích quốc gia gắn với khả năng cùng xử lý rủi ro. G20 tại Luân Đôn năm 2009 phối hợp hỗ trợ tín dụng và thương mại.",
+        "Theo Báo cáo Phát triển thế giới 2020 của Ngân hàng Thế giới, gần một nửa thương mại thế giới khi đó gắn với các chuỗi giá trị toàn cầu."
       ],
       4
     ],
@@ -42,7 +43,7 @@ window.QDATA[5] = {
     [
       "IV. Từ hội nhập đến quản lý rủi ro trong quan hệ Mỹ – Trung Quốc",
       [
-        "Trung Quốc gia nhập WTO năm 2001. Mỹ áp thuế bổ sung theo Điều 301 từ 2018, hỗ trợ sản xuất và tăng kiểm soát xuất khẩu bán dẫn năm 2022.",
+        "Trung Quốc gia nhập WTO năm 2001. Mỹ áp thuế bổ sung theo Điều 301 từ 2018, hỗ trợ sản xuất và tăng kiểm soát xuất khẩu bán dẫn năm 2022. Chương trình CHIPS của Mỹ dành 39 tỷ USD cho ưu đãi đầu tư và 11 tỷ USD cho nghiên cứu, phát triển.",
         "Trung Quốc đề ra tuần hoàn kép năm 2020 và kiểm soát xuất khẩu một số mặt hàng đất hiếm từ tháng 4/2025.",
         "Quy định cấp phép của Hà Lan từ tháng 9/2023 cho thấy vai trò nước thứ ba. Nhu cầu hợp tác và sức ép giảm rủi ro cùng tồn tại."
       ],
@@ -65,7 +66,7 @@ window.QDATA[5] = {
       "sub": "vị trí trong mạng lưới",
       "items": [
         "Thước đo dịch chuyển: lãnh thổ, quân sự → vị trí trong mạng lưới tài chính, công nghệ, chuỗi cung ứng (Strange; Farrell & Newman).",
-        "Nước nhỏ về dân số vẫn có ảnh hưởng lớn ở lĩnh vực hẹp: Nhật ở một số khâu thiết yếu của chuỗi bán dẫn; EU ở quy chuẩn.",
+        "Ảnh hưởng có thể tập trung vào một lĩnh vực, chẳng hạn Nhật Bản ở một số khâu của chuỗi bán dẫn và EU trong xây dựng tiêu chuẩn.",
         "Phụ thuộc bất đối xứng: bên ít dễ tổn thương có công cụ ép (Keohane & Nye; Hirschman).",
         "Sau 2008, xu hướng xem xét một số quan hệ kinh tế từ góc độ an ninh ngày càng rõ. Trong mạng lưới tập trung, bên kiểm soát đầu mối có thể gây sức ép."
       ]
@@ -95,7 +96,7 @@ window.QDATA[5] = {
       "sub": "mở, chồng lấn, đa tầng nấc",
       "items": [
         "Hình thái: liên minh siết chặt, liên kết không liên minh, đa liên kết.",
-        "Thành viên chồng lấn: Ấn Độ ở cả Bộ Tứ và BRICS; Thổ Nhĩ Kỳ ở NATO và là đối tác đối thoại của SCO.",
+        "Ấn Độ tham gia cả Bộ tứ và BRICS. Thổ Nhĩ Kỳ gia nhập NATO năm 1952 và được SCO trao quy chế đối tác đối thoại năm 2012. Ngày 1/9/2025, SCO quyết định hợp nhất quy chế quan sát viên và đối tác đối thoại thành quy chế đối tác.",
         "Đa tầng nấc: toàn cầu (LHQ, G20) · theo nhóm (G7, BRICS, SCO) · khu vực (NATO, cơ chế ASEAN) · tiểu đa phương (Bộ Tứ, AUKUS).",
         "Phân tuyến ở an ninh, chồng lấn ở kinh tế."
       ]
@@ -196,7 +197,11 @@ window.QDATA[5] = {
       "h": "III. Hai cơ chế then chốt: phụ thuộc bất đối xứng và an ninh hóa"
     },
     {
-      "widget": "chokepoints"
+      "widget": "chokepoints",
+      "sources": [
+        "chips",
+        "gvc"
+      ]
     },
     {
       "china": "Tháng 4/2025, Trung Quốc kiểm soát xuất khẩu một số đất hiếm và nam châm. Theo IEA, một số hãng ô tô ở nước ngoài phải giảm sản xuất. Vị trí tập trung ở một khâu tạo sức ép trước mắt, nhưng cũng khiến khách hàng tìm nguồn thay thế về lâu dài."
@@ -244,6 +249,13 @@ window.QDATA[5] = {
     {
       "cases": [
         [
+          "Quy mô chuỗi giá trị toàn cầu",
+          2,
+          [
+            8
+          ]
+        ],
+        [
           "Lợi ích trong nước",
           10,
           [
@@ -257,7 +269,8 @@ window.QDATA[5] = {
             3,
             4,
             6,
-            7
+            7,
+            9
           ]
         ],
         [
@@ -346,7 +359,7 @@ window.QDATA[5] = {
   ],
   "us": {
     "topic": "Từ hội nhập đến hạn chế có chọn lọc",
-    "text": "Đặt ba mốc cạnh nhau. Trung Quốc gia nhập WTO năm 2001. Mỹ áp thuế bổ sung lên một số hàng Trung Quốc năm 2018 và siết xuất khẩu một số công nghệ bán dẫn năm 2022. Washington vừa hưởng lợi từ thương mại, vừa lo ngại sự phụ thuộc trong lĩnh vực nhạy cảm.",
+    "text": "Đặt ba mốc cạnh nhau. Trung Quốc gia nhập WTO năm 2001. Mỹ áp thuế bổ sung lên một số hàng Trung Quốc năm 2018 và siết xuất khẩu một số công nghệ bán dẫn năm 2022. Washington vừa hưởng lợi từ thương mại, vừa lo ngại sự phụ thuộc trong lĩnh vực nhạy cảm. Mỹ phân bổ 39 tỷ USD cho các biện pháp khuyến khích đầu tư và 11 tỷ USD cho nghiên cứu, phát triển trong chương trình CHIPS for America. Đây là nguồn lực dành cho chương trình, khác với số tiền thực chi trong một năm.",
     "limit": "Thuế làm thay đổi giá nhập khẩu. Kiểm soát xuất khẩu điều chỉnh khả năng tiếp cận hàng hóa hoặc công nghệ thuộc phạm vi quy định. Hai công cụ có đối tượng và cơ chế riêng. Giao thương song phương vẫn tiếp diễn.",
     "refs": [
       "wtoCN",
@@ -389,6 +402,14 @@ window.QDATA[5] = {
       [
         "IEA · Đất hiếm và rủi ro chuỗi cung ứng",
         "https://www.iea.org/reports/rare-earth-elements/executive-summary"
+      ],
+      [
+        "Ngân hàng Thế giới · Chuỗi giá trị toàn cầu, Báo cáo Phát triển thế giới 2020",
+        "https://www.worldbank.org/en/publication/wdr2020"
+      ],
+      [
+        "NIST · CHIPS for America, cơ cấu nguồn lực, trang 6",
+        "https://www.nist.gov/system/files/documents/2024/05/17/05.08.24%20-%20External%20Deck%20-%20Investment%20Process%20Overview%20Webinar%20-%20CLEARED-508C.pdf#page=6"
       ]
     ]
   }

@@ -4,7 +4,7 @@ window.QDATA[1] = {
   "short": "Khái niệm nước lớn",
   "title": "Thế nào là một nước lớn?",
   "time": "5–7 phút",
-  "tldr": "Để nhận diện một <b>nước lớn</b>, cần hỏi nước đó mạnh về mặt nào, so với ai và vào thời điểm nào. Các học giả chú ý đến tiềm lực, phạm vi hành động và sự thừa nhận quốc tế. Ở đây, tôi xét ba điều kiện gồm <b>sức mạnh tổng hợp vượt trội</b>, tư duy bá quyền thể hiện ở ý muốn định hình trật tự và khả năng tác động ở cấp hệ thống. Chẳng hạn, dân số và tài nguyên tạo nền tảng cho Mỹ. Vai trò của Mỹ tại Hội nghị Bretton Woods năm 1944 cho thấy cách Mỹ cùng các nước khác chuyển tiềm lực thành ảnh hưởng lâu dài thông qua thể chế. Theo nghĩa rộng, có thể xét cả EU trong những lĩnh vực các thành viên đã trao thẩm quyền chung.",
+  "tldr": "Để nhận diện một <b>nước lớn</b>, cần hỏi nước đó mạnh về mặt nào, so với ai và vào thời điểm nào. Các học giả chú ý đến tiềm lực, phạm vi hành động và sự thừa nhận quốc tế. Ở đây, tôi xét ba điều kiện gồm <b>sức mạnh tổng hợp vượt trội</b>, tư duy bá quyền thể hiện ở ý muốn định hình trật tự và khả năng tác động ở cấp hệ thống. Chẳng hạn, dân số và tài nguyên tạo nền tảng cho Mỹ. Vai trò của Mỹ tại Hội nghị Bretton Woods năm 1944 với sự tham gia của 44 nước cho thấy cách Mỹ cùng các nước khác chuyển tiềm lực thành ảnh hưởng lâu dài thông qua thể chế. Theo nghĩa rộng, có thể xét cả EU trong những lĩnh vực các thành viên đã trao thẩm quyền chung.",
   "keywords": [
     "major power",
     "sức mạnh tổng hợp",
@@ -45,7 +45,8 @@ window.QDATA[1] = {
       [
         "Địa thế tiếp giáp hai đại dương, khoảng 345 triệu dân năm 2024 và sản lượng dầu thô khoảng 13,6 triệu thùng/ngày năm 2025 tạo nền tảng vật chất.",
         "Bretton Woods năm 1944 minh họa vai trò xây dựng thể chế. Vị trí dẫn đầu chỉ số sức mạnh mềm Brand Finance năm 2025 phản ánh cảm nhận của người được khảo sát.",
-        "Khả năng tổ chức, tầm nhìn và hoàn cảnh lịch sử quyết định mức độ khai thác các nguồn lực đó."
+        "Khả năng tổ chức, tầm nhìn và hoàn cảnh lịch sử quyết định mức độ khai thác các nguồn lực đó.",
+        "Bretton Woods năm 1944 quy tụ đại biểu 44 nước. Khả năng cùng xây dựng thể chế giúp chuyển tiềm lực kinh tế thành ảnh hưởng lâu dài."
       ],
       12
     ]
@@ -205,9 +206,9 @@ window.QDATA[1] = {
     {
       "t": "Tây Ban Nha (thế kỷ 16–17)",
       "k": [
-        "Có gì: cửa ngõ Địa Trung Hải – Đại Tây Dương; bờ biển dài hai mặt ⇒ vươn ra Đại Tây Dương sớm nhất châu Âu.",
+        "Vị trí giữa Địa Trung Hải và Đại Tây Dương tạo điều kiện phát triển hàng hải.",
         "Đã làm gì: tầm nhìn về quân chủ phổ quát (universal monarchy).",
-        "Thời cơ: khoảng trống quyền lực ở Tân thế giới."
+        "Năm 1492, Hoàng gia Tây Ban Nha bảo trợ chuyến đi của Columbus qua Đại Tây Dương. Ở châu Mỹ khi đó, các đế chế Aztec và Inca vẫn đang mở rộng."
       ]
     },
     {
@@ -222,7 +223,7 @@ window.QDATA[1] = {
       "t": "Hoa Kỳ (sau 1945 – 1989 – nay)",
       "k": [
         "Có gì: hai đại dương làm vùng đệm, tài nguyên, dân số, nền công nghiệp; hệ thống tài chính.",
-        "Đã làm gì: chủ nghĩa biệt lệ Mỹ — niềm tin về sứ mệnh đặc biệt; chính sách “trả tiền mặt và tự chở” (1939) kích thích sản xuất.",
+        "Chủ nghĩa biệt lệ phản ánh niềm tin về sứ mệnh đặc biệt của Mỹ. Tháng 7/1944, đại biểu 44 nước họp tại Bretton Woods. Mỹ cùng các nước khác đặt nền móng cho Quỹ Tiền tệ Quốc tế và Ngân hàng Thế giới.",
         "Thời cơ: hai cuộc chiến tranh thế giới kiệt quệ các nước lớn châu Âu; Liên Xô tan rã năm 1991."
       ]
     }
@@ -338,7 +339,12 @@ window.QDATA[1] = {
       "h": "VI. Nước lớn hình thành như thế nào?"
     },
     {
-      "widget": "formation"
+      "widget": "formation",
+      "sources": [
+        "spain",
+        "aztec",
+        "woods"
+      ]
     },
     {
       "h3": "Mỹ chuyển tiềm lực thành ảnh hưởng ra sao?"
@@ -358,7 +364,8 @@ window.QDATA[1] = {
           11,
           [
             6,
-            7
+            7,
+            8
           ]
         ],
         [
@@ -460,7 +467,7 @@ window.QDATA[1] = {
   ],
   "us": {
     "topic": "Mỹ có gì và khiến ai thay đổi hành vi?",
-    "text": "Mỹ có thị trường tài chính lớn và đồng tiền dự trữ chủ chốt. Khi ngân hàng nước ngoài điều chỉnh giao dịch để tiếp tục tiếp cận thị trường USD, ta quan sát được ảnh hưởng của Mỹ đối với lựa chọn của chủ thể khác.",
+    "text": "Mỹ có thị trường tài chính lớn và đồng tiền dự trữ chủ chốt. Khi ngân hàng nước ngoài điều chỉnh giao dịch để tiếp tục tiếp cận thị trường USD, ta quan sát được ảnh hưởng của Mỹ đối với lựa chọn của chủ thể khác. Tháng 7/1944, đại biểu 44 nước họp tại Bretton Woods. Mỹ cùng các nước khác đặt nền móng cho Quỹ Tiền tệ Quốc tế và Ngân hàng Thế giới.",
     "limit": "Đồng USD cũng được lựa chọn vì tính thanh khoản. Muốn chứng minh Washington gây sức ép thành công, phải chỉ rõ yêu cầu của Mỹ và hành vi thay đổi vì yêu cầu ấy.",
     "refs": [
       "gdp",
@@ -501,6 +508,10 @@ window.QDATA[1] = {
       [
         "Brand Finance · Chỉ số sức mạnh mềm năm 2025",
         "https://brandfinance.com/press-releases/brand-finance-global-soft-power-index-2025-china-overtakes-uk-for-the-first-time-us-remains-top-ranked-nation-brand"
+      ],
+      [
+        "Ngân hàng Thế giới · 44 nước tại Hội nghị Bretton Woods",
+        "https://www.worldbank.org/en/archive/history"
       ]
     ]
   }

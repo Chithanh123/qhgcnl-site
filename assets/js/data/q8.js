@@ -4,7 +4,7 @@ window.QDATA[8] = {
   "short": "Mâu thuẫn 35 năm",
   "title": "Mâu thuẫn giữa các nước lớn có đặc điểm gì trong giai đoạn 1991–2026?",
   "time": "7–9 phút",
-  "tldr": "Trong <b>35 năm từ 1991 đến 2026</b>, giữa Mỹ, Trung Quốc, Nga, Nhật Bản, Ấn Độ và EU chưa xảy ra chiến tranh trực tiếp quy mô lớn. Răn đe, nguy cơ leo thang và chi phí gián đoạn quan hệ góp phần lý giải giới hạn đó. Mâu thuẫn vẫn có năm đặc điểm. Chúng biểu hiện trực tiếp hoặc qua vấn đề liên quan bên thứ ba, có nhiều mức độ, trải rộng trên nhiều lĩnh vực, vượt qua ranh giới đồng minh và đối tác, đồng thời thay đổi trọng tâm theo tương quan sức mạnh. Đụng độ ở Galwan năm 2020 cho thấy giới hạn của răn đe. Trong quan hệ Mỹ – Trung Quốc, cạnh tranh công nghệ đi cùng nhu cầu duy trì đối thoại để giảm nguy cơ tính toán sai.",
+  "tldr": "Trong <b>35 năm từ 1991 đến 2026</b>, giữa Mỹ, Trung Quốc, Nga, Nhật Bản, Ấn Độ và EU chưa xảy ra chiến tranh trực tiếp quy mô lớn. Răn đe, nguy cơ leo thang và chi phí gián đoạn quan hệ góp phần lý giải giới hạn đó. Mâu thuẫn vẫn có năm đặc điểm. Chúng biểu hiện trực tiếp hoặc qua vấn đề liên quan bên thứ ba, có nhiều mức độ, trải rộng trên nhiều lĩnh vực, vượt qua ranh giới đồng minh và đối tác, đồng thời thay đổi trọng tâm theo tương quan sức mạnh. Đụng độ ở Galwan năm 2020 cho thấy giới hạn của răn đe. Trong quan hệ Mỹ – Trung Quốc, cạnh tranh công nghệ đi cùng nhu cầu duy trì đối thoại để giảm nguy cơ tính toán sai. Mỹ và EU từng tranh chấp về máy bay dân dụng, rồi cùng đình chỉ áp thuế trả đũa năm 2021.",
   "keywords": [
     "dưới ngưỡng chiến tranh",
     "chiến tranh ủy nhiệm",
@@ -36,7 +36,8 @@ window.QDATA[8] = {
       [
         "Kinh tế gắn chặt hơn với an ninh, thể hiện trong chiến lược Mỹ năm 2017. Đồng minh vẫn tranh chấp thương mại. Ấn Độ cùng tham gia Bộ Tứ và BRICS.",
         "Từ tranh luận về cách Mỹ sử dụng ưu thế trong thập niên 1990, trọng tâm chuyển sang phân bổ lợi ích rồi đến vị thế, công nghệ và quy tắc từ 2008.",
-        "Theo Lascurettes, cần xem cả điều kiện tham gia và khả năng một trật tự hạn chế ảnh hưởng của đối thủ."
+        "Theo Lascurettes, cần xem cả điều kiện tham gia và khả năng một trật tự hạn chế ảnh hưởng của đối thủ.",
+        "Mỹ và EU vừa có quan hệ đối tác, vừa tranh chấp tại WTO. Năm 2021 hai bên cùng đình chỉ áp thuế trả đũa trong 5 năm."
       ],
       10
     ],
@@ -44,7 +45,8 @@ window.QDATA[8] = {
       "IV. Kiểm nghiệm qua quan hệ Mỹ – Trung Quốc",
       [
         "Giai đoạn 2017–2026, cạnh tranh về vị thế, công nghệ và ảnh hưởng khu vực đi cùng đối thoại tại Woodside năm 2023 và Busan năm 2025.",
-        "Đặt cạnh các cơ chế ASEAN, BRICS và nhận định của Đại hội XIV để thấy sức ép cạnh tranh gia tăng trong khi nhu cầu hợp tác vẫn còn."
+        "Đặt cạnh các cơ chế ASEAN, BRICS và nhận định của Đại hội XIV để thấy sức ép cạnh tranh gia tăng trong khi nhu cầu hợp tác vẫn còn.",
+        "Sau cuộc gặp Busan, việc giảm 10 điểm phần trăm năm 2025 chỉ áp dụng cho một thành phần của thuế bổ sung."
       ],
       13
     ]
@@ -279,6 +281,15 @@ window.QDATA[8] = {
           ]
         ],
         [
+          "Tranh chấp máy bay dân dụng",
+          9,
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        [
           "Quyền tham gia đặt quy tắc",
           10,
           [
@@ -290,7 +301,9 @@ window.QDATA[8] = {
           12,
           [
             6,
-            7
+            7,
+            12,
+            13
           ]
         ]
       ]
@@ -414,7 +427,7 @@ window.QDATA[8] = {
   ],
   "us": {
     "topic": "Vì sao gọi mâu thuẫn Mỹ – Trung là mâu thuẫn cấu trúc?",
-    "text": "Chiến lược an ninh của Mỹ năm 2017 nhấn mạnh cạnh tranh. Tranh chấp tiếp diễn qua thuế quan năm 2018 và kiểm soát công nghệ năm 2022. Ở tầng sâu hơn là vấn đề ai giữ ưu thế công nghệ và có tiếng nói quyết định trong thiết lập quy tắc.",
+    "text": "Chiến lược an ninh của Mỹ năm 2017 nhấn mạnh cạnh tranh. Tranh chấp tiếp diễn qua thuế quan năm 2018 và kiểm soát công nghệ năm 2022. Ở tầng sâu hơn là vấn đề ai giữ ưu thế công nghệ và có tiếng nói quyết định trong thiết lập quy tắc. Sau tham vấn tại Kuala Lumpur và cuộc gặp cấp cao ở Busan, Mỹ công bố giảm 10 điểm phần trăm đối với phần thuế bổ sung liên quan đến fentanyl từ ngày 10/11/2025. Việc giảm này chỉ áp dụng cho một thành phần của tổng thuế suất.",
     "limit": "Một văn kiện chỉ phản ánh cách nhìn của bên ban hành. Cần kiểm tra thêm hành động, phản ứng và các lĩnh vực còn hợp tác. Cạnh tranh kéo dài chưa đủ chứng minh chiến tranh là tất yếu.",
     "refs": [
       "ga2017",
@@ -459,6 +472,26 @@ window.QDATA[8] = {
       [
         "USTR · Thỏa thuận Mỹ – EU về máy bay dân dụng tháng 6/2021",
         "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2021/june/ustr-announces-joint-us-eu-cooperative-framework-large-civil-aircraft"
+      ],
+      [
+        "USTR · Mức đối sách trong vụ Airbus, tháng 10/2019",
+        "https://ustr.gov/sites/default/files/files/Press/Releases/LCARevisionNotice.pdf#page=2"
+      ],
+      [
+        "WTO · Cho phép EU áp dụng biện pháp đối kháng trong vụ Boeing, 26/10/2020",
+        "https://www.wto.org/english/news_e/news20_e/dsb_26oct20_e.htm"
+      ],
+      [
+        "Ủy ban châu Âu · Trị giá thương mại chịu tác động và thời hạn đình chỉ, 15/6/2021",
+        "https://ec.europa.eu/commission/presscorner/api/files/attachment/869191/Factsheet%20-%20EU-US%20DISPUTES%20ON%20LARGE%20CIVIL%20AIRCRAFT.pdf#page=1"
+      ],
+      [
+        "Bộ Thương mại Trung Quốc · Tham vấn tại Kuala Lumpur và cuộc gặp Busan, 31/10/2025",
+        "https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2025/art_d3b018b922a4458989e43a46a04be6fe.html"
+      ],
+      [
+        "Nhà Trắng · Kết quả thương mại sau cuộc gặp Busan, công bố tháng 11/2025",
+        "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/"
       ]
     ]
   }

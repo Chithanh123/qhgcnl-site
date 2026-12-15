@@ -617,6 +617,262 @@ window.ATLAS_REFS = {
   "gaza13": [
     "Hội đồng Bảo an · Biên bản biểu quyết về Gaza, 8/12/2023",
     "https://digitallibrary.un.org/nanna/record/4029885/files/S_PV.9499-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=4"
+  ],
+  "cl14": [
+    "Mỹ và Trung Quốc · Tuyên bố chung về biến đổi khí hậu tại Bắc Kinh ngày 12/11/2014",
+    "https://obamawhitehouse.archives.gov/the-press-office/2014/11/11/us-china-joint-announcement-climate-change"
+  ],
+  "cl16": [
+    "UNFCCC · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris ngày 3/9/2016",
+    "https://unfccc.int/news/china-and-us-bring-early-paris-entry-into-force-big-step-closer"
+  ],
+  "clcn": [
+    "Bộ Ngoại giao Trung Quốc · Tuyên bố chung về khí hậu và tiến trình Paris",
+    "https://www.mfa.gov.cn/mfa_eng/zy/gb/202405/t20240531_11367321.html"
+  ],
+  "bud": [
+    "Liên Hợp Quốc · Giác thư Budapest ngày 5/12/1994, các điểm 1–6",
+    "https://treaties.un.org/doc/Publication/UNTS/Volume%203007/Part/volume-3007-I-52241.pdf"
+  ],
+  "bud2": [
+    "Anh, Mỹ và Ukraine · Tham vấn tại Paris ngày 5/3/2014",
+    "https://www.gov.uk/government/news/joint-statement-by-foreign-ministers-of-uk-us-and-ukraine-on-budapest-memorandum"
+  ],
+  "rusLink": [
+    "Chính phủ Trung Quốc · Thông cáo chung Trung Quốc – Nga tháng 8/2024 về nguyên tắc không liên minh",
+    "https://english.www.gov.cn/news/202408/22/content_WS66c63422c6d0868f4e8ea242.html"
+  ],
+  "busUS": [
+    "Nhà Trắng · Kết quả thương mại sau cuộc gặp Busan, công bố tháng 11/2025",
+    "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/"
+  ],
+  "busCN": [
+    "Bộ Thương mại Trung Quốc · Tham vấn tại Kuala Lumpur và cuộc gặp Busan, 31/10/2025",
+    "https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2025/art_d3b018b922a4458989e43a46a04be6fe.html"
+  ],
+  "euind": [
+    "Cơ quan Đối ngoại EU · Cơ chế hợp tác của Đối tác chiến lược EU – Ấn Độ",
+    "https://www.eeas.europa.eu/sites/default/files/eu_india_factsheet.pdf#page=1"
+  ],
+  "withdraw": [
+    "Liên Hợp Quốc · Thông báo về việc Mỹ rút khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026",
+    "https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf"
+  ],
+  "timeline": [
+    "Harvard Kennedy School · Biên niên quan hệ Mỹ – Nga, 1983–2024",
+    "https://www.russiamatters.org/facts/timeline-us-russia-relations-1983-2024"
+  ],
+  "c92": [
+    "Tuyên bố tại Trại David, 1/2/1992",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-boris-yeltsin-russia-0"
+  ],
+  "as25": [
+    "Nhà Trắng · Cuộc gặp Mỹ – Nga tại Alaska, tháng 8/2025",
+    "https://www.whitehouse.gov/gallery/president-donald-trump-meets-with-russian-president-vladimir-putin-at-joint-base-elmendorf-richardson-in-anchorage-alaska/"
+  ],
+  "riadh": [
+    "Thông tấn xã Saudi Arabia · Cuộc gặp tại Riyadh, 18/2/2025",
+    "https://www.spa.gov.sa/N2264864"
+  ],
+  "g7h": [
+    "G7 · Tuyên bố La Hay, 24/3/2014",
+    "https://obamawhitehouse.archives.gov/the-press-office/2014/03/24/hague-declaration/"
+  ],
+  "nato08": [
+    "NATO · Tuyên bố Bucharest, 3/4/2008",
+    "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2008/04/03/bucharest-summit-declaration"
+  ],
+  "lby": [
+    "Liên Hợp Quốc · Nghị quyết 1973 về Libya, 17/3/2011",
+    "https://digitallibrary.un.org/record/699784?ln=en"
+  ],
+  "kr07": [
+    "Bộ Ngoại giao Mỹ · Các bước thực hiện Tuyên bố chung, tháng 2/2007",
+    "https://2001-2009.state.gov/r/pa/prs/ps/2007/february/80508.htm"
+  ],
+  "kr08": [
+    "Bộ Ngoại giao Mỹ · Thảo luận về kiểm chứng tháng 12/2008",
+    "https://2001-2009.state.gov/p/eap/rls/rm/2008/12/113095.htm"
+  ],
+  "vn25": [
+    "BRICS · Việt Nam trở thành nước đối tác, 13/6/2025",
+    "https://brics.br/en/news/vietnam-joins-brics-as-a-partner-country"
+  ],
+  "pollEU": [
+    "Hội đồng EU · Hội nghị cấp cao EU – Ấn Độ, 27/1/2026",
+    "https://www.consilium.europa.eu/en/meetings/international-summit/2026/01/27/"
+  ],
+  "aus3": [
+    "Australia · Hội nghị cấp cao Bộ tứ năm 2024",
+    "https://www.pm.gov.au/media/2024-quad-leaders-summit"
+  ],
+  "g20lon": [
+    "G20 · Tuyên bố của lãnh đạo tại London, 2/4/2009",
+    "https://www.imf.org/external/np/sec/pr/2009/pdf/g20_040209.pdf#page=1"
+  ],
+  "wa": [
+    "Stephen Walt · The Origins of Alliances, 1987",
+    "https://web.stanford.edu/class/ips198/docs/Walt.pdf#page=10"
+  ],
+  "snyd": [
+    "Glenn Snyder · Thế lưỡng nan trong liên minh, 1984",
+    "https://www.cambridge.org/core/journals/world-politics/article/abs/security-dilemma-in-alliance-politics/681B1AF11D96E61995028026205CE783"
+  ],
+  "spain": [
+    "Thư viện Quốc hội Mỹ · Các chuyến đi của Tây Ban Nha và Bồ Đào Nha",
+    "https://www.loc.gov/classroom-materials/spanish-and-portuguese-exploration-in-the-americas/"
+  ],
+  "aztec": [
+    "Thư viện Quốc hội Mỹ · Các xã hội bản địa ở châu Mỹ năm 1492",
+    "https://www.loc.gov/exhibits/1492/america.html"
+  ],
+  "woods": [
+    "Ngân hàng Thế giới · 44 nước tại Hội nghị Bretton Woods",
+    "https://www.worldbank.org/en/archive/history"
+  ],
+  "gdpr": [
+    "EUR-Lex · Quy định 2016/679, Điều 3 khoản 2",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/"
+  ],
+  "gdprScope": [
+    "Ủy ban châu Âu · Phạm vi áp dụng GDPR",
+    "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en"
+  ],
+  "cptpp": [
+    "Bộ Ngoại giao và Thương mại New Zealand · Ngày ký, phê chuẩn và có hiệu lực của CPTPP",
+    "https://www.mfat.govt.nz/en/about-us/who-we-are/treaties/comprehensive-and-progressive-agreement-for-tpp"
+  ],
+  "cptppVN": [
+    "New Zealand · Sáu thành viên đầu tiên thực thi CPTPP",
+    "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp/common-questions"
+  ],
+  "multi97": [
+    "Liên Hợp Quốc · Tuyên bố chung Nga – Trung Quốc, 23/4/1997, A/52/153 – S/1997/384",
+    "https://digitallibrary.un.org/record/234074/files/A_52_153--S_1997_384-EN.pdf#page=3"
+  ],
+  "dualNato": [
+    "Hội đồng EU · 23 trong 27 thành viên EU tham gia NATO",
+    "https://www.consilium.europa.eu/en/policies/eu-nato-cooperation/"
+  ],
+  "hague": [
+    "NATO · Tuyên bố Hội nghị cấp cao La Hay, 25/6/2025, mục 2–3",
+    "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+  ],
+  "jp15": [
+    "Bộ Quốc phòng Nhật Bản · Dự toán tài khóa 2026, tr. 6, dòng tổng trong ngoặc",
+    "https://www.mod.go.jp/en/d_act/d_budget/pdf/fy2026_20251226a.pdf#page=6"
+  ],
+  "jp26": [
+    "Bộ Ngoại giao Nhật Bản · Pháp luật về hòa bình và an ninh",
+    "https://www.mofa.go.jp/files/000143304.pdf#page=2"
+  ],
+  "sipDetail": [
+    "SIPRI · Chi tiêu quân sự thế giới 2025, Bảng 1 và chú thích, tr. 2",
+    "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf#page=2"
+  ],
+  "gvc": [
+    "Ngân hàng Thế giới · Chuỗi giá trị toàn cầu, Báo cáo Phát triển thế giới 2020",
+    "https://www.worldbank.org/en/publication/wdr2020"
+  ],
+  "chips": [
+    "NIST · CHIPS for America, cơ cấu nguồn lực, trang 6",
+    "https://www.nist.gov/system/files/documents/2024/05/17/05.08.24%20-%20External%20Deck%20-%20Investment%20Process%20Overview%20Webinar%20-%20CLEARED-508C.pdf#page=6"
+  ],
+  "phase1": [
+    "USTR · Thỏa thuận Mỹ – Trung Quốc, Điều 6.2 và Phụ lục 6.1",
+    "https://ustr.gov/sites/default/files/files/agreements/phase%20one%20agreement/Economic_And_Trade_Agreement_Between_The_United_States_And_China_Text.pdf#page=53"
+  ],
+  "denver": [
+    "Nhà Trắng · Phát biểu khai mạc Hội nghị Denver, 21/6/1997",
+    "https://clintonwhitehouse4.archives.gov/WH/New/Eight/19970621-12987.html"
+  ],
+  "abm": [
+    "Bộ Ngoại giao Mỹ · Thời điểm thông báo và rút khỏi Hiệp ước ABM",
+    "https://2001-2009.state.gov/r/pa/prs/dpb/2002/11099.htm"
+  ],
+  "bda": [
+    "Bộ Tài chính Mỹ · Thông báo ngày 15/9/2005",
+    "https://home.treasury.gov/news/press-releases/js2720"
+  ],
+  "fifth": [
+    "Bộ Ngoại giao Mỹ · Khai mạc vòng thứ năm ngày 9/11/2005",
+    "https://2001-2009.state.gov/p/eap/rls/rm/2005/56781.htm"
+  ],
+  "bilateral": [
+    "Bộ Ngoại giao Mỹ · Tiếp xúc Mỹ – Triều Tiên tại Berlin tháng 1/2007",
+    "https://2001-2009.state.gov/p/eap/rls/rm/2007/79088.htm"
+  ],
+  "soy": [
+    "USDA · Ước tính thiệt hại hằng năm đối với đậu tương",
+    "https://ers.usda.gov/media/8989/err-304.pdf?v=28127#page=3"
+  ],
+  "mfp": [
+    "GAO · Tổng số tiền hỗ trợ nông dân qua MFP cho 2018–2019",
+    "https://www.gao.gov/products/gao-22-104259"
+  ],
+  "soybeanStudy": [
+    "NBER · Thuế đáp trả và tác động tới cử tri năm 2018",
+    "https://www.nber.org/papers/w26434"
+  ],
+  "jpBudget": [
+    "Bộ Quốc phòng Nhật Bản · Ngân sách tài khóa 2026, trang 6, dòng dưới trong ngoặc",
+    "https://www.mod.go.jp/en/d_act/d_budget/pdf/fy2026_20251226a.pdf#page=6"
+  ],
+  "hac": [
+    "Liên minh Tham vọng cao · Vai trò sáng lập của Quần đảo Marshall",
+    "https://www.highambitioncoalition.org/work"
+  ],
+  "recovery": [
+    "Hội đồng EU · Quy mô và cơ sở giá của NextGenerationEU",
+    "https://www.consilium.europa.eu/en/policies/eu-recovery-plan/"
+  ],
+  "airbus": [
+    "USTR · Mức đối sách trong vụ Airbus, tháng 10/2019",
+    "https://ustr.gov/sites/default/files/files/Press/Releases/LCARevisionNotice.pdf#page=2"
+  ],
+  "boeing": [
+    "WTO · Cho phép EU áp dụng biện pháp đối kháng trong vụ Boeing, 26/10/2020",
+    "https://www.wto.org/english/news_e/news20_e/dsb_26oct20_e.htm"
+  ],
+  "aircraft": [
+    "Ủy ban châu Âu · Trị giá thương mại chịu tác động và thời hạn đình chỉ, 15/6/2021",
+    "https://ec.europa.eu/commission/presscorner/api/files/attachment/869191/Factsheet%20-%20EU-US%20DISPUTES%20ON%20LARGE%20CIVIL%20AIRCRAFT.pdf#page=1"
+  ],
+  "tur52": [
+    "NATO · Thổ Nhĩ Kỳ gia nhập năm 1952",
+    "https://www.nato.int/en/about-us/organization/nato-member-countries"
+  ],
+  "sco25": [
+    "SCO · Thổ Nhĩ Kỳ năm 2012 và quyết định tại Thiên Tân năm 2025",
+    "https://eng.sectsco.org/20260306/2185663.html"
+  ],
+  "turSco": [
+    "Bộ Ngoại giao Thổ Nhĩ Kỳ · Tư cách đối tác SCO",
+    "https://www.mfa.gov.tr/shanghai-cooperation-organization.en.mfa"
+  ],
+  "g20au": [
+    "Tuyên bố New Delhi của G20 năm 2023 · Liên minh châu Phi",
+    "https://www.mea.gov.in/Images/CPV/G20-New-Delhi-Leaders-Declaration.pdf#page=31"
+  ],
+  "g20members": [
+    "Bộ Ngoại giao Canada · Thành phần G20",
+    "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng"
+  ],
+  "imfQuota": [
+    "IMF · Thời điểm và kết quả cải cách hạn ngạch, 27/1/2016",
+    "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr1625a"
+  ],
+  "wtoApp": [
+    "WTO · Báo cáo thường niên 2020, mục Cơ quan Phúc thẩm",
+    "https://www.wto.org/english/res_e/booksp_e/anrep_e/anrep20_chap6_e.pdf#page=9"
+  ],
+  "indoAIIB": [
+    "AIIB · Chi phí và kế hoạch tài chính dự án Indonesia, mục C",
+    "https://www.aiib.org/en/projects/approved/2016/_download/indonesia/document/approved_project_document_national_slum_upgrading.pdf#page=8"
+  ],
+  "indoUrban": [
+    "AIIB · Hồ sơ dự án nâng cấp các khu dân cư nghèo đô thị ở Indonesia",
+    "https://www.aiib.org/en/projects/details/2016/approved/Indonesia-National-Slum-Upgrading.html"
   ]
 };
 
@@ -625,26 +881,60 @@ window.POLICIES = {
     [
       "1991–2000",
       "Duy trì ưu thế và mở rộng các khuôn khổ hợp tác",
-      "Sau khi Liên Xô tan rã, Mỹ có ưu thế tổng hợp lớn. Dưới thời Bill Clinton, Washington vừa thúc đẩy quan hệ với Nga, vừa duy trì mạng lưới đồng minh. Năm 1999, NATO kết nạp ba nước Trung Âu và Mỹ đạt thỏa thuận với Trung Quốc về tiếp cận thị trường trong đàm phán gia nhập WTO. Khác biệt về Kosovo cho thấy giới hạn của đồng thuận với Nga.",
-      ["U.gdp", "yelt", "U.nato1999", "p98", "rnat"]
+      "Sau khi Liên Xô tan rã, Mỹ có ưu thế tổng hợp lớn. Dưới thời Bill Clinton, Washington vừa thúc đẩy quan hệ với Nga, vừa duy trì mạng lưới đồng minh. Năm 1999, NATO kết nạp ba nước Trung Âu và Mỹ đạt thỏa thuận với Trung Quốc về tiếp cận thị trường trong đàm phán gia nhập WTO. Khác biệt về Kosovo cho thấy giới hạn của đồng thuận với Nga. Ngày 5/12/1994, Ukraine, Nga, Mỹ và Anh ký Giác thư Budapest về các bảo đảm an ninh gắn với việc Ukraine gia nhập Hiệp ước Không phổ biến vũ khí hạt nhân với tư cách quốc gia không có vũ khí hạt nhân. Nga, Mỹ và Anh tái khẳng định tôn trọng độc lập, chủ quyền và biên giới hiện có của Ukraine. Điểm 6 quy định tham vấn khi xuất hiện tình huống đặt ra vấn đề về các cam kết. Giác thư không đặt ra nghĩa vụ phòng thủ tập thể như Điều 5 Hiệp ước Bắc Đại Tây Dương.",
+      [
+        "U.gdp",
+        "yelt",
+        "U.nato1999",
+        "p98",
+        "rnat",
+        "bud",
+        "D.alliance.0"
+      ]
     ],
     [
       "2001–2008",
       "An ninh trở thành ưu tiên sau ngày 11/9",
       "Chính quyền George W. Bush dành nhiều nguồn lực cho chống khủng bố, Afghanistan và Iraq. NATO lần đầu viện dẫn Điều 5. Mỹ cũng tham gia đàm phán sáu bên và thúc đẩy hợp tác hạt nhân dân sự với Ấn Độ. Các cam kết dài hạn khiến Washington phải cân nhắc chi phí trong lúc kinh tế Trung Quốc tăng nhanh.",
-      ["U.nato", "U.af", "iraq", "Q.10.4", "usainn", "U.gdp"]
+      [
+        "U.nato",
+        "U.af",
+        "iraq",
+        "Q.10.4",
+        "usainn",
+        "U.gdp"
+      ]
     ],
     [
       "2008–2016",
       "Ứng phó khủng hoảng và tái cân bằng sang châu Á",
-      "Sau khủng hoảng tài chính, Mỹ phối hợp trong G20. Chính quyền Obama điều chỉnh quan hệ với Nga, ký New START năm 2010, đồng thời gắn chính sách châu Á với đồng minh, các cơ chế khu vực và TPP. Việc ký TPP năm 2016 cho thấy tầm quan trọng của quy tắc thương mại trong chiến lược khu vực.",
-      ["fin08", "U.london", "obama", "U.asia", "U.tp"]
+      "Sau khủng hoảng tài chính, Mỹ phối hợp trong G20. Chính quyền Obama điều chỉnh quan hệ với Nga, ký New START năm 2010, đồng thời gắn chính sách châu Á với đồng minh, các cơ chế khu vực và TPP. Việc ký TPP năm 2016 cho thấy tầm quan trọng của quy tắc thương mại trong chiến lược khu vực. Năm 2014, Mỹ và Trung Quốc cùng công bố mục tiêu khí hậu tại Bắc Kinh, tạo thuận lợi cho đàm phán đa phương tại Paris năm 2015. Ngày 3/9/2016, hai nước cùng nộp văn kiện tham gia Thỏa thuận Paris. Đây là bước cụ thể để thỏa thuận sớm đạt ngưỡng có hiệu lực, với ít nhất 55 bên chiếm ít nhất 55% tổng phát thải khí nhà kính toàn cầu.",
+      [
+        "fin08",
+        "U.london",
+        "obama",
+        "U.asia",
+        "U.tp",
+        "cl14",
+        "clcn",
+        "cl16"
+      ]
     ],
     [
       "2017–2026",
       "Cạnh tranh công nghệ và điều chỉnh cam kết",
-      "Chính quyền Trump rút khỏi TPP năm 2017 và áp thuế theo Điều 301 năm 2018. Dưới thời Biden, Mỹ kiểm soát xuất khẩu một số công nghệ bán dẫn năm 2022, đồng thời hợp tác với Trung Quốc về khí hậu. Từ 2025, chính quyền Trump tiếp tục dùng đàm phán thuế quan với EU và Trung Quốc. Lợi ích dài hạn và công cụ từng chính quyền lựa chọn có thể khác nhau.",
-      ["U.stv", "U.ga2017", "U.tar", "U.bis", "U.climate", "euTrade", "Q.8.7", "C.12"]
+      "Chính quyền Trump rút khỏi TPP năm 2017 và áp thuế theo Điều 301 năm 2018. Dưới thời Biden, Mỹ kiểm soát xuất khẩu một số công nghệ bán dẫn năm 2022, đồng thời hợp tác với Trung Quốc về khí hậu. Từ 2025, chính quyền Trump tiếp tục dùng đàm phán thuế quan với EU và Trung Quốc. Lợi ích dài hạn và công cụ từng chính quyền lựa chọn có thể khác nhau. Việc Mỹ rút khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026. Sự thay đổi này cho thấy giới hạn của phối hợp quốc tế khi ưu tiên trong nước thay đổi.",
+      [
+        "U.stv",
+        "U.ga2017",
+        "U.tar",
+        "U.bis",
+        "U.climate",
+        "euTrade",
+        "Q.8.7",
+        "C.12",
+        "withdraw"
+      ]
     ]
   ],
   "2": [
@@ -652,51 +942,112 @@ window.POLICIES = {
       "1991–2000",
       "Giữ môi trường ổn định để phát triển",
       "Bắc Kinh tìm cách mở rộng thị trường và giảm căng thẳng biên giới. Các thỏa thuận với Ấn Độ năm 1993 và 1996, quan hệ đối tác với Nga năm 1996 và thỏa thuận tiếp cận thị trường với Mỹ năm 1999 phục vụ những mục tiêu khác nhau. Khủng hoảng eo biển Đài Loan cho thấy giới hạn của sự xích lại gần Mỹ.",
-      ["C.16", "c_ru", "p98", "tw"]
+      [
+        "C.16",
+        "c_ru",
+        "p98",
+        "tw"
+      ]
     ],
     [
       "2001–2008",
       "Hội nhập vào kinh tế thế giới và mở rộng đối thoại khu vực",
       "Gia nhập WTO ngày 11/12/2001 tạo điều kiện tiếp cận thị trường và đòi hỏi thực hiện các cam kết. Trung Quốc cùng năm nước khác lập SCO năm 2001 rồi chủ trì đàm phán sáu bên từ 2003. Vai trò tổ chức đối thoại bổ sung cho ảnh hưởng kinh tế.",
-      ["C.0", "sco", "sgkor", "Q.10.4"]
+      [
+        "C.0",
+        "sco",
+        "sgkor",
+        "Q.10.4"
+      ]
     ],
     [
       "2008–2016",
       "Từ tiếp nhận quy tắc đến tham gia xây dựng thể chế",
-      "Năm 2010, GDP danh nghĩa của Trung Quốc đạt 6,19 nghìn tỷ USD, vượt Nhật Bản ở mức 5,81 nghìn tỷ. Năm 2013, Chủ tịch Tập Cận Bình đề xuất sáng kiến Vành đai và Con đường. AIIB hoạt động từ năm 2016 và cùng Ngân hàng Thế giới tài trợ dự án. Thể chế mới có thể bổ sung cho những thể chế sẵn có.",
-      ["C.1", "bri", "C.2", "Q.10.12"]
+      "Năm 2010, GDP danh nghĩa của Trung Quốc đạt 6,19 nghìn tỷ USD, vượt Nhật Bản ở mức 5,81 nghìn tỷ. Năm 2013, Chủ tịch Tập Cận Bình đề xuất sáng kiến Vành đai và Con đường. AIIB hoạt động từ năm 2016 và cùng Ngân hàng Thế giới tài trợ dự án. Thể chế mới có thể bổ sung cho những thể chế sẵn có. Năm 2014, Mỹ và Trung Quốc cùng công bố mục tiêu khí hậu tại Bắc Kinh, tạo thuận lợi cho đàm phán đa phương tại Paris năm 2015. Ngày 3/9/2016, hai nước cùng nộp văn kiện tham gia Thỏa thuận Paris. Đây là bước cụ thể để thỏa thuận sớm đạt ngưỡng có hiệu lực, với ít nhất 55 bên chiếm ít nhất 55% tổng phát thải khí nhà kính toàn cầu. Trong kế hoạch tài chính năm 2016 cho dự án nâng cấp các khu dân cư nghèo đô thị ở Indonesia, AIIB và Ngân hàng Thế giới mỗi bên dự kiến cấp 216,5 triệu USD. Hai ngân hàng cùng tài trợ 433 triệu USD trong tổng kinh phí dự kiến của dự án.",
+      [
+        "C.1",
+        "bri",
+        "C.2",
+        "Q.10.12",
+        "cl14",
+        "clcn",
+        "cl16",
+        "indoAIIB",
+        "indoUrban"
+      ]
     ],
     [
       "2017–2026",
       "Bảo đảm nguồn cung và duy trì kết nối quốc tế",
-      "Trước cạnh tranh thương mại và công nghệ, Bắc Kinh đề cao tuần hoàn kép từ năm 2020, lấy thị trường trong nước làm chỗ dựa chính. Hợp tác với Nga và BRICS được mở rộng. Kiểm soát xuất khẩu một số đất hiếm năm 2025 diễn ra song song với tiếp xúc cấp cao với Mỹ, từ Busan tới Thâm Quyến.",
-      ["cn20", "U.bis", "rucn", "Q.10.13", "C.10", "Q.8.7", "C.12"]
+      "Trước cạnh tranh thương mại và công nghệ, Bắc Kinh đề cao tuần hoàn kép từ năm 2020, lấy thị trường trong nước làm chỗ dựa chính. Hợp tác với Nga và BRICS được mở rộng. Kiểm soát xuất khẩu một số đất hiếm năm 2025 diễn ra song song với tiếp xúc cấp cao với Mỹ, từ Busan tới Thâm Quyến. Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung.",
+      [
+        "cn20",
+        "U.bis",
+        "rucn",
+        "Q.10.13",
+        "C.10",
+        "Q.8.7",
+        "C.12",
+        "rusLink",
+        "D.alliance.2"
+      ]
     ]
   ],
   "3": [
     [
       "1991–2000",
       "Định vị lại quan hệ sau khi Liên Xô tan rã",
-      "Dưới thời Boris Yeltsin, Nga phải phục hồi kinh tế và xây dựng quan hệ mới với phương Tây. Nga ký Văn kiện sáng lập với NATO năm 1997, phát triển quan hệ với Trung Quốc và duy trì hợp tác với Ấn Độ. Kosovo năm 1999 bộc lộ khác biệt với Mỹ về sử dụng vũ lực.",
-      ["yelt", "rnat", "c_ru", "inr0", "koso"]
+      "Dưới thời Boris Yeltsin, Nga phải phục hồi kinh tế và xây dựng quan hệ mới với phương Tây. Nga ký Văn kiện sáng lập với NATO năm 1997, phát triển quan hệ với Trung Quốc và duy trì hợp tác với Ấn Độ. Kosovo năm 1999 bộc lộ khác biệt với Mỹ về sử dụng vũ lực. Ngày 5/12/1994, Ukraine, Nga, Mỹ và Anh ký Giác thư Budapest về các bảo đảm an ninh gắn với việc Ukraine gia nhập Hiệp ước Không phổ biến vũ khí hạt nhân với tư cách quốc gia không có vũ khí hạt nhân. Nga, Mỹ và Anh tái khẳng định tôn trọng độc lập, chủ quyền và biên giới hiện có của Ukraine. Điểm 6 quy định tham vấn khi xuất hiện tình huống đặt ra vấn đề về các cam kết. Giác thư không đặt ra nghĩa vụ phòng thủ tập thể như Điều 5 Hiệp ước Bắc Đại Tây Dương. Ngày 23/4/1997, Nga và Trung Quốc thông qua tuyên bố chung về một thế giới đa cực và việc thiết lập trật tự quốc tế mới.",
+      [
+        "yelt",
+        "rnat",
+        "c_ru",
+        "inr0",
+        "koso",
+        "bud",
+        "D.alliance.0",
+        "multi97"
+      ]
     ],
     [
       "2001–2008",
       "Mở rộng lựa chọn ở châu Âu và châu Á",
       "Nga vừa lập Hội đồng NATO – Nga năm 2002 và thương lượng bốn không gian chung với EU, vừa ký hiệp ước với Trung Quốc và tham gia sáng lập SCO năm 2001. Xung đột tại Gruzia tháng 8/2008 khiến hợp tác với phương Tây bị gián đoạn.",
-      ["rnat", "euru", "C.13", "sco", "Q.4.1"]
+      [
+        "rnat",
+        "euru",
+        "C.13",
+        "sco",
+        "Q.4.1"
+      ]
     ],
     [
       "2008–2016",
       "Hợp tác có chọn lọc và bất đồng về an ninh châu Âu",
       "Nga tổ chức hội nghị cấp cao BRIC năm 2009 và ký New START với Mỹ năm 2010. Từ năm 2014, vấn đề Crimea khiến quan hệ với EU và Mỹ căng thẳng. Năm 2015, Nga vẫn cùng các thành viên Hội đồng Bảo an thông qua Nghị quyết 2231 về vấn đề hạt nhân Iran.",
-      ["bric", "obama", "D.ukraine.0", "eurus22", "tri2"]
+      [
+        "bric",
+        "obama",
+        "D.ukraine.0",
+        "eurus22",
+        "tri2"
+      ]
     ],
     [
       "2017–2026",
       "Điều chỉnh quan hệ kinh tế và đối tác",
-      "Khi xung đột Nga – Ukraine leo thang năm 2022, Mỹ và EU mở rộng các biện pháp hạn chế. Xuất khẩu khí đốt sang EU giảm. Nga tăng cường phối hợp với Trung Quốc, duy trì trao đổi với Ấn Độ và thúc đẩy hợp tác trong BRICS. New START hết hiệu lực tháng 2/2026, thu hẹp khuôn khổ đối thoại chiến lược với Mỹ.",
-      ["ukrus", "eurus22", "F.ru-eu", "rucn", "F.ru-in", "Q.10.13", "Suun"]
+      "Khi xung đột Nga – Ukraine leo thang năm 2022, Mỹ và EU mở rộng các biện pháp hạn chế. Xuất khẩu khí đốt sang EU giảm. Nga tăng cường phối hợp với Trung Quốc, duy trì trao đổi với Ấn Độ và thúc đẩy hợp tác trong BRICS. New START hết hiệu lực tháng 2/2026, thu hẹp khuôn khổ đối thoại chiến lược với Mỹ. Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung.",
+      [
+        "ukrus",
+        "eurus22",
+        "F.ru-eu",
+        "rucn",
+        "F.ru-in",
+        "Q.10.13",
+        "Suun",
+        "rusLink",
+        "D.alliance.2"
+      ]
     ]
   ],
   "4": [
@@ -704,25 +1055,51 @@ window.POLICIES = {
       "1991–2000",
       "Dựa vào liên minh và mở rộng đối tác kinh tế",
       "Nhật Bản tái khẳng định liên minh với Mỹ qua tuyên bố năm 1996 và hướng dẫn năm 1997. Cùng lúc, Tokyo mở rộng tham vấn với châu Âu và Trung Quốc. Trường hợp Nhật Bản điều chỉnh viện trợ cho Ấn Độ năm 1998 cho thấy chính sách phát triển còn gắn với mục tiêu an ninh.",
-      ["uj1", "uj97", "euj", "cnja", "inj98"]
+      [
+        "uj1",
+        "uj97",
+        "euj",
+        "cnja",
+        "inj98"
+      ]
     ],
     [
       "2001–2008",
       "Điều chỉnh liên minh và tăng đối thoại khu vực",
       "Tokyo đàm phán với Washington về phân công trách nhiệm trong liên minh, tham gia đàm phán sáu bên và nâng cấp đối tác với Ấn Độ năm 2006. Tuyên bố chung với Trung Quốc năm 2008 thể hiện lợi ích ổn định quan hệ với một đối tác kinh tế lớn.",
-      ["uj2", "Q.10.4", "inj", "C.15"]
+      [
+        "uj2",
+        "Q.10.4",
+        "inj",
+        "C.15"
+      ]
     ],
     [
       "2008–2016",
       "Kết nối hai đại dương",
       "Quan hệ với Ấn Độ được nâng cấp năm 2014. Năm 2016, Thủ tướng Abe Shinzo trình bày ý tưởng về một Ấn Độ Dương – Thái Bình Dương tự do và rộng mở. Kết nối hạ tầng, thương mại và quy tắc trên biển trở thành những hướng hợp tác bổ trợ cho liên minh với Mỹ.",
-      ["inj", "jap", "D.alliance.1"]
+      [
+        "inj",
+        "jap",
+        "D.alliance.1"
+      ]
     ],
     [
       "2017–2026",
       "Kết hợp năng lực trong nước, liên minh và đối tác",
-      "Chiến lược an ninh quốc gia năm 2022 nhấn mạnh yêu cầu tăng cường năng lực của Nhật Bản. Tokyo tiếp tục tham vấn với Mỹ, tham gia Quad và triển khai các hiệp định với EU. Giao thương lớn với Trung Quốc làm tăng lợi ích của kiểm soát bất đồng trên biển.",
-      ["jp22", "japanUS", "D.alliance.3", "euepa", "japEU", "F.cn-jp", "Q.8.3", "Q.8.4"]
+      "Chiến lược an ninh quốc gia năm 2022 nhấn mạnh yêu cầu tăng cường năng lực của Nhật Bản. Tokyo tiếp tục tham vấn với Mỹ, tham gia Quad và triển khai các hiệp định với EU. Giao thương lớn với Trung Quốc làm tăng lợi ích của kiểm soát bất đồng trên biển. Dự toán chi liên quan đến quốc phòng của Nhật Bản cho tài khóa 2026 là khoảng 9,04 nghìn tỷ yên, tăng 3,8% so với tài khóa 2025 nếu tính cả chi phí liên quan đến Okinawa và bố trí lại lực lượng Mỹ.",
+      [
+        "jp22",
+        "japanUS",
+        "D.alliance.3",
+        "euepa",
+        "japEU",
+        "F.cn-jp",
+        "Q.8.3",
+        "Q.8.4",
+        "jpBudget",
+        "jp26"
+      ]
     ]
   ],
   "5": [
@@ -730,25 +1107,51 @@ window.POLICIES = {
       "1991–2000",
       "Hướng Đông trong bối cảnh mở cửa kinh tế",
       "Ấn Độ khởi xướng chính sách Hướng Đông năm 1992, duy trì quan hệ với Nga và đàm phán biên giới với Trung Quốc. Các vụ thử hạt nhân năm 1998 khiến Mỹ và Nhật Bản áp dụng biện pháp hạn chế. Chuyến thăm của Tổng thống Clinton năm 2000 mở thêm kênh đối thoại.",
-      ["india", "inr0", "C.16", "usa98", "inj98", "inusa"]
+      [
+        "india",
+        "inr0",
+        "C.16",
+        "usa98",
+        "inj98",
+        "inusa"
+      ]
     ],
     [
       "2001–2008",
       "Đa dạng hóa quan hệ và bảo đảm nhu cầu phát triển",
       "New Delhi xây dựng đối tác chiến lược với EU, Nhật Bản và thương lượng hợp tác hạt nhân dân sự với Mỹ. Năm 2008, Ấn Độ cũng tiếp tục hợp tác với Nga tại Kudankulam. Một nhu cầu phát triển có thể được đáp ứng qua nhiều quan hệ song phương.",
-      ["ein", "inj", "usainn", "inr0"]
+      [
+        "ein",
+        "inj",
+        "usainn",
+        "inr0"
+      ]
     ],
     [
       "2008–2016",
       "Từ Hướng Đông đến Hành động hướng Đông",
       "Ấn Độ tham gia hội nghị cấp cao BRIC từ 2009 và nâng cấp quan hệ với Nga năm 2010. Năm 2014, chính quyền Modi chuyển sang Hành động hướng Đông, thúc đẩy kết nối với Đông Nam Á và nâng tầm quan hệ với Nhật Bản.",
-      ["bric", "ruinsummit", "india", "inj"]
+      [
+        "bric",
+        "ruinsummit",
+        "india",
+        "inj"
+      ]
     ],
     [
       "2017–2026",
       "Tự chủ chiến lược thông qua nhiều quan hệ đối tác",
       "Ấn Độ gia nhập SCO năm 2017, nâng cấp quan hệ với Mỹ năm 2020 và hợp tác trong Quad. New Delhi tiếp tục giao thương với Nga, Trung Quốc và kết thúc đàm phán thương mại tự do với EU vào tháng 1/2026. Sau Galwan, hai bên vẫn phải đàm phán quản lý biên giới.",
-      ["sco", "U.india", "D.alliance.3", "F.ru-in", "F.cn-in", "F.eu-in", "gat", "gal"]
+      [
+        "sco",
+        "U.india",
+        "D.alliance.3",
+        "F.ru-in",
+        "F.cn-in",
+        "F.eu-in",
+        "gat",
+        "gal"
+      ]
     ]
   ],
   "6": [
@@ -756,25 +1159,49 @@ window.POLICIES = {
       "1991–2000",
       "Xây dựng chính sách đối ngoại và an ninh chung",
       "Hiệp ước Maastricht có hiệu lực năm 1993, đặt nền móng cho chính sách đối ngoại và an ninh chung của EU. Liên minh phát triển quan hệ với Mỹ, ký hiệp định hợp tác với Nga và mở đối thoại cấp cao với Trung Quốc. Quyền hạn về thương mại và an ninh khác nhau.",
-      ["ama", "euus95", "euPca", "chneuro"]
+      [
+        "ama",
+        "euus95",
+        "euPca",
+        "chneuro"
+      ]
     ],
     [
       "2001–2008",
       "Mở rộng đối tác thông qua thị trường và quy tắc",
       "EU xác lập đối tác chiến lược với Trung Quốc và Ấn Độ, xây dựng bốn không gian chung với Nga. Tranh chấp máy bay dân dụng với Mỹ được đưa ra WTO. Sức thương lượng của EU thể hiện rõ ở những lĩnh vực có chính sách chung về thương mại.",
-      ["eu03", "ein", "euru", "boj"]
+      [
+        "eu03",
+        "ein",
+        "euru",
+        "boj"
+      ]
     ],
     [
       "2008–2016",
       "Củng cố năng lực đối ngoại chung",
       "Hiệp ước Lisbon có hiệu lực năm 2009, điều chỉnh bộ máy đối ngoại. EU áp dụng các biện pháp hạn chế với Nga từ năm 2014. Chiến lược toàn cầu năm 2016 đặt vấn đề tự chủ và khả năng hành động trong một môi trường an ninh phức tạp hơn.",
-      ["euTreaty", "eurus22", "euGlobal"]
+      [
+        "euTreaty",
+        "eurus22",
+        "euGlobal"
+      ]
     ],
     [
       "2017–2026",
       "An ninh kinh tế và giảm rủi ro",
-      "La bàn chiến lược tháng 3/2022 đề ra định hướng an ninh và quốc phòng. EU hỗ trợ Ukraine, đa dạng hóa nguồn khí đốt, chủ trương giảm rủi ro trong quan hệ với Trung Quốc và đàm phán thương mại với Mỹ, Ấn Độ. Cần phân biệt thẩm quyền EU với nghĩa vụ của các nước thành viên NATO.",
-      ["euStrateg", "ukra", "F.ru-eu", "C.14", "euTrade", "F.eu-in", "D.alliance.0"]
+      "La bàn chiến lược tháng 3/2022 đề ra định hướng an ninh và quốc phòng. EU hỗ trợ Ukraine, đa dạng hóa nguồn khí đốt, chủ trương giảm rủi ro trong quan hệ với Trung Quốc và đàm phán thương mại với Mỹ, Ấn Độ. Cần phân biệt thẩm quyền EU với nghĩa vụ của các nước thành viên NATO. Có 23 trong 27 nước EU tham gia NATO. Tại La Hay năm 2025, các đồng minh NATO cam kết hướng tới mức chi 5% GDP mỗi năm vào năm 2035, gồm ít nhất 3,5% cho quốc phòng cốt lõi và tối đa 1,5% cho các khoản liên quan đến an ninh và quốc phòng.",
+      [
+        "euStrateg",
+        "ukra",
+        "F.ru-eu",
+        "C.14",
+        "euTrade",
+        "F.eu-in",
+        "D.alliance.0",
+        "hague",
+        "dualNato"
+      ]
     ]
   ]
 };
@@ -794,62 +1221,104 @@ window.TRIANGLE = [
     "10/6/1999",
     "Hai phiếu thuận và một phiếu trắng về Kosovo",
     "Nghị quyết 1244 được thông qua với 14 phiếu thuận, trong đó có Mỹ và Nga. Trung Quốc bỏ phiếu trắng. Nga có thể phản đối chiến dịch của NATO nhưng vẫn phối hợp trong khuôn khổ Liên Hợp Quốc sau xung đột.",
-    ["tri1", "rnat", "koso"]
+    [
+      "tri1",
+      "rnat",
+      "koso"
+    ]
   ],
   [
     1,
     "2001–2002",
     "Cùng xây dựng các cơ chế khác nhau",
-    "Nga và Trung Quốc ký hiệp ước láng giềng và cùng sáng lập SCO năm 2001. Năm 2002, Nga tham gia Hội đồng NATO – Nga cùng Mỹ và các đồng minh. Quan hệ gần gũi hơn với một bên vẫn có thể đi cùng hợp tác với bên kia.",
-    ["C.13", "sco", "rnat"]
+    "Nga và Trung Quốc ký hiệp ước láng giềng và cùng sáng lập SCO năm 2001. Năm 2002, Nga tham gia Hội đồng NATO – Nga cùng Mỹ và các đồng minh. Quan hệ gần gũi hơn với một bên vẫn có thể đi cùng hợp tác với bên kia. Điều 9 Hiệp ước Nga – Trung Quốc năm 2001 quy định tham vấn trong trường hợp an ninh bị đe dọa. Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung.",
+    [
+      "C.13",
+      "sco",
+      "rnat",
+      "D.alliance.2",
+      "rusLink"
+    ]
   ],
   [
     1,
     "19/9/2005",
     "Cùng đàm phán về bán đảo Triều Tiên",
     "Ba nước, Nhật Bản và hai miền Triều Tiên thống nhất Tuyên bố chung ở Bắc Kinh. Trung Quốc đảm nhận vai trò chủ nhà. Kết quả còn tùy vào việc thực hiện cam kết của các bên trực tiếp liên quan.",
-    ["Q.10.4", "sgkor"]
+    [
+      "Q.10.4",
+      "sgkor"
+    ]
   ],
   [
     1,
     "14/10/2006",
     "Từ đối thoại tới biện pháp hạn chế",
     "Cả ba cùng bỏ phiếu thuận khi Hội đồng Bảo an nhất trí thông qua Nghị quyết 1718 về Triều Tiên theo Điều 41. Các nước có thể chuyển công cụ khi hoàn cảnh thay đổi mà vẫn giữ một mục tiêu chung.",
-    ["ir17", "Q.10.5"]
+    [
+      "ir17",
+      "Q.10.5"
+    ]
   ],
   [
     2,
     "2/4/2009",
     "Ứng phó khủng hoảng trong G20",
-    "Mỹ, Nga và Trung Quốc cùng các thành viên khác nhất trí phối hợp phục hồi kinh tế và tăng nguồn lực cho các định chế tài chính quốc tế. Chi phí chung của khủng hoảng tạo động lực hợp tác.",
-    ["U.london", "fin08"]
+    "Mỹ, Nga và Trung Quốc cùng các thành viên khác nhất trí phối hợp phục hồi kinh tế và tăng nguồn lực cho các định chế tài chính quốc tế. Chi phí chung của khủng hoảng tạo động lực hợp tác. Tại London tháng 4/2009, lãnh đạo G20 nhất trí về gói hỗ trợ khoảng 1.100 tỷ USD. Trong đó, nguồn lực có thể huy động của IMF dự kiến tăng từ 250 lên 750 tỷ USD. Phần tăng thêm là 500 tỷ USD.",
+    [
+      "U.london",
+      "fin08",
+      "g20lon"
+    ]
   ],
   [
     2,
     "20/7/2015",
     "Đồng thuận về vấn đề hạt nhân Iran",
     "Dù quan hệ Mỹ – Nga xấu đi sau năm 2014, cả ba vẫn cùng ủng hộ Nghị quyết 2231 về thỏa thuận hạt nhân Iran. Nghị quyết nhận đủ 15 phiếu thuận.",
-    ["tri2", "D.ukraine.0"]
+    [
+      "tri2",
+      "D.ukraine.0"
+    ]
   ],
   [
     2,
     "25/2/2022",
     "Ba lập trường tại Hội đồng Bảo an",
     "Dự thảo S/2022/155 về Ukraine nhận 11 phiếu thuận, 1 phiếu chống và 3 phiếu trắng. Mỹ bỏ phiếu thuận, Nga phủ quyết, Trung Quốc bỏ phiếu trắng. Phiếu trắng của một thành viên thường trực không có hiệu lực phủ quyết.",
-    ["tri3", "U.ger", "U.un"]
+    [
+      "tri3",
+      "U.ger",
+      "U.un"
+    ]
   ],
   [
     2,
     "2/3/2022",
     "Chuyển diễn đàn sang Đại hội đồng",
     "Nghị quyết ES-11/1 nhận 141 phiếu thuận, 5 phiếu chống và 35 phiếu trắng. Mỹ bỏ phiếu thuận, Nga bỏ phiếu chống, Trung Quốc bỏ phiếu trắng. Tại đây không có quyền phủ quyết. Nghị quyết thể hiện lập trường chính trị rộng rãi, khác với một quyết định cưỡng chế của Hội đồng Bảo an.",
-    ["tri22", "U.gar", "U.un"]
+    [
+      "tri22",
+      "U.gar",
+      "U.un"
+    ]
   ],
   [
     2,
     "2023–2026",
     "Ba quan hệ vận động khác nhịp",
-    "Mỹ và Trung Quốc đối thoại ở Woodside năm 2023, Busan năm 2025 và Thâm Quyến năm 2026. Nga và Trung Quốc ra tuyên bố chung tháng 5/2024. Trong khi đó, New START giữa Mỹ và Nga hết hiệu lực ngày 5/2/2026. Không thể suy ra quan hệ của hai cặp còn lại chỉ từ một cặp.",
-    ["Q.8.6", "Q.8.7", "C.12", "rucn", "Suun"]
+    "Mỹ và Trung Quốc đối thoại ở Woodside năm 2023, Busan năm 2025 và Thâm Quyến năm 2026. Nga và Trung Quốc ra tuyên bố chung tháng 5/2024. Trong khi đó, New START giữa Mỹ và Nga hết hiệu lực ngày 5/2/2026. Không thể suy ra quan hệ của hai cặp còn lại chỉ từ một cặp. Xét theo mức cam kết, Nga – Trung Quốc thuộc mức liên kết. Hai nước phối hợp chiến lược nhưng không cam kết phòng thủ chung. Kết quả thương mại Mỹ – Trung Quốc tại Busan thuộc mức hợp tác theo vấn đề, trong khi cuộc gặp Mỹ – Nga tại Alaska tháng 8/2025 cho thấy kênh đối thoại còn được duy trì.",
+    [
+      "Q.8.6",
+      "Q.8.7",
+      "C.12",
+      "rucn",
+      "Suun",
+      "rusLink",
+      "D.alliance.2",
+      "busUS",
+      "busCN",
+      "as25"
+    ]
   ]
 ];

@@ -4,7 +4,7 @@ window.QDATA[6] = {
   "short": "Hợp tác hay xung đột",
   "title": "Điều gì khiến các nước lớn chọn xung đột hay hợp tác?",
   "time": "8–10 phút",
-  "tldr": "Để giải thích vì sao hai nước vừa hợp tác vừa xung đột, cần xét từng vấn đề và <b>sáu nhân tố ở ba phạm vi</b>. Trong quan hệ song phương, đó là tương quan sức mạnh, cấu trúc lợi ích và lòng tin. Bên ngoài có tác động của bên thứ ba và bối cảnh quốc tế, kể cả thể chế đa phương. Trong mỗi nước, chính trị nội bộ quyết định mức nhượng bộ có thể chấp nhận. Kỳ vọng tiếp tục trao đổi khuyến khích hợp tác, còn lo ngại đối tác giành ưu thế có thể thu hẹp khả năng thỏa thuận. Mỹ và Trung Quốc vẫn cạnh tranh về công nghệ nhưng cùng ra Tuyên bố Sunnylands về khí hậu và nhất trí nối lại liên lạc quân sự tại Woodside tháng 11/2023.",
+  "tldr": "Để giải thích vì sao hai nước vừa hợp tác vừa xung đột, cần xét từng vấn đề và <b>sáu nhân tố ở ba phạm vi</b>. Trong quan hệ song phương, đó là tương quan sức mạnh, cấu trúc lợi ích và lòng tin. Bên ngoài có tác động của bên thứ ba và bối cảnh quốc tế, kể cả thể chế đa phương. Trong mỗi nước, chính trị nội bộ quyết định mức nhượng bộ có thể chấp nhận. Kỳ vọng tiếp tục trao đổi khuyến khích hợp tác, còn lo ngại đối tác giành ưu thế có thể thu hẹp khả năng thỏa thuận. Mỹ và Trung Quốc vẫn cạnh tranh về công nghệ nhưng cùng ra Tuyên bố Sunnylands về khí hậu và nhất trí nối lại liên lạc quân sự tại Woodside tháng 11/2023. Giác thư Budapest năm 1994 cho thấy cần phân biệt tham vấn với phòng thủ tập thể.",
   "keywords": [
     "vùng thỏa thuận",
     "issue linkage",
@@ -28,7 +28,8 @@ window.QDATA[6] = {
       [
         "Lợi ích bổ sung và liên kết các vấn đề có thể mở rộng vùng thỏa thuận. Lo ngại bên kia được lợi nhiều hơn có thể cản trở hợp tác dù cả hai cùng có lợi.",
         "Theo Copeland, kỳ vọng về trao đổi trong tương lai ảnh hưởng đến cách đánh giá chi phí gián đoạn hiện tại.",
-        "Thiếu lòng tin có thể tạo thế lưỡng nan an ninh khi bên kia coi biện pháp tự bảo vệ là mối đe dọa."
+        "Thiếu lòng tin có thể tạo thế lưỡng nan an ninh khi bên kia coi biện pháp tự bảo vệ là mối đe dọa.",
+        "Giác thư Budapest năm 1994 nêu các bảo đảm an ninh và quy định tham vấn. Tại Paris năm 2014, chỉ ba trong bốn bên ký tham dự cuộc họp."
       ],
       9
     ],
@@ -45,7 +46,8 @@ window.QDATA[6] = {
       [
         "Cạnh tranh công nghệ gắn với lợi thế tương đối và đối tác trong chuỗi cung ứng. Bộ Tứ tác động đến tính toán khu vực. Thỏa thuận thương mại giai đoạn một tháng 1/2020 vẫn để lại nhiều biện pháp thuế quan.",
         "Tháng 11/2023, Sunnylands đề cập chuyển đổi năng lượng và khí mê-tan. Woodside ghi nhận nhất trí nối lại liên lạc quân sự cấp cao.",
-        "Động cơ hỗn hợp khiến hai bên vừa muốn tránh tổn thất vừa tranh giành lợi thế. Liên minh phòng thủ và chiến tranh trực tiếp quy mô lớn là hai ngưỡng cần giải thích theo hoàn cảnh."
+        "Động cơ hỗn hợp khiến hai bên vừa muốn tránh tổn thất vừa tranh giành lợi thế. Liên minh phòng thủ và chiến tranh trực tiếp quy mô lớn là hai ngưỡng cần giải thích theo hoàn cảnh.",
+        "Thỏa thuận năm 2020 đặt mục tiêu mua thêm ít nhất 200 tỷ USD trong hai năm. Đối chiếu quá trình phối hợp về khí hậu từ Bắc Kinh năm 2014 tới Sunnylands năm 2023."
       ],
       17
     ]
@@ -253,133 +255,15 @@ window.QDATA[6] = {
   "caseUsRu": [
     {
       "t": "1991–2000: từ đối thủ sang đối tác, rồi nghi kỵ",
-      "events": [
-        [
-          "7/1991",
-          "START I — cắt giảm vũ khí chiến lược"
-        ],
-        [
-          "2/1992",
-          "Tuyên bố Camp David: không còn coi nhau là đối thủ"
-        ],
-        [
-          "1/1993",
-          "START II"
-        ],
-        [
-          "1994",
-          "Nga tham gia Đối tác vì hòa bình"
-        ],
-        [
-          "5/1997",
-          "Đạo luật sáng lập NATO – Nga; Nga vào nhóm G8"
-        ],
-        [
-          "3/1999",
-          "NATO kết nạp Ba Lan, Hungary, Séc"
-        ],
-        [
-          "3–6/1999",
-          "NATO không kích Nam Tư; Nga tạm ngừng quan hệ với NATO"
-        ]
-      ],
       "why": "Nga suy yếu trong khi Mỹ giữ ưu thế tổng hợp. Nga có nhu cầu hội nhập và tiếp cận vốn. Kosovo và NATO mở rộng năm 1999 làm gia tăng nghi kỵ."
     },
     {
       "t": "2001–2008: hợp tác rồi thất vọng",
-      "events": [
-        [
-          "9/2001",
-          "Putin là lãnh đạo nước ngoài đầu tiên gọi điện cho Bush sau 11/9"
-        ],
-        [
-          "12/2001",
-          "Mỹ rút khỏi Hiệp ước ABM"
-        ],
-        [
-          "5/2002",
-          "SORT và Hội đồng NATO – Nga (Rome)"
-        ],
-        [
-          "3/2003",
-          "Chiến tranh Iraq: Nga cùng Pháp, Đức phản đối"
-        ],
-        [
-          "3/2004",
-          "NATO kết nạp 7 nước, gồm ba nước Baltic"
-        ],
-        [
-          "2003–2005",
-          "“Cách mạng hồng” ở Gruzia, “cách mạng da cam” ở Ukraine"
-        ],
-        [
-          "2/2007",
-          "Phát biểu tại Munich"
-        ],
-        [
-          "4/2008",
-          "Thượng đỉnh Bucharest"
-        ],
-        [
-          "8/2008",
-          "Chiến tranh Nga – Gruzia"
-        ]
-      ],
-      "why": "NT4 (mối đe dọa chung là khủng bố) kéo hai bên lại gần; nhưng hành động đơn phương của Mỹ (Iraq, ABM) và việc NATO mở rộng làm NT3 xấu đi. Nga hợp tác rồi thất vọng; bất đồng tập trung vào cách Mỹ dùng sức mạnh."
+      "why": "Lợi ích chung trong chống khủng bố thúc đẩy phối hợp sau ngày 11/9. Bất đồng về Iraq, Hiệp ước ABM và NATO mở rộng lại làm suy giảm lòng tin."
     },
     {
       "t": "Từ bước ngoặt 2008 · Tái thiết lập năm 2009 rồi đối đầu",
-      "events": [
-        [
-          "3/2009",
-          "“Tái thiết lập” tại Geneva"
-        ],
-        [
-          "4/2010",
-          "New START ký tại Prague"
-        ],
-        [
-          "3/2011",
-          "Nghị quyết 1973 về Libya: Nga bỏ phiếu trắng, rồi cho rằng NATO vượt ủy quyền"
-        ],
-        [
-          "2013",
-          "Vụ Snowden"
-        ],
-        [
-          "3/2014",
-          "Nga tuyên bố sáp nhập Crimea. Các thành viên còn lại đình chỉ tham gia cơ chế G8."
-        ],
-        [
-          "7/2014",
-          "MH17; trừng phạt theo lĩnh vực"
-        ],
-        [
-          "9/2015",
-          "Nga can thiệp quân sự ở Syria"
-        ],
-        [
-          "8/2019",
-          "Hiệp ước INF chấm dứt"
-        ],
-        [
-          "2/2022",
-          "Xung đột Nga – Ukraine leo thang"
-        ],
-        [
-          "2/2023",
-          "Nga đình chỉ tham gia New START"
-        ],
-        [
-          "2025",
-          "Đối thoại Mỹ – Nga về Ukraine (Riyadh 2/2025; Alaska 8/2025)"
-        ],
-        [
-          "5/2/2026",
-          "New START hết hạn"
-        ]
-      ],
-      "why": "NT1: Nga lo mất ảnh hưởng ở không gian hậu Xô viết. NT2: va chạm lợi ích cốt lõi. NT3: nghi kỵ tích tụ từ 1999. NT4: Ukraine và Gruzia là bên thứ ba. NT6: chính trị trong nước hai bên củng cố đường lối cứng. Ngay trong đối đầu, hai bên vẫn giữ đối thoại năm 2025 — hợp tác theo vấn đề."
+      "why": "Ưu tiên an ninh và cách nhìn về trật tự châu Âu ngày càng khác nhau. Khủng hoảng Ukraine tác động đến nhiều lĩnh vực. Việc hai bên nối lại đối thoại năm 2025 chưa đồng nghĩa với đạt được thỏa thuận giải quyết bất đồng."
     }
   ],
   "caseSix": {
@@ -387,33 +271,51 @@ window.QDATA[6] = {
       [
         "10/2002 – 2003",
         "Khởi phát",
-        "Khủng hoảng từ cuối 2002. Triều Tiên tuyên bố rút khỏi NPT tháng 1/2003. Vòng đàm phán sáu bên đầu tiên diễn ra tại Bắc Kinh tháng 8/2003."
+        "Khủng hoảng từ cuối 2002. Triều Tiên tuyên bố rút khỏi NPT tháng 1/2003. Vòng đàm phán sáu bên đầu tiên diễn ra tại Bắc Kinh tháng 8/2003.",
+        [
+          "sgkor",
+          "Q.10.4"
+        ]
       ],
       [
         "19/9/2005",
         "Tuyên bố chung",
-        "Triều Tiên cam kết từ bỏ vũ khí hạt nhân đổi lấy năng lượng và bảo đảm an ninh; cùng tháng, Bộ Tài chính Mỹ chỉ định Banco Delta Asia — tiến trình đổ vỡ."
+        "Ngày 19/9/2005, sáu bên đạt Tuyên bố chung tại Bắc Kinh. Bất đồng về các biện pháp tài chính của Mỹ đối với Banco Delta Asia gây khó khăn cho việc thực hiện. Vòng thứ năm vẫn khai mạc ngày 9/11/2005. Trong tuyên bố, Triều Tiên cam kết từ bỏ vũ khí hạt nhân và các chương trình hạt nhân hiện có. Các bên cũng đề cập hợp tác năng lượng, bình thường hóa quan hệ và bảo đảm an ninh.",
+        [
+          "bda",
+          "fifth",
+          "Q.10.4"
+        ]
       ],
       [
         "7–10/2006",
         "Thử nghiệm",
-        "Triều Tiên thử tên lửa rồi thử hạt nhân; Nghị quyết 1718 (14/10/2006) dùng Chương VII nhưng giới hạn ở Điều 41 — chỉ biện pháp không dùng vũ lực."
+        "Triều Tiên thử tên lửa rồi thử hạt nhân; Nghị quyết 1718 (14/10/2006) dùng Chương VII nhưng giới hạn ở Điều 41 — chỉ biện pháp không dùng vũ lực.",
+        [
+          "Q.10.5"
+        ]
       ],
       [
         "2 & 10/2007",
         "Hai thỏa thuận",
-        "“Hành động đổi hành vi”; năm nhóm công tác, trong đó có nhóm về cơ chế hòa bình và an ninh Đông Bắc Á do Nga chủ trì."
+        "Các bên thỏa thuận những bước thực hiện cụ thể và lập năm nhóm công tác, trong đó có nhóm về cơ chế hòa bình và an ninh Đông Bắc Á.",
+        [
+          "kr07"
+        ]
       ],
       [
         "12/2008",
-        "Dừng",
-        "Các bên chưa thống nhất về kiểm chứng để triển khai cam kết. Cần phân biệt bế tắc này với Tuyên bố chung đã đạt được năm 2005."
+        "Bế tắc về kiểm chứng",
+        "Các bên chưa thống nhất về kiểm chứng để triển khai cam kết. Cần phân biệt bế tắc này với Tuyên bố chung đã đạt được năm 2005.",
+        [
+          "kr08"
+        ]
       ]
     ],
     "actors": [
       [
         "Mỹ",
-        "Phi hạt nhân hóa có kiểm chứng trước, bình thường hóa sau; không đàm phán song phương",
+        "Phi hạt nhân hóa có kiểm chứng. Mỹ ưu tiên khuôn khổ sáu bên, đồng thời có tiếp xúc song phương với Triều Tiên.",
         "Triều Tiên chuyển vật liệu hạt nhân ra ngoài"
       ],
       [
@@ -518,11 +420,21 @@ window.QDATA[6] = {
     {
       "cases": [
         [
+          "Giác thư Budapest và tham vấn năm 2014",
+          9,
+          [
+            8,
+            9,
+            10
+          ]
+        ],
+        [
           "Công nghệ",
           13,
           [
             3,
-            6
+            6,
+            11
           ]
         ],
         [
@@ -537,7 +449,9 @@ window.QDATA[6] = {
           15,
           [
             5,
-            7
+            7,
+            12,
+            13
           ]
         ]
       ]
@@ -639,7 +553,7 @@ window.QDATA[6] = {
   ],
   "us": {
     "topic": "Mỹ – Trung giai đoạn 2018–2024 chọn gì?",
-    "text": "Trong công nghệ, lo ngại về chuyển dịch sức mạnh, cách nhìn về ý đồ của đối phương và sức ép bảo vệ ngành trong nước khiến Mỹ chọn hạn chế. Với khí hậu, hai nước đều chịu thiệt hại nếu không hành động. Tuyên bố Sunnylands năm 2023 xác lập các hướng phối hợp trước COP28.",
+    "text": "Trong công nghệ, lo ngại về chuyển dịch sức mạnh, cách nhìn về ý đồ của đối phương và sức ép bảo vệ ngành trong nước khiến Mỹ chọn hạn chế. Với khí hậu, hai nước đều chịu thiệt hại nếu không hành động. Tuyên bố Sunnylands năm 2023 xác lập các hướng phối hợp trước COP28. Trong thỏa thuận giai đoạn một ký ngày 15/1/2020, Trung Quốc cam kết mua thêm ít nhất 200 tỷ USD hàng hóa và dịch vụ Mỹ thuộc danh mục trong hai năm 2020–2021 so với mức cơ sở năm 2017. Con số này là mức cam kết, cần phân biệt với giá trị mua thực tế.",
     "limit": "Đối tác cung ứng công nghệ tác động đến hiệu quả hạn chế. Diễn đàn khí hậu giúp hai bên phối hợp mục tiêu. Tuyên bố chung mới cho thấy ý định hợp tác, cần theo dõi việc thực hiện để đánh giá kết quả.",
     "refs": [
       "bis",
@@ -678,6 +592,30 @@ window.QDATA[6] = {
       [
         "Bộ Ngoại giao Mỹ · Tuyên bố Sunnylands năm 2023",
         "https://2021-2025.state.gov/sunnylands-statement-on-enhancing-cooperation-to-address-the-climate-crisis/"
+      ],
+      [
+        "Liên Hợp Quốc · Giác thư Budapest ngày 5/12/1994, các điểm 1–6",
+        "https://treaties.un.org/doc/Publication/UNTS/Volume%203007/Part/volume-3007-I-52241.pdf"
+      ],
+      [
+        "Anh, Mỹ và Ukraine · Tham vấn tại Paris ngày 5/3/2014",
+        "https://www.gov.uk/government/news/joint-statement-by-foreign-ministers-of-uk-us-and-ukraine-on-budapest-memorandum"
+      ],
+      [
+        "NATO · Hiệp ước Bắc Đại Tây Dương, Điều 5 (1949)",
+        "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+      ],
+      [
+        "USTR · Thỏa thuận Mỹ – Trung Quốc, Điều 6.2 và Phụ lục 6.1",
+        "https://ustr.gov/sites/default/files/files/agreements/phase%20one%20agreement/Economic_And_Trade_Agreement_Between_The_United_States_And_China_Text.pdf#page=53"
+      ],
+      [
+        "Mỹ và Trung Quốc · Tuyên bố chung về biến đổi khí hậu tại Bắc Kinh ngày 12/11/2014",
+        "https://obamawhitehouse.archives.gov/the-press-office/2014/11/11/us-china-joint-announcement-climate-change"
+      ],
+      [
+        "Bộ Ngoại giao Trung Quốc · Tuyên bố chung về khí hậu và tiến trình Paris",
+        "https://www.mfa.gov.cn/mfa_eng/zy/gb/202405/t20240531_11367321.html"
       ]
     ]
   }

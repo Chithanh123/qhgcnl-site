@@ -1,12 +1,14 @@
 const fs=require("node:fs"), vm=require("node:vm"), assert=require("node:assert/strict");
-const {join,relative}=require('node:path'),base=join(__dirname,"dist");
+const {join,relative}=require('node:path'),base=__dirname;
 const read=path=>fs.readFileSync(join(base,path),'utf8');
 const html=read('index.html');
 
 // Resolve references as a Pages project, including on case-insensitive Windows.
 const project = new URL('https://example.org/test-project/');
-const entries = fs.readdirSync(base, {recursive:true, withFileTypes:true});
-const files = new Set();
+const entries = fs.readdirSync(join(base,'assets'), {recursive:true, withFileTypes:true});
+const files = new Set(['index.html']);
+assert(fs.existsSync(join(base,'.nojekyll')));
+assert(html.includes('src="assets/js/app.js"') && html.includes('id="main"'));
 for (const entry of entries) {
   assert(!entry.isSymbolicLink() && !entry.name.startsWith('.'), entry.name);
   if (entry.isFile()) {

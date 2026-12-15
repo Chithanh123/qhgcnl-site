@@ -190,7 +190,12 @@ window.QDATA[2] = {
       "p": "Xét cấu trúc nguồn lực, phạm vi ảnh hưởng và khả năng đặt quy tắc. Đồ thị chỉ minh họa hai trục đầu."
     },
     {
-      "widget": "tier-scatter"
+      "widget": "tier-scatter",
+      "sources": [
+        "Q.2.1",
+        "U.ow",
+        "regional"
+      ]
     },
     {
       "h": "II. Bốn khái niệm"
@@ -264,7 +269,8 @@ window.QDATA[2] = {
           "Vai trò của nước nhỏ",
           8,
           [
-            3
+            3,
+            12
           ]
         ],
         [
@@ -282,7 +288,8 @@ window.QDATA[2] = {
             5,
             6,
             7,
-            8
+            8,
+            13
           ]
         ]
       ]
@@ -291,7 +298,12 @@ window.QDATA[2] = {
       "h": "III. Ba cặp dễ nhầm"
     },
     {
-      "widget": "tier-confuse"
+      "widget": "tier-confuse",
+      "sources": [
+        "Q.2.1",
+        "gdpr",
+        "gdprScope"
+      ]
     },
     {
       "h": "IV. Luyện phân loại nhanh"
@@ -393,11 +405,11 @@ window.QDATA[2] = {
     "evidence": "Buzan và Wæver phân biệt siêu cường, cường quốc và cường quốc khu vực. Khi trả lời khái niệm thứ tư, cường quốc lĩnh vực, chuyển trọng tâm từ “ảnh hưởng ở đâu?” sang “ảnh hưởng về việc gì?”. Mô hình ba bàn cờ của Nye và Welch cũng cho thấy ưu thế trong an ninh có thể đi cùng thương lượng cân sức hơn trong kinh tế và ảnh hưởng phân tán ở các vấn đề xuyên quốc gia.",
     "reading": [
       [
-        "Barry Buzan và Ole Wæver · Regions and Powers",
-        "https://www.cambridge.org/core/books/abs/regions-and-powers/introduction/AD6B6CC98943A2B4C53E73E4439A6CBD"
+        "Barry Buzan và Ole Wæver · Phân biệt siêu cường, cường quốc và cường quốc khu vực",
+        "https://www.cambridge.org/core/books/abs/regions-and-powers/regions-and-powers-summing-up-and-looking-ahead/4922210C07D6FF383C924CAB2BD1FC7A"
       ],
       [
-        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation",
+        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation (thư mục và mục lục)",
         "https://www.pearson.com/en-us/subject-catalog/p/understanding-global-conflict-and-cooperation-an-introduction-to-theory-and-history/P200000003002/9780135571439"
       ],
       [
@@ -409,8 +421,8 @@ window.QDATA[2] = {
         "https://users.metu.edu.tr/utuba/Layne.pdf#page=2"
       ],
       [
-        "Ngân hàng Thế giới · GDP của Mỹ theo giá hiện hành",
-        "https://data.worldbank.org/country/united-states"
+        "Ngân hàng Thế giới · GDP danh nghĩa của Mỹ, USD hiện hành (JSON)",
+        "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.CD?date=1991:2025&format=json"
       ],
       [
         "IMF · Cơ cấu dự trữ ngoại hối quý IV/2025, công bố tháng 3/2026",
@@ -425,16 +437,24 @@ window.QDATA[2] = {
         "https://www.mofa.go.jp/region/n-america/us/q%26a/ref/1.html"
       ],
       [
-        "Fox · The Super-Powers (1944)",
+        "William T. R. Fox · The Super-Powers (1944, thông tin thư mục)",
         "https://books.google.com/books/about/The_Super_Powers_The_United_States_Brita.html?id=jyaAAQAACAAJ"
       ],
       [
-        "EUR-Lex · Quy định 2016/679, Điều 3 khoản 2",
-        "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/"
+        "GDPR · Nguyên văn Điều 3 về phạm vi áp dụng theo lãnh thổ (bản tra cứu)",
+        "https://gdpr-info.eu/art-3-gdpr/"
       ],
       [
         "Ủy ban châu Âu · Phạm vi áp dụng GDPR",
         "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en"
+      ],
+      [
+        "Barry Buzan và Ole Wæver · Các cấp độ phân tích an ninh và vai trò của khu vực",
+        "https://www.cambridge.org/core/books/abs/regions-and-powers/security-complexes-a-theory-of-regional-security/7644F3C24A490F0FA88E4904FEEA65C7"
+      ],
+      [
+        "Fed · Vai trò quốc tế của đồng USD, 2025",
+        "https://www.federalreserve.gov/econres/notes/feds-notes/the-international-role-of-the-u-s-dollar-2025-edition-20250718.html"
       ]
     ]
   }

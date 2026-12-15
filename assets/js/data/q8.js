@@ -232,7 +232,8 @@ window.QDATA[8] = {
       "callout": "<b>Mâu thuẫn</b> là sự không tương thích về lợi ích hoặc mục tiêu. Trong 35 năm 1991–2026, mức độ biểu hiện có thể thay đổi từ bất đồng ngoại giao đến xung đột công khai."
     },
     {
-      "widget": "35years"
+      "widget": "35years",
+      "annotation": "Nhận định tổng hợp trong phạm vi sáu chủ thể trên bản đồ. Các sự kiện được trình bày riêng theo từng cặp quan hệ."
     },
     {
       "h": "II. Đặc điểm bao trùm"
@@ -286,14 +287,22 @@ window.QDATA[8] = {
           [
             9,
             10,
-            11
+            11,
+            14,
+            15,
+            16,
+            17
           ]
         ],
         [
           "Quyền tham gia đặt quy tắc",
           10,
           [
-            1
+            1,
+            18,
+            19,
+            20,
+            21
           ]
         ],
         [
@@ -303,7 +312,10 @@ window.QDATA[8] = {
             6,
             7,
             12,
-            13
+            13,
+            22,
+            16,
+            23
           ]
         ]
       ]
@@ -442,8 +454,8 @@ window.QDATA[8] = {
     "evidence": "Theo Lascurettes, các nước có thể thiết kế quy tắc chung để hạn chế ảnh hưởng của chủ thể mà họ coi là đối thủ. Hợp tác trong một nhóm vì thế có thể đi kèm cạnh tranh với bên ngoài. Muốn chứng minh ý đồ loại trừ, hãy kiểm tra điều kiện tham gia, quyền biểu quyết và mục tiêu khi lập thể chế.",
     "reading": [
       [
-        "Kyle Lascurettes · Orders of Exclusion, chương 1",
-        "https://academic.oup.com/book/36872/chapter-abstract/322080236"
+        "H-Diplo / ISSF · Thảo luận Orders of Exclusion và phản hồi của Kyle Lascurettes về quy tắc loại trừ",
+        "https://issforum.org/ISSF/PDF/ISSF-Roundtable-12-12.pdf#page=19"
       ],
       [
         "Julia Morse và Robert Keohane · Contested Multilateralism",
@@ -492,6 +504,46 @@ window.QDATA[8] = {
       [
         "Nhà Trắng · Kết quả thương mại sau cuộc gặp Busan, công bố tháng 11/2025",
         "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/"
+      ],
+      [
+        "Hội đồng EU · 23 trong 27 thành viên EU tham gia NATO",
+        "https://www.consilium.europa.eu/en/policies/eu-nato-cooperation/"
+      ],
+      [
+        "Tuyên bố chung của lãnh đạo Bộ tứ ngày 12/3/2021 · Mục tiêu và các lĩnh vực phối hợp",
+        "https://www.mofa.go.jp/mofaj/files/100159230.pdf#page=1"
+      ],
+      [
+        "Bộ Ngoại giao Ấn Độ · Hội nghị cấp cao BRIC đầu tiên ở Yekaterinburg, 16/6/2009",
+        "https://www.mea.gov.in/Portal/ForeignRelation/BriefonBRICS2023.pdf#page=1"
+      ],
+      [
+        "SCO · Từ Nhóm Thượng Hải đến thành lập SCO và mở rộng thành viên",
+        "https://eng.sectsco.org/20170109/192193.html"
+      ],
+      [
+        "NATO · Kosovo và lực lượng KFOR, tháng 3–6/1999",
+        "https://www.nato.int/en/what-we-do/operations-and-missions/kosovo-air-campaign-march-june-1999"
+      ],
+      [
+        "Hội đồng Bảo an · Hồ sơ thảo luận về Iraq năm 2003",
+        "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/2000-2003/Chapter%208/Middle%20East/00-03_8_31A%20The%20situation%20between%20Iraq%20and%20Kuwait.pdf#page=36"
+      ],
+      [
+        "IMF · Khủng hoảng tài chính và sự lan truyền giữa các nền kinh tế",
+        "https://www.imf.org/en/news/articles/2015/09/28/04/53/sores093013a"
+      ],
+      [
+        "Bộ Thương mại Mỹ · Kiểm soát xuất khẩu bán dẫn năm 2022",
+        "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+      ],
+      [
+        "Bộ Ngoại giao Trung Quốc · Tuyên bố chung Trung Quốc – Nga, 16/5/2024",
+        "https://www.fmprc.gov.cn/eng/gjhdq_665435/3265_665445/3220_664352/3222_664356/202405/t20240517_11306326.html"
+      ],
+      [
+        "ASEAN · Tầm nhìn ASEAN về Ấn Độ Dương – Thái Bình Dương, phần cơ chế do ASEAN dẫn dắt",
+        "https://asean.org/wp-content/uploads/2019/06/ASEAN-Outlook-on-the-Indo-Pacific_FINAL_22062019.pdf#page=2"
       ]
     ]
   }

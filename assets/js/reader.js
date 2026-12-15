@@ -6,7 +6,8 @@ const fmt=(n,digits=2)=>n.toLocaleString("vi-VN",{minimumFractionDigits:digits,m
 let serial=0;
 QH.cite=function(refs,label="Nguồn"){
   const id="refs-"+(++serial);
-  const links=refs.map(([title,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url).replaceAll('"','&quot;')+'">'+esc(title)+'</a>').join("");
+  const unique=Array.from(new Map(refs.map(row=>[row[1],row])).values());
+  const links=unique.map(([title,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url).replaceAll('"','&quot;')+'">'+esc(title)+'</a>').join("");
   return ' <span class="citation"><button type="button" class="cite-btn" aria-expanded="false" aria-controls="'+id+'">'+esc(label)+'</button><span class="cite-pop" id="'+id+'" role="group" aria-label="Nguồn đối chiếu" hidden>'+links+'</span></span>';
 };
 // U and C point to country sources, Q to a reading, D to a document and F to a pair statistic.

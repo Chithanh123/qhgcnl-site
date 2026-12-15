@@ -4,41 +4,92 @@ window.PAIR_FACTS = {
     "name": "Trung Quốc",
     "note": "Thuế quan có thể làm thay đổi dòng hàng. Năm 2024, Mỹ còn nhập 440,32 tỷ USD hàng hóa từ Trung Quốc.",
     "rows": [
-      [2000, 16185.2, 100018.2],
-      [2007, 62936.9, 321442.9],
-      [2025, 105977.8, 308651.9]
+      [
+        2000,
+        16185.2,
+        100018.2
+      ],
+      [
+        2007,
+        62936.9,
+        321442.9
+      ],
+      [
+        2025,
+        105977.8,
+        308651.9
+      ]
     ],
-    "ref": ["U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và Trung Quốc (triệu USD)", "https://www.census.gov/foreign-trade/balance/c5700.html"],
+    "ref": [
+      "U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và Trung Quốc (triệu USD)",
+      "https://www.census.gov/foreign-trade/balance/c5700.html"
+    ],
     "reporter": "Mỹ",
     "extra": {
       "year": "2018–2019",
       "value": "9,4 tỷ USD",
       "label": "Tổn thất xuất khẩu đậu tương Mỹ ước tính theo năm",
       "note": "USDA ước tính thiệt hại với toàn bộ nông sản Mỹ là 13,2 tỷ USD mỗi năm do thuế đáp trả từ giữa năm 2018 đến hết năm 2019. Đây là ước tính cho tất cả đối tác áp thuế, gồm cả Trung Quốc.",
-      "ref": ["USDA · Thiệt hại do thuế đáp trả từ giữa 2018 đến hết 2019", "https://ers.usda.gov/sites/default/files/_laserfiche/publications/102980/ERR-304.pdf?v=13480#page=3"]
+      "ref": [
+        "USDA · Thiệt hại do thuế đáp trả từ giữa 2018 đến hết 2019",
+        "https://ers.usda.gov/sites/default/files/_laserfiche/publications/102980/ERR-304.pdf?v=13480#page=3"
+      ]
     }
   },
   "us-eu": {
     "name": "EU",
     "note": "Mỹ mua từ EU nhiều hàng hóa hơn chiều ngược lại. Dịch vụ được thống kê riêng.",
     "rows": [
-      [2000, 168181.1, 226900.8],
-      [2007, 244165.9, 354409.3],
-      [2025, 412548.3, 632896.5]
+      [
+        2000,
+        168181.1,
+        226900.8
+      ],
+      [
+        2007,
+        244165.9,
+        354409.3
+      ],
+      [
+        2025,
+        412548.3,
+        632896.5
+      ]
     ],
-    "ref": ["U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và EU (triệu USD)", "https://www.census.gov/foreign-trade/balance/c0003.html"],
+    "ref": [
+      "U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và EU (triệu USD)",
+      "https://www.census.gov/foreign-trade/balance/c0003.html"
+    ],
     "goods": {
       "year": 2025,
       "total": "354,4",
       "reverse": "554,0",
       "shares": [
-        ["Thuốc và dược phẩm", 17],
-        ["Dầu mỏ, sản phẩm dầu và vật liệu liên quan", 11.2],
-        ["Máy móc, thiết bị phát điện", 9.4],
-        ["Khí tự nhiên và khí chế tạo", 7.9],
-        ["Thiết bị vận tải khác", 6.6]
+        [
+          "Thuốc và dược phẩm",
+          17
+        ],
+        [
+          "Dầu mỏ, sản phẩm dầu và vật liệu liên quan",
+          11.2
+        ],
+        [
+          "Máy móc, thiết bị phát điện",
+          9.4
+        ],
+        [
+          "Khí tự nhiên và khí chế tạo",
+          7.9
+        ],
+        [
+          "Thiết bị vận tải khác",
+          6.6
+        ]
       ],
-      "ref": ["Eurostat · Thương mại hàng hóa với Hoa Kỳ năm 2025, công bố ngày 26/2/2026", "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260226-1"]
+      "ref": [
+        "Eurostat · Thương mại hàng hóa với Hoa Kỳ năm 2025, công bố ngày 26/2/2026",
+        "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20260226-1"
+      ]
     },
     "reporter": "Mỹ"
   },
@@ -46,33 +97,78 @@ window.PAIR_FACTS = {
     "name": "Nhật Bản",
     "note": "Quan hệ đồng minh vẫn đi cùng chênh lệch cán cân hàng hóa.",
     "rows": [
-      [2000, 64924.4, 146479.4],
-      [2007, 61159.6, 145463.3],
-      [2025, 81393.9, 145842]
+      [
+        2000,
+        64924.4,
+        146479.4
+      ],
+      [
+        2007,
+        61159.6,
+        145463.3
+      ],
+      [
+        2025,
+        81393.9,
+        145842
+      ]
     ],
-    "ref": ["U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và Nhật Bản (triệu USD)", "https://www.census.gov/foreign-trade/balance/c5880.html"],
+    "ref": [
+      "U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và Nhật Bản (triệu USD)",
+      "https://www.census.gov/foreign-trade/balance/c5880.html"
+    ],
     "reporter": "Mỹ"
   },
   "us-ru": {
     "name": "Nga",
     "note": "Năm 2021, trước khi xung đột Nga – Ukraine leo thang, Mỹ nhập 29,64 tỷ USD hàng hóa từ Nga.",
     "rows": [
-      [2000, 2092.5, 7658.5],
-      [2007, 7283.3, 19314.2],
-      [2025, 582.7, 3776.8]
+      [
+        2000,
+        2092.5,
+        7658.5
+      ],
+      [
+        2007,
+        7283.3,
+        19314.2
+      ],
+      [
+        2025,
+        582.7,
+        3776.8
+      ]
     ],
-    "ref": ["U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và Nga (triệu USD)", "https://www.census.gov/foreign-trade/balance/c4621.html"],
+    "ref": [
+      "U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và Nga (triệu USD)",
+      "https://www.census.gov/foreign-trade/balance/c4621.html"
+    ],
     "reporter": "Mỹ"
   },
   "us-in": {
     "name": "Ấn Độ",
     "note": "Hai nước có lợi ích thương mại đáng kể dù Ấn Độ vẫn theo đuổi tự chủ chiến lược.",
     "rows": [
-      [2000, 3667.3, 10686.6],
-      [2007, 14968.8, 24073.3],
-      [2025, 45354.3, 103776.3]
+      [
+        2000,
+        3667.3,
+        10686.6
+      ],
+      [
+        2007,
+        14968.8,
+        24073.3
+      ],
+      [
+        2025,
+        45354.3,
+        103776.3
+      ]
     ],
-    "ref": ["U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và Ấn Độ (triệu USD)", "https://www.census.gov/foreign-trade/balance/c5330.html"],
+    "ref": [
+      "U.S. Census Bureau · Thương mại hàng hóa giữa Mỹ và Ấn Độ (triệu USD)",
+      "https://www.census.gov/foreign-trade/balance/c5330.html"
+    ],
     "reporter": "Mỹ"
   },
   "cn-ru": {
@@ -80,16 +176,40 @@ window.PAIR_FACTS = {
     "value": "244,8 tỷ USD",
     "label": "Thương mại hai chiều",
     "note": "Trung Quốc là đối tác thương mại lớn nhất của Nga trong 15 năm liên tiếp. Vị trí này giúp giải thích tầm quan trọng của thị trường Trung Quốc đối với Nga.",
-    "ref": ["Tân Hoa xã qua Cổng thông tin Chính phủ Trung Quốc · 2/9/2025", "https://english.www.gov.cn/news/202509/02/content_WS68b6f65ec6d0868f4e8f5464.html"],
+    "ref": [
+      "Tân Hoa xã qua Cổng thông tin Chính phủ Trung Quốc · 2/9/2025",
+      "https://english.www.gov.cn/news/202509/02/content_WS68b6f65ec6d0868f4e8f5464.html"
+    ],
     "rows": [
-      [2000, 2233.350097, 5769.89236],
-      [2007, 28529.895037, 19688.578673],
-      [2025, 103457.523832, 124005.929237]
+      [
+        2000,
+        2233.350097,
+        5769.89236
+      ],
+      [
+        2007,
+        28529.895037,
+        19688.578673
+      ],
+      [
+        2025,
+        103457.523832,
+        124005.929237
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · Trung Quốc báo cáo năm 2000, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=156&partnerCode=643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Trung Quốc báo cáo năm 2007, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=156&partnerCode=643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Trung Quốc báo cáo năm 2025, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=156&partnerCode=643&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · Trung Quốc báo cáo năm 2000, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=156&partnerCode=643&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Trung Quốc báo cáo năm 2007, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=156&partnerCode=643&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=20"
+      ],
+      [
+        "UN Comtrade · Trung Quốc báo cáo năm 2025, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=156&partnerCode=643&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "Trung Quốc",
     "name": "Nga"
@@ -99,16 +219,40 @@ window.PAIR_FACTS = {
     "value": "559,4 tỷ EUR",
     "label": "EU nhập hàng hóa từ Trung Quốc",
     "note": "EU xuất sang Trung Quốc 199,6 tỷ EUR, trong đó máy móc chiếm 45,3 tỷ EUR. EU nhập siêu 359,8 tỷ EUR. Riêng thiết bị điện, thiết bị nghe nhìn cùng các bộ phận liên quan chiếm 164,9 tỷ EUR, tương đương 29,5% giá trị hàng EU nhập từ Trung Quốc. Máy móc cơ khí chiếm 106,5 tỷ EUR (19%).",
-    "ref": ["Eurostat · Cơ cấu thương mại hàng hóa EU – Trung Quốc năm 2025", "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260410-2"],
+    "ref": [
+      "Eurostat · Cơ cấu thương mại hàng hóa EU – Trung Quốc năm 2025",
+      "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260410-2"
+    ],
     "rows": [
-      [2000, 23779.286441, 68662.875063],
-      [2007, 98581.460553, 320892.616507],
-      [2025, 220225.167167861, 630007.55488502]
+      [
+        2000,
+        23779.286441,
+        68662.875063
+      ],
+      [
+        2007,
+        98581.460553,
+        320892.616507
+      ],
+      [
+        2025,
+        220225.167167861,
+        630007.55488502
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · EU báo cáo năm 2000, đối tác mã 156 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · EU báo cáo năm 2007, đối tác mã 156 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · EU báo cáo năm 2025, đối tác mã 156 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · EU báo cáo năm 2000, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · EU báo cáo năm 2007, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=20"
+      ],
+      [
+        "UN Comtrade · EU báo cáo năm 2025, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?maxRecords=50&period=2025&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "EU",
     "name": "Trung Quốc"
@@ -118,16 +262,40 @@ window.PAIR_FACTS = {
     "value": "25,30 nghìn tỷ yên",
     "label": "Nhật Bản nhập hàng hóa từ Trung Quốc",
     "note": "Trung Quốc chiếm khoảng 23% giá trị hàng nhập khẩu của Nhật. Ở chiều ngược lại, Nhật xuất sang Trung Quốc 18,86 nghìn tỷ yên. Hai nền kinh tế vẫn gắn bó dù có tranh chấp trên biển.",
-    "ref": ["Bộ Ngoại giao Nhật Bản · Thống kê thương mại, mục 2-1", "https://www.mofa.go.jp/mofaj/files/000240495.pdf#page=11"],
+    "ref": [
+      "Bộ Ngoại giao Nhật Bản · Thống kê thương mại, mục 2-1",
+      "https://www.mofa.go.jp/mofaj/files/000240495.pdf#page=11"
+    ],
     "rows": [
-      [2000, 30382.095707, 55106.750252],
-      [2007, 109270.655883, 127922.365758],
-      [2025, 125574.561904825, 178244.99240458]
+      [
+        2000,
+        30382.095707,
+        55106.750252
+      ],
+      [
+        2007,
+        109270.655883,
+        127922.365758
+      ],
+      [
+        2025,
+        125574.561904825,
+        178244.99240458
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · Nhật Bản báo cáo năm 2000, đối tác mã 156 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Nhật Bản báo cáo năm 2007, đối tác mã 156 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Nhật Bản báo cáo năm 2025, đối tác mã 156 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · Nhật Bản báo cáo năm 2000, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Nhật Bản báo cáo năm 2007, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Nhật Bản báo cáo năm 2025, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "Nhật Bản",
     "name": "Trung Quốc"
@@ -137,16 +305,40 @@ window.PAIR_FACTS = {
     "value": "113,46 tỷ USD",
     "label": "Ấn Độ nhập hàng hóa từ Trung Quốc",
     "note": "Ấn Độ xuất sang Trung Quốc 14,25 tỷ USD hàng hóa. Chênh lệch 99,21 tỷ USD cho thấy bất đồng biên giới đi cùng quan hệ thương mại rất bất cân xứng.",
-    "ref": ["Bộ Ngoại giao Ấn Độ · Thương mại hàng hóa với BRICS, phụ lục I", "https://www.mea.gov.in/Images/CPV/3655-LS-13-03-2026.pdf#page=1"],
+    "ref": [
+      "Quốc hội Ấn Độ · Phụ lục I, hồ sơ số 3655, thương mại hàng hóa với các nước BRICS, tài khóa 2024–2025, tr. 3",
+      "https://www.sansad.in/getFile/loksabhaquestions/annex/187/AU3655_b8ibKt.pdf?source=pqals#page=3"
+    ],
     "rows": [
-      [2000, 734.887748, 1477.58001],
-      [2007, 9491.978178, 24575.771746],
-      [2025, 18085.971449001998, 149494.920196202]
+      [
+        2000,
+        734.887748,
+        1477.58001
+      ],
+      [
+        2007,
+        9491.978178,
+        24575.771746
+      ],
+      [
+        2025,
+        18085.971449001998,
+        149494.920196202
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · Ấn Độ báo cáo năm 2000, đối tác mã 156 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Ấn Độ báo cáo năm 2007, đối tác mã 156 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Ấn Độ báo cáo năm 2025, đối tác mã 156 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · Ấn Độ báo cáo năm 2000, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Ấn Độ báo cáo năm 2007, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Ấn Độ báo cáo năm 2025, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "Ấn Độ",
     "name": "Trung Quốc"
@@ -156,35 +348,83 @@ window.PAIR_FACTS = {
     "value": "45% xuống 12%",
     "label": "Tỷ trọng của Nga trong tổng lượng khí đốt EU nhập khẩu",
     "note": "Lượng khí đốt EU nhập từ Nga giảm từ 152 xuống 36 tỷ m³. Việc tìm nguồn thay thế đã làm thay đổi một trong những ràng buộc kinh tế lớn giữa hai bên.",
-    "ref": ["Ủy ban châu Âu · An ninh nguồn cung khí đốt, mục Phasing out Russian gas imports", "https://energy.ec.europa.eu/topics/energy-security/security-gas-supply_en"],
+    "ref": [
+      "Ủy ban châu Âu · REPowerEU sau bốn năm, tỷ trọng và lượng khí đốt nhập từ Nga, 2021–2025",
+      "https://energy.ec.europa.eu/strategy/repowereu-phase-out-russian-energy-imports/repowereu-4-years_en"
+    ],
     "rows": [
-      [2000, 20905.610304, 58676.070355],
-      [2007, 122421.535285, 201510.232288],
-      [2025, 33924.014403409, 30743.82924541]
+      [
+        2000,
+        20905.610304,
+        58676.070355
+      ],
+      [
+        2007,
+        122421.535285,
+        201510.232288
+      ],
+      [
+        2025,
+        33924.014403409,
+        30743.82924541
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · EU báo cáo năm 2000, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · EU báo cáo năm 2007, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · EU báo cáo năm 2025, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · EU báo cáo năm 2000, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · EU báo cáo năm 2007, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=20"
+      ],
+      [
+        "UN Comtrade · EU báo cáo năm 2025, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?maxRecords=50&period=2025&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "EU",
     "name": "Nga"
   },
   "ru-jp": {
-    "year": "2024",
-    "value": "8,6%",
+    "year": "2025",
+    "value": "8,9%",
     "label": "Tỷ trọng Nga trong lượng khí tự nhiên hóa lỏng Nhật Bản nhập khẩu",
-    "note": "Nhật Bản nhập tổng cộng khoảng 65,89 triệu tấn khí tự nhiên hóa lỏng từ các nhà cung cấp. Dù tham gia trừng phạt Nga, Nhật vẫn mua một phần khí đốt từ nước này.",
-    "ref": ["Cơ quan Tài nguyên và Năng lượng Nhật Bản · Năng lượng Nhật Bản 2025, tr. 4", "https://www.enecho.meti.go.jp/about/pamphlet/pdf/energy_in_japan2025.pdf#page=4"],
+    "note": "Nhật Bản nhập tổng cộng khoảng 64,97 triệu tấn khí tự nhiên hóa lỏng năm 2025. Nga vẫn là một trong các nguồn cung cho Nhật Bản trong giai đoạn quan hệ chính trị hai nước gặp khó khăn.",
+    "ref": [
+      "JOGMEC · Cơ cấu nhập khẩu LNG của Nhật Bản năm 2025, biểu đồ ở trang 14",
+      "https://www.jogmec.go.jp/content/300374576.pdf#page=14"
+    ],
     "rows": [
-      [2000, 569.742903, 4579.964339],
-      [2007, 10769.76059, 10562.819369],
-      [2025, 2457.134458174, 5529.568938611]
+      [
+        2000,
+        569.742903,
+        4579.964339
+      ],
+      [
+        2007,
+        10769.76059,
+        10562.819369
+      ],
+      [
+        2025,
+        2457.134458174,
+        5529.568938611
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · Nhật Bản báo cáo năm 2000, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Nhật Bản báo cáo năm 2007, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Nhật Bản báo cáo năm 2025, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · Nhật Bản báo cáo năm 2000, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Nhật Bản báo cáo năm 2007, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Nhật Bản báo cáo năm 2025, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=392&partnerCode=156%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "Nhật Bản",
     "name": "Nga"
@@ -194,16 +434,40 @@ window.PAIR_FACTS = {
     "value": "63,84 tỷ USD",
     "label": "Ấn Độ nhập hàng hóa từ Nga",
     "note": "Ấn Độ xuất sang Nga 4,88 tỷ USD hàng hóa. Giá trị hàng nhập từ Nga cao gấp khoảng 13 lần giá trị hàng bán sang Nga. Con số bao gồm mọi nhóm hàng, kể cả dầu.",
-    "ref": ["Bộ Ngoại giao Ấn Độ · Thương mại hàng hóa với BRICS, phụ lục I", "https://www.mea.gov.in/Images/CPV/3655-LS-13-03-2026.pdf#page=1"],
+    "ref": [
+      "Quốc hội Ấn Độ · Phụ lục I, hồ sơ số 3655, thương mại hàng hóa với các nước BRICS, tài khóa 2024–2025, tr. 3",
+      "https://www.sansad.in/getFile/loksabhaquestions/annex/187/AU3655_b8ibKt.pdf?source=pqals#page=3"
+    ],
     "rows": [
-      [2000, 855.66113, 543.380387],
-      [2007, 924.103253, 2684.488334],
-      [2025, 4494.754093005, 62865.355053399006]
+      [
+        2000,
+        855.66113,
+        543.380387
+      ],
+      [
+        2007,
+        924.103253,
+        2684.488334
+      ],
+      [
+        2025,
+        4494.754093005,
+        62865.355053399006
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · Ấn Độ báo cáo năm 2000, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Ấn Độ báo cáo năm 2007, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Ấn Độ báo cáo năm 2025, đối tác mã 643 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · Ấn Độ báo cáo năm 2000, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Ấn Độ báo cáo năm 2007, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Ấn Độ báo cáo năm 2025, đối tác mã 643 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "Ấn Độ",
     "name": "Nga"
@@ -213,16 +477,40 @@ window.PAIR_FACTS = {
     "value": "191,736 tỷ yên",
     "label": "Hạn mức Nhật Bản cho Ấn Độ vay để thực hiện 6 dự án",
     "note": "Riêng phần mở rộng hệ thống vận tải đô thị Delhi có hạn mức 79,726 tỷ yên. Các con số thể hiện cam kết cho vay. Số tiền giải ngân phụ thuộc tiến độ thực hiện.",
-    "ref": ["Đại sứ quán Nhật Bản tại Ấn Độ · Công hàm về sáu dự án, 28/3/2025", "https://www.in.emb-japan.go.jp/itpr_ja/11_000001_01301.html"],
+    "ref": [
+      "Đại sứ quán Nhật Bản tại Ấn Độ · Công hàm trao đổi ngày 27/3/2025, thông báo ngày 28/3",
+      "https://www.in.emb-japan.go.jp/itpr_ja/11_000001_01301.html"
+    ],
     "rows": [
-      [2000, 1827.671111, 2218.822374],
-      [2007, 3263.388699, 5832.826481],
-      [2025, 6120.2563704429995, 22176.903023638002]
+      [
+        2000,
+        1827.671111,
+        2218.822374
+      ],
+      [
+        2007,
+        3263.388699,
+        5832.826481
+      ],
+      [
+        2025,
+        6120.2563704429995,
+        22176.903023638002
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · Ấn Độ báo cáo năm 2000, đối tác mã 392 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Ấn Độ báo cáo năm 2007, đối tác mã 392 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · Ấn Độ báo cáo năm 2025, đối tác mã 392 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · Ấn Độ báo cáo năm 2000, đối tác mã 392 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Ấn Độ báo cáo năm 2007, đối tác mã 392 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · Ấn Độ báo cáo năm 2025, đối tác mã 392 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=699&partnerCode=156%2C643%2C392&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "Ấn Độ",
     "name": "Nhật Bản"
@@ -232,16 +520,40 @@ window.PAIR_FACTS = {
     "value": "65,7 tỷ EUR",
     "label": "EU xuất khẩu hàng hóa sang Nhật Bản",
     "note": "Hàng công nghiệp chiếm 93,5% giá trị thương mại hàng hóa hai chiều. EU xuất siêu 2,4 tỷ EUR về hàng hóa, dù giá trị xuất khẩu giảm 2,5% so với 2024.",
-    "ref": ["Ủy ban châu Âu · Thương mại EU – Nhật Bản", "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/japan_en"],
+    "ref": [
+      "Ủy ban châu Âu · Thương mại EU – Nhật Bản",
+      "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/japan_en"
+    ],
     "rows": [
-      [2000, 41823.037215, 84726.052187],
-      [2007, 60039.380958, 108757.259073],
-      [2025, 72770.382624929, 71372.361172595]
+      [
+        2000,
+        41823.037215,
+        84726.052187
+      ],
+      [
+        2007,
+        60039.380958,
+        108757.259073
+      ],
+      [
+        2025,
+        72770.382624929,
+        71372.361172595
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · EU báo cáo năm 2000, đối tác mã 392 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · EU báo cáo năm 2007, đối tác mã 392 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · EU báo cáo năm 2025, đối tác mã 392 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · EU báo cáo năm 2000, đối tác mã 392 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · EU báo cáo năm 2007, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=20"
+      ],
+      [
+        "UN Comtrade · EU báo cáo năm 2025, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?maxRecords=50&period=2025&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "EU",
     "name": "Nhật Bản"
@@ -251,16 +563,40 @@ window.PAIR_FACTS = {
     "value": "118 tỷ EUR",
     "label": "Tổng thương mại hàng hóa hai chiều",
     "note": "EU bán cho Ấn Độ máy móc, thiết bị vận tải, dụng cụ quang học, y tế và hóa chất. Dịch vụ được thống kê riêng, với kim ngạch hai chiều 67 tỷ EUR năm 2024.",
-    "ref": ["Ủy ban châu Âu · Thương mại EU – Ấn Độ", "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en"],
+    "ref": [
+      "Ủy ban châu Âu · Thương mại EU – Ấn Độ",
+      "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en"
+    ],
     "rows": [
-      [2000, 12573.084408, 11818.706961],
-      [2007, 40053.766332, 36590.620728],
-      [2025, 54579.616691815005, 78472.14631084599]
+      [
+        2000,
+        12573.084408,
+        11818.706961
+      ],
+      [
+        2007,
+        40053.766332,
+        36590.620728
+      ],
+      [
+        2025,
+        54579.616691815005,
+        78472.14631084599
+      ]
     ],
     "rowRefs": [
-      ["UN Comtrade · EU báo cáo năm 2000, đối tác mã 699 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · EU báo cáo năm 2007, đối tác mã 699 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"],
-      ["UN Comtrade · EU báo cáo năm 2025, đối tác mã 699 · X xuất, M nhập (USD, JSON)", "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"]
+      [
+        "UN Comtrade · EU báo cáo năm 2000, đối tác mã 699 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2000&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ],
+      [
+        "UN Comtrade · EU báo cáo năm 2007, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=20"
+      ],
+      [
+        "UN Comtrade · EU báo cáo năm 2025, đối tác mã 156 · X xuất, M nhập (USD, JSON)",
+        "https://comtradeapi.un.org/public/v1/preview/C/A/HS?maxRecords=50&period=2025&reporterCode=97&partnerCode=156%2C356%2C699%2C392%2C643&cmdCode=TOTAL&flowCode=X%2CM"
+      ]
     ],
     "reporter": "EU",
     "name": "Ấn Độ"
@@ -269,19 +605,40 @@ window.PAIR_FACTS = {
 
 window.DOCUMENTS = {
   "vnUkraine": [
-    ["Bộ Ngoại giao Việt Nam · Phát biểu của Người Phát ngôn ngày 6/10/2022, Báo Điện tử Chính phủ", "https://baochinhphu.vn/viet-nam-keu-goi-giai-quyet-xung-dot-bang-bien-phap-hoa-binh-dua-tren-luat-phap-quoc-te-102221006163525802.htm"]
+    [
+      "Bộ Ngoại giao Việt Nam · Phát biểu của Người Phát ngôn ngày 6/10/2022, Báo Điện tử Chính phủ",
+      "https://baochinhphu.vn/viet-nam-keu-goi-giai-quyet-xung-dot-bang-bien-phap-hoa-binh-dua-tren-luat-phap-quoc-te-102221006163525802.htm"
+    ]
   ],
   "congress": [
-    ["Báo cáo chính trị tại Đại hội XIV · Nhận định về tình hình thế giới", "https://daihoidangtoanquoc.vn/bao-cao-chinh-tri-cua-ban-chap-hanh-trung-uong-dang-khoa-xiii-tai-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-post3298.html"]
+    [
+      "Báo cáo chính trị tại Đại hội XIV · Nhận định về tình hình thế giới",
+      "https://daihoidangtoanquoc.vn/bao-cao-chinh-tri-cua-ban-chap-hanh-trung-uong-dang-khoa-xiii-tai-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-post3298.html"
+    ]
   ],
   "ukraine": [
-    ["Đại hội đồng Liên Hợp Quốc · Nghị quyết 68/262, đoạn 1, 5 và 6 (2014)", "https://digitallibrary.un.org/record/767883/files/A_RES_68_262-EN.pdf?ln=en#page=2"]
+    [
+      "Đại hội đồng Liên Hợp Quốc · Nghị quyết 68/262, đoạn 1, 5 và 6 (2014)",
+      "https://digitallibrary.un.org/record/767883/files/A_RES_68_262-EN.pdf?ln=en#page=2"
+    ]
   ],
   "alliance": [
-    ["NATO · Hiệp ước Bắc Đại Tây Dương, Điều 5 (1949)", "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"],
-    ["Bộ Ngoại giao Nhật Bản · Hiệp ước an ninh Mỹ – Nhật, Điều V (1960)", "https://www.mofa.go.jp/region/n-america/us/q%26a/ref/1.html"],
-    ["Hiệp ước Trung Quốc – Nga · Điều 9 về tham vấn (2001)", "https://www.fmprc.gov.cn/eng/zy/gb/202405/t20240531_11367098.html"],
-    ["Bộ Ngoại giao Mỹ · Phân biệt Bộ Tứ với liên minh quân sự (2021)", "https://2021-2025.state.gov/secretary-antony-j-blinken-with-zakka-jacob-of-cnn-news18/"]
+    [
+      "NATO · Hiệp ước Bắc Đại Tây Dương, Điều 5 (1949)",
+      "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+    ],
+    [
+      "Bộ Ngoại giao Nhật Bản · Hiệp ước an ninh Mỹ – Nhật, Điều V (1960)",
+      "https://www.mofa.go.jp/region/n-america/us/q%26a/ref/1.html"
+    ],
+    [
+      "Hiệp ước Trung Quốc – Nga · Điều 9 về tham vấn (2001)",
+      "https://www.fmprc.gov.cn/eng/zy/gb/202405/t20240531_11367098.html"
+    ],
+    [
+      "Tuyên bố chung của lãnh đạo Bộ tứ ngày 12/3/2021 · Mục tiêu và các lĩnh vực phối hợp",
+      "https://www.mofa.go.jp/mofaj/files/100159230.pdf#page=1"
+    ]
   ]
 };
 
@@ -415,8 +772,8 @@ window.ATLAS_REFS = {
     "https://clintonwhitehouse4.archives.gov/textonly/WH/New/SouthAsia/fact_sheets/india4.html"
   ],
   "usainn": [
-    "Bộ Ngoại giao Mỹ · Sáng kiến hợp tác hạt nhân dân sự Mỹ – Ấn Độ, 2005–2008",
-    "https://2001-2009.state.gov/p/sca/rls/fs/2008/109567.htm"
+    "Arms Control Association · Tiến trình hợp tác hạt nhân dân sự Mỹ – Ấn Độ, 2005–2008",
+    "https://www.armscontrol.org/act/2008-10/nsg-congress-approve-nuclear-trade-india"
   ],
   "c_ru": [
     "Bộ Ngoại giao Trung Quốc · Quan hệ đối tác phối hợp chiến lược với Nga năm 1996",
@@ -427,8 +784,8 @@ window.ATLAS_REFS = {
     "https://eng.sectsco.org/20170109/192193.html"
   ],
   "bric": [
-    "BRICS · Các hội nghị cấp cao từ năm 2009",
-    "https://brics.br/en/about-the-brics/brics-previous-summits"
+    "Bộ Ngoại giao Ấn Độ · Hội nghị cấp cao BRIC đầu tiên ở Yekaterinburg, 16/6/2009",
+    "https://www.mea.gov.in/Portal/ForeignRelation/BriefonBRICS2023.pdf#page=1"
   ],
   "rnat": [
     "NATO · Diễn biến quan hệ với Nga từ năm 1991",
@@ -438,17 +795,17 @@ window.ATLAS_REFS = {
     "Bộ Tài chính Mỹ · Các biện pháp đối với Nga ngày 24/2/2022",
     "https://home.treasury.gov/news/press-releases/jy0608"
   ],
-  "Suun": [
-    "Tổng Thư ký Liên Hợp Quốc · New START hết hiệu lực ngày 5/2/2026",
-    "https://www.un.org/sg/en/content/sg/statements/2026-02-05/statement-the-secretary-general-the-occasion-of-the-expiration-of-the-treaty-measures-for-the-further-reduction-and-limitation-of-strategic-offensive-arms-%28new-start%29"
+  "newStartEnd": [
+    "Báo cáo của Mỹ tại Liên Hợp Quốc · NPT/CONF.2026/40, đoạn 13, tr. 7 · New START hết hiệu lực ngày 5/2/2026",
+    "https://digitallibrary.un.org/record/4113657/files/NPT_CONF.2026_40-EN.pdf#page=7"
   ],
   "koso": [
     "NATO · Kosovo và lực lượng KFOR, tháng 3–6/1999",
     "https://www.nato.int/en/what-we-do/operations-and-missions/kosovo-air-campaign-march-june-1999"
   ],
   "aos": [
-    "Hội đồng Bảo an · Biểu quyết về Gaza ngày 8/12/2023, phiên 9499",
-    "https://www.un.org/unispal/en/document/sc-9499th-meeting-vr-8dec23"
+    "Hội đồng Bảo an · Biên bản biểu quyết về Gaza, 8/12/2023",
+    "https://digitallibrary.un.org/nanna/record/4029885/files/S_PV.9499-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=4"
   ],
   "hormuz": [
     "EIA · Lưu lượng dầu qua eo biển Hormuz năm 2024",
@@ -459,8 +816,8 @@ window.ATLAS_REFS = {
     "https://www.govinfo.gov/content/pkg/GOVPUB-D5-PURL-gpo193511/pdf/GOVPUB-D5-PURL-gpo193511.pdf#page=11"
   ],
   "tw2": [
-    "Bộ Ngoại giao Mỹ · Quan hệ không chính thức với Đài Loan",
-    "https://2021-2025.state.gov/u-s-relations-with-taiwan"
+    "Thông cáo chung Mỹ – Trung Quốc có hiệu lực từ ngày 1/1/1979 · Quan hệ không chính thức với Đài Loan",
+    "https://web-archive-2022.ait.org.tw/our-relationship/policy-history/key-u-s-foreign-policy-documents-region/u-s-prc-joint-communique-1979/"
   ],
   "tw3": [
     "Chính phủ Trung Quốc · Công bố Sách trắng về vấn đề Đài Loan năm 2022",
@@ -471,20 +828,20 @@ window.ATLAS_REFS = {
     "https://ustr.gov/archive/Document_Library/Press_Releases/2001/September/Zoellick_Statement_Regarding_China%27s_WTO_Accession_Commitments.html"
   ],
   "tri1": [
-    "Hội đồng Bảo an · Kết quả biểu quyết Nghị quyết 1244 về Kosovo, 10/6/1999",
-    "https://digitallibrary.un.org/record/285560"
+    "Hội đồng Bảo an · Biên bản S/PV.4011, biểu quyết về Kosovo, tr. 9",
+    "https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/kos%20SPV4011.pdf#page=9"
   ],
   "tri2": [
-    "Hội đồng Bảo an · Kết quả biểu quyết Nghị quyết 2231 về Iran, 20/7/2015",
-    "https://digitallibrary.un.org/record/798383"
+    "Hội đồng Bảo an · Biên bản S/PV.7488, Nghị quyết 2231 về Iran, tr. 2",
+    "https://digitallibrary.un.org/nanna/record/797840/files/S_PV-7488-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=2"
   ],
   "tri3": [
     "Hội đồng Bảo an · Biên bản phiên 8979 về Ukraine, 25/2/2022, trang 6",
     "https://digitallibrary.un.org/record/3963720/files/S_PV.8979-EN.pdf#page=6"
   ],
   "tri4": [
-    "Hội đồng Bảo an · Kết quả biểu quyết Nghị quyết 1172 về các vụ thử hạt nhân tại Nam Á, 6/6/1998",
-    "https://digitallibrary.un.org/record/285167"
+    "Liên Hợp Quốc · Niên giám giải trừ quân bị 1998, Nghị quyết 1172, trang PDF 34",
+    "https://digitallibrary.un.org/record/277087/files/EN-YB-VOL-23-1998.pdf?ln=ru#page=34"
   ],
   "aiib": [
     "AIIB · Báo cáo thường niên 2025, bảng 8",
@@ -527,8 +884,8 @@ window.ATLAS_REFS = {
     "https://www.mofa.go.jp/policy/page25e_000278.html"
   ],
   "india": [
-    "Bộ Ngoại giao Ấn Độ · Từ Hướng Đông tới Hành động hướng Đông",
-    "https://www.mea.gov.in/Images/CPV/LU-157-EN-02-02-2024.pdf#page=1"
+    "Chính phủ Ấn Độ · Từ chính sách Hướng Đông năm 1992 đến Hành động hướng Đông năm 2014",
+    "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId+=+2&NoteId=151186&lang=2&reg=3"
   ],
   "sgkor": [
     "Bộ Ngoại giao Nhật Bản · Đàm phán sáu bên",
@@ -547,8 +904,8 @@ window.ATLAS_REFS = {
     "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/2000-2003/Chapter%208/Middle%20East/00-03_8_31A%20The%20situation%20between%20Iraq%20and%20Kuwait.pdf#page=36"
   ],
   "vnc": [
-    "Báo Điện tử Chính phủ · Thương mại Việt Nam – Trung Quốc năm 2025",
-    "https://www2.en.baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-se-tham-du-tuan-le-cap-cao-apec-va-lam-viec-song-phuong-tai-trung-quoc-102261113065341792.htm"
+    "Thông tấn xã Việt Nam · Thương mại Việt Nam – Trung Quốc năm 2025",
+    "https://en.vietnamplus.vn/vietnam-china-widen-economic-trade-cooperation-space-post355558.vnp"
   ],
   "rucn": [
     "Bộ Ngoại giao Trung Quốc · Tuyên bố chung Trung Quốc – Nga, 16/5/2024",
@@ -567,8 +924,8 @@ window.ATLAS_REFS = {
     "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/2004-2007/Chapter%208/Thematic/04-07_8_Non-proliferation.pdf#page=10"
   ],
   "tri22": [
-    "Liên Hợp Quốc · Phiếu của từng nước tại Đại hội đồng ngày 2/3/2022",
-    "https://digitallibrary.un.org/record/3959039?ln=en"
+    "Đại hội đồng Liên Hợp Quốc · Danh sách phiếu đối với Nghị quyết ES-11/1, trang PDF 8",
+    "https://digitallibrary.un.org/nanna/record/4031503/files/A_ES-11_500-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=8"
   ],
   "yelt": [
     "Bộ Ngoại giao Mỹ · Quan hệ Clinton – Yeltsin",
@@ -587,8 +944,8 @@ window.ATLAS_REFS = {
     "https://clintonwhitehouse4.archives.gov/textonly/WH/new/html/19990621.html"
   ],
   "startii": [
-    "Bộ Ngoại giao Mỹ · Tình trạng pháp lý của START II",
-    "https://2009-2017.state.gov/t/isn/18016.htm"
+    "Arms Control Association · START II, ngày ký và tình trạng hiệu lực",
+    "https://www.armscontrol.org/treaties/strategic-arms-reduction-treaty-ii"
   ],
   "ujtr": [
     "Nhà Trắng · Khuôn khổ thương mại Mỹ – Nhật Bản năm 1993",
@@ -623,8 +980,8 @@ window.ATLAS_REFS = {
     "https://obamawhitehouse.archives.gov/the-press-office/2014/11/11/us-china-joint-announcement-climate-change"
   ],
   "cl16": [
-    "UNFCCC · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris ngày 3/9/2016",
-    "https://unfccc.int/news/china-and-us-bring-early-paris-entry-into-force-big-step-closer"
+    "Nhà Trắng · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris, 3/9/2016",
+    "https://obamawhitehouse.archives.gov/the-press-office/2016/09/03/fact-sheet-us-china-cooperation-climate-change-0/"
   ],
   "clcn": [
     "Bộ Ngoại giao Trung Quốc · Tuyên bố chung về khí hậu và tiến trình Paris",
@@ -671,8 +1028,8 @@ window.ATLAS_REFS = {
     "https://www.whitehouse.gov/gallery/president-donald-trump-meets-with-russian-president-vladimir-putin-at-joint-base-elmendorf-richardson-in-anchorage-alaska/"
   ],
   "riadh": [
-    "Thông tấn xã Saudi Arabia · Cuộc gặp tại Riyadh, 18/2/2025",
-    "https://www.spa.gov.sa/N2264864"
+    "Al Jazeera · Nội dung cuộc gặp Mỹ – Nga ở Riyadh ngày 18/2/2025",
+    "https://www.aljazeera.com/news/2025/2/19/us-russia-talks-five-takeaways-from-rubio-lavrov-meeting-on-ukraine-war"
   ],
   "g7h": [
     "G7 · Tuyên bố La Hay, 24/3/2014",
@@ -683,20 +1040,20 @@ window.ATLAS_REFS = {
     "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2008/04/03/bucharest-summit-declaration"
   ],
   "lby": [
-    "Liên Hợp Quốc · Nghị quyết 1973 về Libya, 17/3/2011",
-    "https://digitallibrary.un.org/record/699784?ln=en"
+    "Security Council Report · Kết quả biểu quyết Nghị quyết 1973 về Libya, tr. 5",
+    "https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/April%202011%20Forecast.pdf#page=5"
   ],
   "kr07": [
-    "Bộ Ngoại giao Mỹ · Các bước thực hiện Tuyên bố chung, tháng 2/2007",
-    "https://2001-2009.state.gov/r/pa/prs/ps/2007/february/80508.htm"
+    "Bộ Ngoại giao Nhật Bản · Các bước thực hiện Tuyên bố chung, mục III về năm nhóm công tác, 13/2/2007",
+    "https://www.mofa.go.jp/region/asia-paci/n_korea/6party/action0702.html"
   ],
   "kr08": [
-    "Bộ Ngoại giao Mỹ · Thảo luận về kiểm chứng tháng 12/2008",
-    "https://2001-2009.state.gov/p/eap/rls/rm/2008/12/113095.htm"
+    "Arms Control Association · Đàm phán sáu bên và bất đồng về kiểm chứng, mục 8–11/12/2008",
+    "https://www.armscontrol.org/factsheets/chronology-us-north-korean-nuclear-and-missile-diplomacy-1985-2022?ios_app=true"
   ],
   "vn25": [
-    "BRICS · Việt Nam trở thành nước đối tác, 13/6/2025",
-    "https://brics.br/en/news/vietnam-joins-brics-as-a-partner-country"
+    "Báo Điện tử Chính phủ · Việt Nam trở thành nước đối tác của BRICS, tháng 6/2025",
+    "https://en.baochinhphu.vn/viet-nam-officially-becomes-brics-partner-country-111250616163246486.htm"
   ],
   "pollEU": [
     "Hội đồng EU · Hội nghị cấp cao EU – Ấn Độ, 27/1/2026",
@@ -711,16 +1068,16 @@ window.ATLAS_REFS = {
     "https://www.imf.org/external/np/sec/pr/2009/pdf/g20_040209.pdf#page=1"
   ],
   "wa": [
-    "Stephen Walt · The Origins of Alliances, 1987",
+    "Stephen Walt · The Origins of Alliances (trích đoạn, bản quét)",
     "https://web.stanford.edu/class/ips198/docs/Walt.pdf#page=10"
   ],
   "snyd": [
-    "Glenn Snyder · Thế lưỡng nan trong liên minh, 1984",
+    "Glenn Snyder · Thế lưỡng nan trong liên minh, 1984 (thông tin xuất bản và chú thích)",
     "https://www.cambridge.org/core/journals/world-politics/article/abs/security-dilemma-in-alliance-politics/681B1AF11D96E61995028026205CE783"
   ],
   "spain": [
-    "Thư viện Quốc hội Mỹ · Các chuyến đi của Tây Ban Nha và Bồ Đào Nha",
-    "https://www.loc.gov/classroom-materials/spanish-and-portuguese-exploration-in-the-americas/"
+    "Thư viện Quốc hội Mỹ · Columbus và chuyến đi năm 1492",
+    "https://www.loc.gov/exhibits/1492/columbus.html"
   ],
   "aztec": [
     "Thư viện Quốc hội Mỹ · Các xã hội bản địa ở châu Mỹ năm 1492",
@@ -731,8 +1088,8 @@ window.ATLAS_REFS = {
     "https://www.worldbank.org/en/archive/history"
   ],
   "gdpr": [
-    "EUR-Lex · Quy định 2016/679, Điều 3 khoản 2",
-    "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/"
+    "GDPR · Nguyên văn Điều 3 về phạm vi áp dụng theo lãnh thổ (bản tra cứu)",
+    "https://gdpr-info.eu/art-3-gdpr/"
   ],
   "gdprScope": [
     "Ủy ban châu Âu · Phạm vi áp dụng GDPR",
@@ -743,7 +1100,7 @@ window.ATLAS_REFS = {
     "https://www.mfat.govt.nz/en/about-us/who-we-are/treaties/comprehensive-and-progressive-agreement-for-tpp"
   ],
   "cptppVN": [
-    "New Zealand · Sáu thành viên đầu tiên thực thi CPTPP",
+    "Bộ Ngoại giao và Thương mại New Zealand · CPTPP có hiệu lực với sáu nước đầu tiên và Việt Nam",
     "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp/common-questions"
   ],
   "multi97": [
@@ -787,20 +1144,20 @@ window.ATLAS_REFS = {
     "https://clintonwhitehouse4.archives.gov/WH/New/Eight/19970621-12987.html"
   ],
   "abm": [
-    "Bộ Ngoại giao Mỹ · Thời điểm thông báo và rút khỏi Hiệp ước ABM",
-    "https://2001-2009.state.gov/r/pa/prs/dpb/2002/11099.htm"
+    "Arms Control Association · Thông báo rút khỏi Hiệp ước ABM ngày 13/12/2001, thời hạn sáu tháng",
+    "https://www.armscontrol.org/act/2002-01/us-withdrawal-abm-treaty-president-bushs-remarks-and-us-diplomatic-notes"
   ],
   "bda": [
     "Bộ Tài chính Mỹ · Thông báo ngày 15/9/2005",
     "https://home.treasury.gov/news/press-releases/js2720"
   ],
   "fifth": [
-    "Bộ Ngoại giao Mỹ · Khai mạc vòng thứ năm ngày 9/11/2005",
-    "https://2001-2009.state.gov/p/eap/rls/rm/2005/56781.htm"
+    "Bộ Ngoại giao Trung Quốc · Tuyên bố Chủ tịch về vòng đàm phán thứ năm, 9–11/11/2005",
+    "https://www.fmprc.gov.cn/ziliao_674904/1179_674909/200511/t20051111_7946996.shtml"
   ],
   "bilateral": [
-    "Bộ Ngoại giao Mỹ · Tiếp xúc Mỹ – Triều Tiên tại Berlin tháng 1/2007",
-    "https://2001-2009.state.gov/p/eap/rls/rm/2007/79088.htm"
+    "Arms Control Association · Tiếp xúc Mỹ – Triều Tiên tại Berlin và thỏa thuận tháng 2/2007",
+    "https://www.armscontrol.org/act/2007-03/initial-pact-reached-end-north-korean-nuclear-weapons-program"
   ],
   "soy": [
     "USDA · Ước tính thiệt hại hằng năm đối với đậu tương",
@@ -811,8 +1168,8 @@ window.ATLAS_REFS = {
     "https://www.gao.gov/products/gao-22-104259"
   ],
   "soybeanStudy": [
-    "NBER · Thuế đáp trả và tác động tới cử tri năm 2018",
-    "https://www.nber.org/papers/w26434"
+    "The Journal of Politics · Nghiên cứu về thuế đậu tương và thay đổi trong tỷ lệ phiếu bầu năm 2018",
+    "https://www.journals.uchicago.edu/doi/10.1086/709434"
   ],
   "jpBudget": [
     "Bộ Quốc phòng Nhật Bản · Ngân sách tài khóa 2026, trang 6, dòng dưới trong ngoặc",
@@ -851,8 +1208,8 @@ window.ATLAS_REFS = {
     "https://www.mfa.gov.tr/shanghai-cooperation-organization.en.mfa"
   ],
   "g20au": [
-    "Tuyên bố New Delhi của G20 năm 2023 · Liên minh châu Phi",
-    "https://www.mea.gov.in/Images/CPV/G20-New-Delhi-Leaders-Declaration.pdf#page=31"
+    "G20 · Tuyên bố New Delhi năm 2023 về việc kết nạp Liên minh châu Phi",
+    "https://www.consilium.europa.eu/media/66739/g20-new-delhi-leaders-declaration.pdf#page=31"
   ],
   "g20members": [
     "Bộ Ngoại giao Canada · Thành phần G20",
@@ -873,6 +1230,50 @@ window.ATLAS_REFS = {
   "indoUrban": [
     "AIIB · Hồ sơ dự án nâng cấp các khu dân cư nghèo đô thị ở Indonesia",
     "https://www.aiib.org/en/projects/details/2016/approved/Indonesia-National-Slum-Upgrading.html"
+  ],
+  "sort02": [
+    "Arms Control Association · Hiệp ước Moskva (SORT), ký ngày 24/5/2002",
+    "https://www.armscontrol.org/factsheets/strategic-offensive-reductions-treaty-sort-glance"
+  ],
+  "usin123": [
+    "Arms Control Association · Hiệp định hợp tác hạt nhân dân sự Mỹ – Ấn Độ có hiệu lực tháng 12/2008",
+    "https://www.armscontrol.org/act/2010-05/india-us-agree-terms-reprocessing"
+  ],
+  "quadAu": [
+    "Bộ Ngoại giao và Thương mại Australia · Thành phần và phạm vi hợp tác của Bộ tứ",
+    "https://www.dfat.gov.au/international-relations/regional-architecture/quad"
+  ],
+  "council23": [
+    "Liên Hợp Quốc · Điều 23 Hiến chương và lịch sử sửa đổi về thành phần Hội đồng Bảo an",
+    "https://legal.un.org/repertory/art23.shtml"
+  ],
+  "ga18": [
+    "Liên Hợp Quốc · Điều 18 Hiến chương, biểu quyết tại Đại hội đồng",
+    "https://legal.un.org/repertory/art18.shtml"
+  ],
+  "soft": [
+    "Belfer Center · Joseph Nye giải thích sức mạnh mềm qua sự hấp dẫn và thuyết phục",
+    "https://www.belfercenter.org/collection/what-soft-power"
+  ],
+  "regional": [
+    "Barry Buzan và Ole Wæver · Các cấp độ phân tích an ninh và vai trò của khu vực",
+    "https://www.cambridge.org/core/books/abs/regions-and-powers/security-complexes-a-theory-of-regional-security/7644F3C24A490F0FA88E4904FEEA65C7"
+  ],
+  "atlasSource": [
+    "World Atlas · Bản đồ ranh giới tổng quát từ Natural Earth",
+    "https://github.com/topojson/world-atlas"
+  ],
+  "naturalSource": [
+    "Natural Earth · Dữ liệu quốc gia tỷ lệ 1:110 triệu",
+    "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+  ],
+  "bookSource": [
+    "Lê Thị Ngọc Hân (chủ biên) · Quan hệ giữa các nước lớn từ sau chiến tranh lạnh, NXB Thế giới, 2022. ISBN 978-604-365-960-3 (thư mục)",
+    "https://www.emiclib.com/Item/ItemDetail/1727648"
+  ],
+  "gasVolume": [
+    "Ủy ban châu Âu · Lượng khí đốt nhập từ Nga giai đoạn 2021–2025, đơn vị tỷ m³",
+    "https://energy.ec.europa.eu/topics/energy-security/security-gas-supply_en"
   ]
 };
 
@@ -902,7 +1303,9 @@ window.POLICIES = {
         "iraq",
         "Q.10.4",
         "usainn",
-        "U.gdp"
+        "U.gdp",
+        "usin123",
+        "U.afg"
       ]
     ],
     [
@@ -989,7 +1392,9 @@ window.POLICIES = {
         "Q.8.7",
         "C.12",
         "rusLink",
-        "D.alliance.2"
+        "D.alliance.2",
+        "cl14",
+        "C.9"
       ]
     ]
   ],
@@ -1044,9 +1449,10 @@ window.POLICIES = {
         "rucn",
         "F.ru-in",
         "Q.10.13",
-        "Suun",
+        "newStartEnd",
         "rusLink",
-        "D.alliance.2"
+        "D.alliance.2",
+        "F.cn-ru"
       ]
     ]
   ],
@@ -1098,7 +1504,8 @@ window.POLICIES = {
         "Q.8.3",
         "Q.8.4",
         "jpBudget",
-        "jp26"
+        "jp26",
+        "F.ru-jp"
       ]
     ]
   ],
@@ -1124,7 +1531,8 @@ window.POLICIES = {
         "ein",
         "inj",
         "usainn",
-        "inr0"
+        "inr0",
+        "usin123"
       ]
     ],
     [
@@ -1135,7 +1543,8 @@ window.POLICIES = {
         "bric",
         "ruinsummit",
         "india",
-        "inj"
+        "inj",
+        "ein"
       ]
     ],
     [
@@ -1150,7 +1559,8 @@ window.POLICIES = {
         "F.cn-in",
         "F.eu-in",
         "gat",
-        "gal"
+        "gal",
+        "quadAu"
       ]
     ]
   ],
@@ -1268,7 +1678,8 @@ window.TRIANGLE = [
     [
       "U.london",
       "fin08",
-      "g20lon"
+      "g20lon",
+      "g20members"
     ]
   ],
   [
@@ -1277,8 +1688,7 @@ window.TRIANGLE = [
     "Đồng thuận về vấn đề hạt nhân Iran",
     "Dù quan hệ Mỹ – Nga xấu đi sau năm 2014, cả ba vẫn cùng ủng hộ Nghị quyết 2231 về thỏa thuận hạt nhân Iran. Nghị quyết nhận đủ 15 phiếu thuận.",
     [
-      "tri2",
-      "D.ukraine.0"
+      "tri2"
     ]
   ],
   [
@@ -1289,7 +1699,8 @@ window.TRIANGLE = [
     [
       "tri3",
       "U.ger",
-      "U.un"
+      "U.un",
+      "council23"
     ]
   ],
   [
@@ -1300,7 +1711,7 @@ window.TRIANGLE = [
     [
       "tri22",
       "U.gar",
-      "U.un"
+      "ga18"
     ]
   ],
   [
@@ -1313,7 +1724,7 @@ window.TRIANGLE = [
       "Q.8.7",
       "C.12",
       "rucn",
-      "Suun",
+      "newStartEnd",
       "rusLink",
       "D.alliance.2",
       "busUS",

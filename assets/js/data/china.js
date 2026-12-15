@@ -62,7 +62,7 @@ window.CHINA = {
   ],
   "sources": [
     ["WTO · Hồ sơ gia nhập của Trung Quốc", "https://www.wto.org/english/thewto_e/acc_e/a1_chine_e.htm"],
-    ["World Bank · GDP danh nghĩa của Trung Quốc, Nhật Bản và Mỹ", "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CN-JP-US"],
+    ["Ngân hàng Thế giới · GDP theo USD hiện hành, Trung Quốc, Nhật Bản và Mỹ, 1991–2025 (JSON)", "https://api.worldbank.org/v2/country/CHN;USA;JPN/indicator/NY.GDP.MKTP.CD?date=1991:2025&format=json&per_page=150"],
     ["AIIB · Lịch sử hình thành ngân hàng", "https://www.aiib.org/en/about-aiib/history/index.html"],
     ["SIPRI · Chi tiêu quân sự thế giới năm 2025", "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025"],
     ["Kevin Rudd · Mười vòng tròn đồng tâm", "https://asiasociety.org/sites/default/files/2021-02/AvoidableWarVol3_final.pdf#page=78"],
@@ -70,7 +70,7 @@ window.CHINA = {
     ["Cục Điều tra Dân số Mỹ · Thương mại hàng hóa Mỹ – Trung", "https://www.census.gov/foreign-trade/balance/c5700.html"],
     ["Bộ Nông nghiệp Mỹ · Tác động của thuế trả đũa", "https://www.ers.usda.gov/sites/default/files/_laserfiche/publications/102980/ERR-304.pdf#page=23"],
     ["Bộ Thương mại Mỹ · Kiểm soát xuất khẩu bán dẫn năm 2022", "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"],
-    ["Bộ Ngoại giao Mỹ · Tuyên bố Sunnylands năm 2023", "https://2021-2025.state.gov/sunnylands-statement-on-enhancing-cooperation-to-address-the-climate-crisis/"],
+    ["Tuyên bố Sunnylands Mỹ – Trung Quốc về hợp tác khí hậu, năng lượng và phát thải mê-tan, tháng 11/2023", "https://us.china-embassy.gov.cn/eng./zmgx/zxxx/202311/t20231115_11180471.htm"],
     ["IEA · Đất hiếm và rủi ro chuỗi cung ứng", "https://www.iea.org/reports/rare-earth-elements/executive-summary"],
     ["Nhà Trắng · Các cuộc gặp tháng 5 và tháng 9/2026", "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/"],
     ["Bộ Ngoại giao Trung Quốc · Cuộc gặp Thâm Quyến tháng 11/2026", "https://www.mfa.gov.cn/eng./xw/zyxw/202611/t20261119_12063139.html"],
@@ -81,10 +81,16 @@ window.CHINA = {
     ["Bộ Công Thương Việt Nam · Chuỗi cung ứng trong RCEP", "https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/hiep-dinh-rcep-mo-rong-thi-truong-nang-cao-gia-tri-hang-viet-trong-chuoi-cung-ung.html"],
     ["PCA · Thông cáo về phán quyết Biển Đông năm 2016", "https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Press-Release-No-11-English.pdf#page=1"],
     ["Bộ Ngoại giao Trung Quốc · Phản ứng với phán quyết", "https://www.fmprc.gov.cn/eng/zy/gb/202405/t20240531_11367334.html"],
-    ["Bộ Ngoại giao Việt Nam · Quan điểm về giải quyết tranh chấp ở Biển Đông", "https://vnembassy-darussalam.mofa.gov.vn/web/guest/tin-chi-tiet/chi-tiet/nguoi-phat-ngon-bo-ngoai-giao-viet-nam-le-hai-binh-tra-loi-cau-hoi-cua-cac-phong-vien-tai-hop-bao-thuong-ky-lan-thu-9-ngay-0482016-254.html"]
+    ["Báo Điện tử Chính phủ · Lập trường của Việt Nam về phán quyết trọng tài Biển Đông, tháng 7/2016", "https://en.baochinhphu.vn/vn-states-position-on-tribunals-ruling-issuance-11126391.htm"]
   ],
   "base": "Từ năm 2000 đến năm 2025, GDP danh nghĩa của Trung Quốc tăng từ 1,22 lên gần 19,5 nghìn tỷ USD. Sản xuất và thương mại tạo nguồn lực cho đầu tư, cho vay và hợp tác quốc tế. Để biết nguồn lực ấy đem lại bao nhiêu ảnh hưởng, cần xem đối tác chấp nhận quy tắc nào, còn lựa chọn nào khác và phải chịu chi phí gì nếu thay đổi quan hệ.",
-  "baseRefs": ["C.1", "C.0", "C.2", "Q.5.1"],
+  "baseRefs": [
+    "C.1",
+    "C.0",
+    "C.2",
+    "Q.5.1",
+    "mktcn"
+  ],
   "stats": [
     ["19,50", "nghìn tỷ USD", "GDP danh nghĩa · 2025"],
     ["336", "tỷ USD", "Chi quân sự · 2025"],
@@ -106,28 +112,28 @@ window.CHINA = {
     ["C.1","U.dollar","U.fed"],
     ["C.0","C.2","aiib","Q.10.12","indoAIIB","indoUrban"],
     ["C.10","U.bis","Q.5.5"],
-    ["C.4","C.5","Q.3.6","bri","Q.5.3"],
+    ["C.4","C.5","Q.3.6","bri","Q.5.3","cn20"],
     ["Q.10.4","Q.10.5","D.alliance.2","D.alliance.1","rusLink"]
   ],
   "stageRefs": [
     ["C.16","tw","p98"],
     ["C.0","sco","sgkor","Q.10.4"],
-    ["fin08","C.1","bri","C.2","C.8","C.14","F.cn-ru","cl14","clcn","cl16"]
+    ["fin08","C.1","bri","C.2","C.8","C.14","F.cn-ru","cl14","clcn","cl16","rucn"]
   ],
   "caseRefs": [
     ["C.4","C.5","Q.3.6"],
-    ["C.6","C.7","Q.7.11","Q.7.13"],
+    ["C.6","C.7","Q.7.11","Q.7.13","U.nes"],
     ["C.8","C.9","C.10","Q.8.6","Q.8.7","C.11","C.12"],
-    ["C.1","sip","U.dollar","Q.4.8","Q.2.1"],
+    ["C.1","sip","U.dollar","Q.4.8","Q.2.1","mktcn","regional"],
     ["F.cn-ru","bric","sco","D.alliance.2","D.alliance.0","D.alliance.1","U.nato1999","rusLink"],
     ["vnc","C.17","C.20","C.18","C.19"],
     ["cl14","clcn","cl16","Q.10.2","withdraw"]
   ],
   "appRefs": [
     ["C.1","C.2","U.un","aiib"],
-    ["C.1","U.dollar","Q.2.1"],
+    ["C.1","U.dollar","Q.2.1","regional"],
     ["C.4","C.5","bri","Q.3.6"],
-    ["C.0","C.2","Q.10.12"],
+    ["C.0","C.2","Q.10.12","sipDetail"],
     ["C.10","Q.5.3"],
     ["C.8","C.9","phase1","cl14","clcn"],
     ["C.6","C.7","Q.7.11","Q.7.13","soy","mfp"],

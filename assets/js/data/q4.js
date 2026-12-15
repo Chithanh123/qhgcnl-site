@@ -398,7 +398,12 @@ window.QDATA[4] = {
       "h": "II. Thay đổi về phân bố sức mạnh: ba giai đoạn"
     },
     {
-      "widget": "phases"
+      "widget": "phases",
+      "sources": [
+        "Q.4.1",
+        "fin08",
+        "U.gdp"
+      ]
     },
     {
       "h3": "Khoảng cách kinh tế Mỹ – Trung Quốc thay đổi thế nào?"
@@ -426,14 +431,17 @@ window.QDATA[4] = {
           [
             10,
             11,
-            12
+            12,
+            13,
+            14
           ]
         ],
         [
           "Hệ quả an ninh",
           17,
           [
-            9
+            9,
+            15
           ]
         ]
       ]
@@ -670,12 +678,12 @@ window.QDATA[4] = {
         "https://georgewbush-whitehouse.archives.gov/news/releases/2008/09/20080903-4.html"
       ],
       [
-        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation",
+        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation (thư mục và mục lục)",
         "https://www.pearson.com/en-us/subject-catalog/p/understanding-global-conflict-and-cooperation-an-introduction-to-theory-and-history/P200000003002/9780135571439"
       ],
       [
-        "Bộ Ngoại giao Mỹ · Cam kết răn đe mở rộng với Nhật Bản",
-        "https://2021-2025.state.gov/government-of-the-united-states-of-america-government-of-japan-guidelines-for-extended-deterrence"
+        "Bộ Ngoại giao Nhật Bản · Đối thoại về răn đe mở rộng tháng 12/2024",
+        "https://www.mofa.go.jp/press/release/pressite_000001_00820.html"
       ],
       [
         "Christopher Layne · Tranh luận về trật tự đơn cực, 1993",
@@ -686,12 +694,12 @@ window.QDATA[4] = {
         "https://trumpwhitehouse.archives.gov/wp-content/uploads/2017/12/NSS-Final-12-18-2017-0905.pdf#page=27"
       ],
       [
-        "Ngân hàng Thế giới · GDP của Mỹ",
-        "https://data.worldbank.org/country/united-states"
+        "Ngân hàng Thế giới · GDP danh nghĩa của Mỹ, USD hiện hành (JSON)",
+        "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.CD?date=1991:2025&format=json"
       ],
       [
-        "Ngân hàng Thế giới · GDP của Trung Quốc",
-        "https://data.worldbank.org/country/china"
+        "Ngân hàng Thế giới · GDP danh nghĩa của Trung Quốc, USD hiện hành (JSON)",
+        "https://api.worldbank.org/v2/country/CHN/indicator/NY.GDP.MKTP.CD?date=1991:2025&format=json"
       ],
       [
         "Ngân hàng Thế giới · So sánh sức mua tương đương năm 2021",
@@ -712,6 +720,18 @@ window.QDATA[4] = {
       [
         "Bộ Quốc phòng Nhật Bản · Ngân sách tài khóa 2026, trang 6, dòng dưới trong ngoặc",
         "https://www.mod.go.jp/en/d_act/d_budget/pdf/fy2026_20251226a.pdf#page=6"
+      ],
+      [
+        "Ủy ban châu Âu · REPowerEU sau bốn năm, tỷ trọng và lượng khí đốt nhập từ Nga, 2021–2025",
+        "https://energy.ec.europa.eu/strategy/repowereu-phase-out-russian-energy-imports/repowereu-4-years_en"
+      ],
+      [
+        "Tân Hoa xã qua Cổng thông tin Chính phủ Trung Quốc · 2/9/2025",
+        "https://english.www.gov.cn/news/202509/02/content_WS68b6f65ec6d0868f4e8f5464.html"
+      ],
+      [
+        "Bộ Thương mại Mỹ · Kiểm soát xuất khẩu bán dẫn năm 2022",
+        "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
       ]
     ]
   }

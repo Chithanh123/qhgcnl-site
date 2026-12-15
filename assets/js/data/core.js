@@ -4,16 +4,16 @@ window.IMG = "assets/img/";
 /* Video đã xác minh tồn tại qua YouTube oEmbed (HTTP 200) */
 window.VIDEO = {
   ussr_fall:   { id: "mh-7ZROynv8", t: "Winter 1991: the final collapse of the USSR", s: "AFP News Agency" },
-  kremlin_flag:{ id: "TDj_5SYp_zE", t: "25/12/1991 — lá cờ đỏ hạ xuống khỏi Điện Kremlin", s: "Archive footage" },
+  kremlin_flag:{ id: "TDj_5SYp_zE", t: "25/12/1991 — lá cờ đỏ hạ xuống khỏi Điện Kremlin", s: "simple" },
   ussr_15:     { id: "lCwJbAyAD7k", t: "The Fall of the Soviet Union — tách thành 15 quốc gia", s: "Sam Steffen" },
-  reagan_wall: { id: "5MDFX-dNtsM", t: "“Tear Down this Wall” — Reagan tại Brandenburg Gate (1987)", s: "Ronald Reagan Presidential Foundation" },
+  reagan_wall: { id: "5MDFX-dNtsM", t: "“Tear Down this Wall” — Reagan tại Brandenburg Gate (1987)", s: "Ronald Reagan Presidential Foundation & Institute" },
   wall_night:  { id: "X9t8ynUCp2Q", t: "Berlin: The Night the Wall Fell — footage hiếm 1989", s: "Free Documentary - History" },
-  wall_fall:   { id: "r-IXZvy5pmM", t: "Fall of the Berlin Wall 1989", s: "Tune Wave" },
+  wall_fall:   { id: "r-IXZvy5pmM", t: "Fall of the Berlin Wall 1989", s: "Tune Wave Music" },
   nine11_dw:   { id: "ppUSZlntc7M", t: "9/11 — The Day That Changed the World", s: "DW Documentary" },
   nine11_un:   { id: "IDvgPfa5xLg", t: "9/11: Unseen Footage from September 11, 2001", s: "THIRTEEN" },
   kosovo_day:  { id: "sMAowyCo4As", t: "Kosovo War Day by Day — NATO không kích Nam Tư 1999", s: "Frontline by ITN" },
   kosovo_aj:   { id: "iV0m7abAJUA", t: "Serbia marks NATO bombing anniversary — 24/3/2009", s: "Al Jazeera English" },
-  crisis2008:  { id: "Y7l9aUOSp0E", t: "The 2008 Financial Crisis Explained — Lehman Brothers", s: "FinCap" },
+  crisis2008:  { id: "Y7l9aUOSp0E", t: "The 2008 Financial Crisis Explained — Lehman Brothers", s: "FinCap | Money Explained" },
   lehman:      { id: "BnDbdQa_r38", t: "The Collapse of Lehman Brothers — A Simple Overview", s: "Company Man" },
   georgia08:   { id: "FFyi4qyZgmk", t: "War in the Caucasus — 8/8/2008 (Nga – Gruzia)", s: "Al Jazeera English" },
   tbilisi08:   { id: "wQ9yUnvNnNA", t: "Russian tanks roll towards Tbilisi — 14/8/2008", s: "Al Jazeera English" },
@@ -25,10 +25,10 @@ window.VIDEO = {
   ukr_inv:     { id: "ftCjQ7OKFrs", t: "Diễn biến tại Ukraine ngày 24/2/2022", s: "Al Jazeera English" },
   ukr_1yr:     { id: "a9yG386vhsA", t: "Ukraine war one year on: Overview", s: "Al Jazeera English" },
   ukr_review:  { id: "xTCBu_uEpjY", t: "2022 in review: A year of conflict in Ukraine", s: "Al Jazeera English" },
-  sixparty_cha:{ id: "XScIyU4krAc", t: "An Inside Look at the Six-Party Talks (Victor Cha)", s: "Carnegie Council" },
-  sixparty_h:  { id: "IQTHFQ-CWS4", t: "North Korea: Beyond the Six-Party Talks", s: "Harvard IOP" },
+  sixparty_cha:{ id: "XScIyU4krAc", t: "An Inside Look at the Six-Party Talks (Victor Cha)", s: "Carnegie Council for Ethics in International Affairs" },
+  sixparty_h:  { id: "IQTHFQ-CWS4", t: "North Korea: Beyond the Six-Party Talks", s: "Institute of Politics at Harvard Kennedy School" },
   quad_aukus:  { id: "FNl7wJ1Uy_0", t: "QUAD & AUKUS: Compete or complement?", s: "WION" },
-  usip_ip:     { id: "mmBRgv7WnYU", t: "Beyond AUKUS and the Quad — chiến lược Ấn Độ Dương – Thái Bình Dương của Mỹ", s: "U.S. Institute of Peace" },
+  usip_ip:     { id: "mmBRgv7WnYU", t: "Beyond AUKUS and the Quad — chiến lược Ấn Độ Dương – Thái Bình Dương của Mỹ", s: "United States Institute of Peace" },
   cop28:       { id: "Vow-HGNVHT8", t: "COP28 climate talks end in agreement to transition away from fossil fuels", s: "NBC News" },
   china_wto:   { id: "l95coKR8JdA", t: "Doha 2001 · WTO thông qua việc kết nạp Trung Quốc", s: "AP Archive" },
   china_gavel: { id: "K5JswKmhI2c", t: "Striking the gavel · Trung Quốc hội nhập kinh tế thế giới", s: "China Culture" },
@@ -77,7 +77,8 @@ window.MAPPOWERS = {
       "sip",
       "U.nato",
       "D.alliance.1",
-      "U.afg"
+      "U.afg",
+      "U.fed"
     ]
   },
   "2": {
@@ -105,7 +106,8 @@ window.MAPPOWERS = {
       "U.un",
       "C.0",
       "C.2",
-      "Q.10.12"
+      "Q.10.12",
+      "council23"
     ]
   },
   "3": {
@@ -131,7 +133,8 @@ window.MAPPOWERS = {
       "F.ru-eu",
       "U.un",
       "U.ukr",
-      "U.gar"
+      "ga18",
+      "gasVolume"
     ]
   },
   "4": {
@@ -214,7 +217,9 @@ window.MAPPOWERS = {
       "U.dollar",
       "euTrade",
       "D.alliance.0",
-      "U.nato"
+      "U.nato",
+      "dualNato",
+      "gdprScope"
     ]
   }
 };
@@ -242,7 +247,10 @@ window.MAPHOTSPOTS = [
       "U.gar",
       "U.un",
       "bud",
-      "D.alliance.0"
+      "D.alliance.0",
+      "tri3",
+      "tri22",
+      "bud2"
     ],
     "pairs": [
       [
@@ -323,10 +331,10 @@ window.MAPHOTSPOTS = [
     "desc": "Hội đồng Bảo an có nhiều bất đồng về vấn đề Iraq năm 2003. Ngày 8/12/2023, dự thảo yêu cầu ngừng bắn nhân đạo ngay lập tức tại Gaza nhận 13 phiếu thuận, 1 phiếu trắng và 1 phiếu chống của Mỹ. Do Mỹ là thành viên thường trực, dự thảo không được thông qua. Có thể đối chiếu với lá phiếu của Nga về Ukraine năm 2022.",
     "refs": [
       "iraq",
-      "aos",
       "gaza13",
       "U.un",
-      "U.ukr"
+      "U.ukr",
+      "council23"
     ],
     "pairs": [
       [
@@ -560,8 +568,7 @@ window.PAIRS = [
           "Đại sứ quán Trung Quốc tại Belgrade bị trúng bom trong chiến dịch không kích của NATO tại Nam Tư. Sự việc làm tổn hại lòng tin, nhưng hai bên vẫn tiếp tục đàm phán thương mại trong năm đó.",
           [
             "bel",
-            "koso",
-            "p98"
+            "koso"
           ]
         ],
         [
@@ -608,9 +615,8 @@ window.PAIRS = [
           "12/12/2015",
           "Các bên thông qua Thỏa thuận Paris tại COP21. Những trao đổi trước đó giữa Mỹ và Trung Quốc góp phần tạo đồng thuận, còn quyết định thuộc về các bên tham gia đàm phán đa phương.",
           [
-            "clcn",
             "Q.10.2",
-            "cl16"
+            "clcn"
           ]
         ],
         [
@@ -625,6 +631,7 @@ window.PAIRS = [
           "2/4/2018",
           "Trung Quốc áp thêm thuế với 128 dòng hàng để đáp lại biện pháp của Mỹ về thép và nhôm theo Điều 232.",
           [
+            "Q.7.5",
             "Q.7.6"
           ]
         ],
@@ -643,7 +650,6 @@ window.PAIRS = [
           "15/1/2020",
           "Trong thỏa thuận giai đoạn một ký ngày 15/1/2020, Trung Quốc cam kết mua thêm ít nhất 200 tỷ USD hàng hóa và dịch vụ Mỹ thuộc danh mục trong hai năm 2020–2021 so với mức cơ sở năm 2017. Con số này là mức cam kết, cần phân biệt với giá trị mua thực tế.",
           [
-            "Q.6.4",
             "phase1"
           ]
         ],
@@ -675,8 +681,7 @@ window.PAIRS = [
           "27/1/2026",
           "Việc Mỹ rút khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026. Sự thay đổi này cho thấy giới hạn của phối hợp quốc tế khi ưu tiên trong nước thay đổi.",
           [
-            "withdraw",
-            "cl16"
+            "withdraw"
           ]
         ],
         [
@@ -795,7 +800,8 @@ window.PAIRS = [
           "Thương mại song phương đạt 244,8 tỷ USD theo thống kê Trung Quốc. Quy mô trao đổi chưa đủ để xác định tính chất liên minh.",
           [
             "F.cn-ru",
-            "D.alliance.2"
+            "D.alliance.2",
+            "rusLink"
           ]
         ]
       ]
@@ -856,8 +862,8 @@ window.PAIRS = [
           "2003",
           "Sau khi Trung Quốc gia nhập WTO, hai bên xác lập quan hệ đối tác chiến lược toàn diện.",
           [
-            "C.0",
-            "eu03"
+            "eu03",
+            "chneuro"
           ]
         ],
         [
@@ -1037,8 +1043,7 @@ window.PAIRS = [
           "2017",
           "Ấn Độ trở thành thành viên chính thức của SCO, có thêm diễn đàn tiếp xúc với Trung Quốc.",
           [
-            "sco",
-            "bric"
+            "sco"
           ]
         ],
         [
@@ -1169,14 +1174,15 @@ window.PAIRS = [
           "13/12/2001",
           "Mỹ thông báo rút khỏi Hiệp ước ABM. Việc rút khỏi hiệp ước có hiệu lực ngày 13/6/2002.",
           [
-            "abm"
+            "abm",
+            "timeline"
           ]
         ],
         [
           "24/5/2002",
           "Hai nước ký Hiệp ước Moskva về cắt giảm vũ khí chiến lược. Kênh song phương tồn tại song song với tham vấn trong Hội đồng NATO – Nga.",
           [
-            "startii",
+            "sort02",
             "rnat"
           ]
         ],
@@ -1206,8 +1212,8 @@ window.PAIRS = [
           "3/2004",
           "NATO kết nạp bảy thành viên, trong đó có ba nước Baltic.",
           [
-            "rnat",
-            "timeline"
+            "U.nato1999",
+            "rnat"
           ]
         ],
         [
@@ -1228,8 +1234,8 @@ window.PAIRS = [
           "8/2008",
           "Xung đột Nga – Gruzia làm gián đoạn các cuộc họp chính thức của Hội đồng NATO – Nga.",
           [
-            "rnat",
-            "timeline"
+            "Q.4.1",
+            "rnat"
           ]
         ]
       ],
@@ -1246,7 +1252,8 @@ window.PAIRS = [
           "8/4/2010",
           "Trong quá trình điều chỉnh quan hệ dưới thời Tổng thống Obama, hai nước ký New START tại Praha.",
           [
-            "obama"
+            "obama",
+            "timeline"
           ]
         ],
         [
@@ -1305,8 +1312,9 @@ window.PAIRS = [
           "2/2022",
           "Sau sự kiện Crimea năm 2014, xung đột Nga – Ukraine leo thang tháng 2/2022. Mỹ áp dụng thêm các biện pháp hạn chế đối với Nga.",
           [
-            "D.ukraine.0",
-            "ukrus"
+            "ukrus",
+            "tri3",
+            "U.gar"
           ]
         ],
         [
@@ -1322,8 +1330,7 @@ window.PAIRS = [
           "2/2023",
           "Nga tuyên bố đình chỉ tham gia New START. Cần phân biệt việc đình chỉ tham gia với thời điểm hiệp ước hết hiệu lực.",
           [
-            "timeline",
-            "Suun"
+            "timeline"
           ]
         ],
         [
@@ -1344,7 +1351,7 @@ window.PAIRS = [
           "5/2/2026",
           "New START hết hiệu lực, thu hẹp khuôn khổ kiểm soát vũ khí song phương.",
           [
-            "Suun"
+            "newStartEnd"
           ]
         ]
       ]
@@ -1576,9 +1583,10 @@ window.PAIRS = [
       [
         [
           "2005–2008",
-          "Sáng kiến năm 2005 dẫn tới việc ký thỏa thuận hợp tác hạt nhân dân sự năm 2008.",
+          "Sáng kiến Mỹ – Ấn Độ năm 2005 mở đường cho hiệp định hợp tác hạt nhân dân sự song phương. Hiệp định có hiệu lực tháng 12/2008.",
           [
-            "usainn"
+            "usainn",
+            "usin123"
           ]
         ]
       ],
@@ -1592,11 +1600,10 @@ window.PAIRS = [
         ],
         [
           "2021",
-          "Ngoại trưởng Mỹ phân biệt phối hợp trong Bộ tứ (Quad) với liên minh quân sự.",
+          "Trong tuyên bố chung ngày 12/3, lãnh đạo Mỹ, Ấn Độ, Nhật Bản và Australia đề ra các hướng phối hợp của Bộ tứ, gồm y tế, khí hậu và công nghệ. Xét mức cam kết, đây là liên kết chiến lược. Tuyên bố không đặt ra nghĩa vụ phòng thủ chung cho bốn nước.",
           [
             "D.alliance.3",
-            "bric",
-            "ruinsummit"
+            "quadAu"
           ]
         ]
       ]
@@ -1685,7 +1692,8 @@ window.PAIRS = [
           "2021–2025",
           "Tỷ trọng của Nga trong lượng khí đốt EU nhập khẩu giảm từ 45% xuống 12%.",
           [
-            "F.ru-eu"
+            "F.ru-eu",
+            "gasVolume"
           ]
         ]
       ]
@@ -1751,8 +1759,8 @@ window.PAIRS = [
           ]
         ],
         [
-          "2024",
-          "Nga còn chiếm 8,6% lượng khí tự nhiên hóa lỏng Nhật Bản nhập khẩu.",
+          "2025",
+          "Theo JOGMEC, Nga cung cấp 8,9% tổng lượng khí tự nhiên hóa lỏng Nhật Bản nhập khẩu trong năm 2025.",
           [
             "F.ru-jp"
           ]
@@ -1832,10 +1840,7 @@ window.PAIRS = [
           "2024–2025",
           "Trong tài khóa này, Ấn Độ nhập từ Nga lượng hàng trị giá gấp khoảng 13 lần giá trị hàng xuất sang Nga.",
           [
-            "F.ru-in",
-            "bric",
-            "U.india",
-            "inj"
+            "F.ru-in"
           ]
         ]
       ]
@@ -1927,9 +1932,7 @@ window.PAIRS = [
           "2025",
           "Tầm nhìn chung cho thập kỷ tới xác định các ưu tiên hợp tác dài hạn của hai nước.",
           [
-            "jpvision",
-            "D.alliance.1",
-            "D.alliance.3"
+            "jpvision"
           ]
         ]
       ]
@@ -2074,13 +2077,14 @@ window.PAIRS = [
           "2022",
           "Hai bên khởi động lại đàm phán thương mại tự do.",
           [
-            "F.eu-in"
+            "ein22"
           ]
         ],
         [
           "27/1/2026",
           "EU và Ấn Độ tuyên bố kết thúc đàm phán. Kim ngạch hàng hóa năm 2025 phản ánh trao đổi trước mốc này.",
           [
+            "pollEU",
             "F.eu-in"
           ]
         ]

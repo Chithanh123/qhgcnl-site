@@ -212,7 +212,14 @@ window.QDATA[7] = {
       "h": "II. Vì sao nước lớn mạnh vẫn bị động?"
     },
     {
-      "widget": "loop"
+      "widget": "loop",
+      "sources": [
+        "Q.7.5",
+        "Q.7.7",
+        "Q.7.11",
+        "soy",
+        "mfp"
+      ]
     },
     {
       "table": {
@@ -308,7 +315,8 @@ window.QDATA[7] = {
           [
             7,
             10,
-            11
+            11,
+            17
           ]
         ],
         [
@@ -440,12 +448,12 @@ window.QDATA[7] = {
     "evidence": "Bị động cho biết ai đặt ra tình thế cần xử lý. Phụ thuộc cho biết chi phí khi quan hệ thay đổi. Giới hạn chuyển hóa cho biết vì sao nguồn lực lớn chưa đem lại kết quả mong muốn. Một sự kiện có thể bộc lộ cả ba, nhưng cần chứng cứ riêng cho từng kết luận.",
     "reading": [
       [
-        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation",
+        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation (thư mục và mục lục)",
         "https://www.pearson.com/en-us/subject-catalog/p/understanding-global-conflict-and-cooperation-an-introduction-to-theory-and-history/P200000003002/9780135571439"
       ],
       [
-        "Robert Keohane và Joseph Nye · Power and Interdependence",
-        "https://books.google.com/books/about/Power_and_interdependence.html?hl=en&id=WQa5AAAAIAAJ"
+        "Robert Keohane và Joseph Nye · Power and Interdependence, độ nhạy và tính dễ bị tổn thương, tr. 10–13",
+        "https://kaf1.ru/wp-content/uploads/2022/02/09_Keohane-Nye_Power-Interdependence_3-18.pdf#page=11"
       ],
       [
         "Mỹ · Bản ghi nhớ ngày 22/3/2018",
@@ -456,8 +464,8 @@ window.QDATA[7] = {
         "https://english.mofcom.gov.cn/PressConferenceinYears/2018/art/2018/art_119d478b0a4844798afcdcaa5e36810e.html"
       ],
       [
-        "Bộ Nông nghiệp Mỹ · Phản ứng ngày 2/4 về thép và nhôm",
-        "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=China+Imposes+Additional+Tariffs+on+Selected+U.S.-Origin+Products_Beijing_China+-+Peoples+Republic+of_4-2-2018#page=2"
+        "WTO · Báo cáo Hội thẩm DS558, ngày áp thuế và phạm vi 128 dòng hàng, trang PDF 13",
+        "https://www.wto.org/english/tratop_e/dispu_e/558r_e.pdf#page=13"
       ],
       [
         "WTO · Hồ sơ DS558 về 128 dòng hàng",
@@ -480,8 +488,8 @@ window.QDATA[7] = {
         "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/august/ustr-finalizes-second-tranche"
       ],
       [
-        "USTR · Hai đợt thuế đáp lại của Trung Quốc",
-        "https://ustr.gov/sites/default/files/2018-USTR-Report-to-Congress-on-China%27s-WTO-Compliance.pdf#page=62"
+        "PIIE · Diễn biến các đợt thuế Mỹ – Trung Quốc ngày 6/7 và 23/8/2018, trang PDF 29",
+        "https://www.piie.com/sites/default/files/documents/wp19-7.pdf#page=29"
       ],
       [
         "Cục Điều tra Dân số Mỹ · Thương mại hàng hóa Mỹ – Trung",
@@ -500,8 +508,12 @@ window.QDATA[7] = {
         "https://www.gao.gov/products/gao-22-104259"
       ],
       [
-        "NBER · Thuế đáp trả và tác động tới cử tri năm 2018",
-        "https://www.nber.org/papers/w26434"
+        "The Journal of Politics · Nghiên cứu về thuế đậu tương và thay đổi trong tỷ lệ phiếu bầu năm 2018",
+        "https://www.journals.uchicago.edu/doi/10.1086/709434"
+      ],
+      [
+        "USTR · Đợt thuế có hiệu lực ngày 6/7/2018",
+        "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/july/ustr-releases-product-exclusion"
       ]
     ]
   }

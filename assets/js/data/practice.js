@@ -11,7 +11,13 @@ window.QUIZ = [
       "Tăng chi tiêu cho nghiên cứu"
     ],
     "why": "Việc nhiều nước tham gia một thể chế do Bắc Kinh đề xuất cho thấy nguồn lực được chuyển thành ảnh hưởng.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "C.1",
+      "C.2",
+      "U.un",
+      "aiib"
+    ]
   },
   {
     "n": 2,
@@ -24,7 +30,13 @@ window.QUIZ = [
       "Tỷ lệ đô thị hóa của hai nước"
     ],
     "why": "Xếp hạng kinh tế chỉ phản ánh một khía cạnh trong so sánh sức mạnh tổng hợp.",
-    "part": 1
+    "part": 1,
+    "sources": [
+      "C.1",
+      "U.dollar",
+      "Q.2.1",
+      "regional"
+    ]
   },
   {
     "n": 3,
@@ -37,7 +49,13 @@ window.QUIZ = [
       "Xây dựng thêm cơ chế thương mại khu vực"
     ],
     "why": "Rudd đi từ an ninh chính trị trong nước ra môi trường quốc tế. Đây là mô hình phân tích của học giả.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "C.4",
+      "C.5",
+      "bri",
+      "Q.3.6"
+    ]
   },
   {
     "n": 4,
@@ -50,7 +68,13 @@ window.QUIZ = [
       "Gia nhập WTO, AIIB hoạt động, đề xuất Vành đai và Con đường"
     ],
     "why": "Ba mốc tương ứng là 2001, 2013 và 2016.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "C.0",
+      "C.2",
+      "Q.10.12",
+      "sipDetail"
+    ]
   },
   {
     "n": 5,
@@ -63,7 +87,11 @@ window.QUIZ = [
       "Các nước cùng đóng cửa thị trường ô tô"
     ],
     "why": "Một mắt xích nhỏ nhưng khó thay thế có thể làm chậm cả dây chuyền sản xuất.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "C.10",
+      "Q.5.3"
+    ]
   },
   {
     "n": 6,
@@ -76,7 +104,14 @@ window.QUIZ = [
       "Sáp nhập hai thị trường bán dẫn"
     ],
     "why": "Khí hậu tạo ra chi phí chung. Hai nước có thể hợp tác ở đây dù còn bất đồng về công nghệ.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "C.8",
+      "C.9",
+      "phase1",
+      "cl14",
+      "clcn"
+    ]
   },
   {
     "n": 7,
@@ -89,7 +124,15 @@ window.QUIZ = [
       "Quy định giá thế giới của mọi nông sản"
     ],
     "why": "Tác nhân bên ngoài đặt ra vấn đề. Bên phản ứng vẫn có quyền lựa chọn công cụ và phạm vi.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "C.6",
+      "C.7",
+      "Q.7.11",
+      "Q.7.13",
+      "soy",
+      "mfp"
+    ]
   },
   {
     "n": 8,
@@ -102,7 +145,16 @@ window.QUIZ = [
       "Kiểm soát xuất khẩu đất hiếm năm 2025"
     ],
     "why": "Rủi ro an ninh đã hiện diện ngay trong giai đoạn hai nước thúc đẩy hội nhập kinh tế.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "U.ga2017",
+      "C.8",
+      "Q.5.3",
+      "Q.8.6",
+      "Q.8.7",
+      "busUS",
+      "busCN"
+    ]
   },
   {
     "n": 9,
@@ -132,7 +184,18 @@ window.QUIZ = [
       "Quyền sở hữu lãnh thổ đối với Hoàng Sa"
     ],
     "why": "Hội đồng phân tích quyền trên biển và quy chế của thực thể. Chủ quyền lãnh thổ và phân định biển nằm ngoài phạm vi phán quyết.",
-    "part": 5
+    "part": 5,
+    "sources": [
+      "C.17",
+      "C.18",
+      "C.19",
+      "C.20",
+      "vnc",
+      "indoAIIB",
+      "indoUrban",
+      "cl14",
+      "clcn"
+    ]
   },
   {
     "n": 1,
@@ -930,7 +993,18 @@ window.QUIZ = [
       "Mỹ sản xuất nhiều năng lượng"
     ],
     "why": "Có thể quan sát một chủ thể thay đổi hành vi do lợi ích gắn với thị trường Mỹ.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "Q.1.4",
+      "Q.1.5",
+      "woods",
+      "soft",
+      "U.gdp",
+      "U.fed",
+      "U.dollar",
+      "U.dataUs",
+      "U.energy"
+    ]
   },
   {
     "n": 2,
@@ -943,7 +1017,22 @@ window.QUIZ = [
       "GDP quyết định mọi quy tắc"
     ],
     "why": "Tiếp cận một thị trường lớn có thể đáng giá đến mức doanh nghiệp tự điều chỉnh sản phẩm.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "euTrade",
+      "D.alliance.0",
+      "gdpr",
+      "gdprScope",
+      "dualNato",
+      "regional",
+      "U.un",
+      "council23",
+      "U.nato",
+      "U.fed",
+      "U.ow",
+      "U.fo",
+      "U.jp"
+    ]
   },
   {
     "n": 3,
@@ -956,7 +1045,19 @@ window.QUIZ = [
       "Mỹ chấm dứt giao thương ở châu Á"
     ],
     "why": "Chính quyền mới có thể chọn công cụ khác để theo đuổi lợi ích ở châu Á.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "Q.3.9",
+      "Q.3.10",
+      "cptpp",
+      "cptppVN",
+      "U.stv",
+      "U.asia",
+      "U.tp",
+      "U.stv",
+      "U.bnd",
+      "U.un"
+    ]
   },
   {
     "n": 4,
@@ -969,7 +1070,17 @@ window.QUIZ = [
       "Sức mạnh hai nước đã bằng nhau"
     ],
     "why": "Tỷ số giảm từ khoảng 8,4 xuống 1,58. Cả hai nền kinh tế đều tăng quy mô danh nghĩa.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "Q.4.8",
+      "sipDetail",
+      "F.ru-eu",
+      "U.gdp",
+      "U.sipri",
+      "U.ga2017",
+      "U.jp",
+      "U.nato1999"
+    ]
   },
   {
     "n": 5,
@@ -982,7 +1093,20 @@ window.QUIZ = [
       "Tỷ trọng USD trong thương mại Mỹ – Trung"
     ],
     "why": "COFER đo cơ cấu tiền tệ của dự trữ ngoại hối. SWIFT là mạng nhắn tin tài chính.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "Q.5.5",
+      "chips",
+      "gvc",
+      "U.nes",
+      "U.wtoCN",
+      "U.tar",
+      "U.bis",
+      "U.trade",
+      "U.nexus",
+      "U.fed",
+      "U.swi"
+    ]
   },
   {
     "n": 6,
@@ -995,7 +1119,18 @@ window.QUIZ = [
       "WTO yêu cầu hai nước hợp tác khí hậu"
     ],
     "why": "Đánh giá về công nghệ khác với chi phí chung nếu khí hậu xấu đi.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "Q.6.4",
+      "phase1",
+      "bud",
+      "bud2",
+      "cl14",
+      "quadAu",
+      "U.bis",
+      "U.climate",
+      "U.fee"
+    ]
   },
   {
     "n": 7,
@@ -1008,7 +1143,18 @@ window.QUIZ = [
       "Khoản bồi thường của Trung Quốc"
     ],
     "why": "Thuế bổ sung là 25%. Phải tách giá trị hàng bị đánh thuế khỏi số thuế thực thu.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "Q.7.11",
+      "usagr",
+      "soy",
+      "mfp",
+      "soybeanStudy",
+      "U.tar",
+      "U.agri",
+      "U.nes",
+      "U.trade"
+    ]
   },
   {
     "n": 8,
@@ -1021,7 +1167,22 @@ window.QUIZ = [
       "Một phát biểu trong vận động tranh cử"
     ],
     "why": "Phải tìm nguyên nhân có tính kéo dài cùng các biểu hiện qua thời gian.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "Q.8.6",
+      "Q.8.7",
+      "busUS",
+      "busCN",
+      "airbus",
+      "boeing",
+      "aircraft",
+      "Q.9.6",
+      "U.ga2017",
+      "U.tar",
+      "U.bis",
+      "U.climate",
+      "U.gar"
+    ]
   },
   {
     "n": 9,
@@ -1034,7 +1195,22 @@ window.QUIZ = [
       "Rút khỏi mọi cơ chế đa phương"
     ],
     "why": "Cùng muốn hạn chế tổn thất không xóa đi bất đồng về phần đóng góp của mỗi bên.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "p98",
+      "D.alliance.1",
+      "D.alliance.3",
+      "cl14",
+      "clcn",
+      "cl16",
+      "aus3",
+      "quadAu",
+      "U.wtoCN",
+      "U.trade",
+      "U.london",
+      "U.climate",
+      "U.india"
+    ]
   },
   {
     "n": 10,
@@ -1047,7 +1223,24 @@ window.QUIZ = [
       "Một phiếu trắng cũng đủ chặn dự thảo"
     ],
     "why": "Dự thảo về vấn đề thực chất bị phủ quyết. Đại hội đồng sau đó thông qua ES-11/1 theo cơ chế khác.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "Q.10.6",
+      "g20lon",
+      "bud",
+      "cl14",
+      "imfQuota",
+      "tri3",
+      "tri22",
+      "ga18",
+      "U.ukr",
+      "U.gar",
+      "U.un",
+      "U.london",
+      "U.wto",
+      "U.aiib",
+      "U.ger"
+    ]
   },
   {
     "n": 1,
@@ -1073,7 +1266,11 @@ window.QUIZ = [
       "Bốn loại là các bậc bắt buộc phải lần lượt trải qua"
     ],
     "why": "Ảnh hưởng tập trung trong một khu vực có thể đi cùng khả năng đặt tiêu chuẩn toàn cầu trong một ngành.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "Q.2.1",
+      "gdprScope"
+    ]
   },
   {
     "n": 3,
@@ -1099,7 +1296,11 @@ window.QUIZ = [
       "Mỹ rút khỏi TPP trong năm đó"
     ],
     "why": "Khủng hoảng tài chính và chiến tranh Nga – Gruzia là hai biến động của năm 2008. Bảng đếm theo năm riêng biệt có thể bắt đầu giai đoạn sau từ 2009.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "fin08",
+      "Q.4.1"
+    ]
   },
   {
     "n": 5,
@@ -1112,7 +1313,10 @@ window.QUIZ = [
       "Không có phụ thuộc kinh tế"
     ],
     "why": "Độ nhạy xét tác động khi chính sách chưa đổi. Mức dễ tổn thương xét chi phí còn lại khi đã áp dụng giải pháp thay thế.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "Q.5.1"
+    ]
   },
   {
     "n": 6,
@@ -1138,7 +1342,11 @@ window.QUIZ = [
       "Bên này tất yếu yếu hơn về mọi mặt"
     ],
     "why": "Xác định điều gì buộc bên đó phản ứng rồi xem họ còn những lựa chọn nào. Muốn kết luận kiềm chế cần thêm bằng chứng về ý định.",
-    "part": 1
+    "part": 1,
+    "sources": [
+      "Q.7.5",
+      "Q.7.11"
+    ]
   },
   {
     "n": 8,
@@ -1151,7 +1359,10 @@ window.QUIZ = [
       "Chỉ cần nhóm có một nước lớn"
     ],
     "why": "Hợp tác trong nhóm có thể đi cùng cạnh tranh với bên ngoài. Quy mô nhóm tự nó chưa chứng minh chủ đích loại trừ.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "Q.8.1"
+    ]
   },
   {
     "n": 9,
@@ -1164,7 +1375,10 @@ window.QUIZ = [
       "Liên minh"
     ],
     "why": "Hợp tác đòi hỏi điều chỉnh chính sách để xử lý bất đồng thực tế hoặc dự kiến. Cùng được lợi chưa đủ để chứng minh hợp tác.",
-    "part": 1
+    "part": 1,
+    "sources": [
+      "Q.9.3"
+    ]
   },
   {
     "n": 10,
@@ -1177,7 +1391,11 @@ window.QUIZ = [
       "Nước lớn không còn ảnh hưởng trong đàm phán"
     ],
     "why": "Phân biệt khả năng góp phần định hình một điều khoản với khả năng quyết định toàn bộ kết quả và bảo đảm việc thực thi.",
-    "part": 5
+    "part": 5,
+    "sources": [
+      "Q.10.1",
+      "Q.10.2"
+    ]
   },
   {
     "n": 1,
@@ -1717,7 +1935,13 @@ window.CARDS = [
     "f": "Trung Quốc và AIIB",
     "e": "Institutional influence",
     "b": "Từ đề xuất của Bắc Kinh đến ngân hàng đa phương hoạt động năm 2016. Muốn thiết lập thể chế, nước khởi xướng cần thuyết phục các thành viên khác cùng tham gia.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "C.1",
+      "C.2",
+      "U.un",
+      "aiib"
+    ]
   },
   {
     "n": 2,
@@ -1725,7 +1949,13 @@ window.CARDS = [
     "f": "Trung Quốc là siêu cường?",
     "e": "Power hierarchy",
     "b": "GDP danh nghĩa vượt Nhật Bản năm 2010 cho thấy thay đổi kinh tế. Cần xét thêm phạm vi ảnh hưởng, cơ cấu nguồn lực và khả năng định hình quy tắc.",
-    "part": 1
+    "part": 1,
+    "sources": [
+      "C.1",
+      "U.dollar",
+      "Q.2.1",
+      "regional"
+    ]
   },
   {
     "n": 3,
@@ -1733,7 +1963,13 @@ window.CARDS = [
     "f": "Mười vòng tròn của Kevin Rudd",
     "e": "Concentric circles",
     "b": "Cách diễn giải ưu tiên của Tập Cận Bình từ quyền lãnh đạo của Đảng, thống nhất quốc gia, phát triển kinh tế đến quan hệ với thế giới.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "C.4",
+      "C.5",
+      "bri",
+      "Q.3.6"
+    ]
   },
   {
     "n": 4,
@@ -1741,7 +1977,13 @@ window.CARDS = [
     "f": "Trung Quốc qua ba giai đoạn",
     "e": "1991 · 2001 · 2008",
     "b": "Thích nghi với trật tự mới, tận dụng hội nhập khi vào WTO, rồi chủ động định hình môi trường qua sáng kiến hạ tầng và thể chế.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "C.0",
+      "C.2",
+      "Q.10.12",
+      "sipDetail"
+    ]
   },
   {
     "n": 5,
@@ -1749,7 +1991,11 @@ window.CARDS = [
     "f": "Đất hiếm và nam châm",
     "e": "Supply concentration",
     "b": "Tháng 4/2025, Trung Quốc kiểm soát xuất khẩu một số đất hiếm và nam châm. Các hãng xe gặp khó khi nguồn cung khó thay thế trong ngắn hạn.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "C.10",
+      "Q.5.3"
+    ]
   },
   {
     "n": 6,
@@ -1757,7 +2003,14 @@ window.CARDS = [
     "f": "Tuyên bố Sunnylands",
     "e": "November 2023",
     "b": "Mỹ và Trung Quốc nhất trí hợp tác về khí hậu, bao gồm chuyển dịch năng lượng và giảm phát thải mê-tan, giữa lúc cạnh tranh công nghệ.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "C.8",
+      "C.9",
+      "phase1",
+      "cl14",
+      "clcn"
+    ]
   },
   {
     "n": 7,
@@ -1765,7 +2018,15 @@ window.CARDS = [
     "f": "Đậu tương Mỹ",
     "e": "Retaliatory tariffs",
     "b": "Tháng 7/2018, Bắc Kinh áp thêm thuế 25% lên đậu tương Mỹ. Hành động đáp trả vẫn thể hiện lựa chọn chủ động về đối tượng.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "C.6",
+      "C.7",
+      "Q.7.11",
+      "Q.7.13",
+      "soy",
+      "mfp"
+    ]
   },
   {
     "n": 8,
@@ -1773,7 +2034,16 @@ window.CARDS = [
     "f": "Galwan, tháng 6/2020",
     "e": "Limited conflict",
     "b": "Đụng độ biên giới Trung Quốc – Ấn Độ gây thương vong. Cạnh tranh dưới ngưỡng chiến tranh vẫn có thể gây tổn thất nghiêm trọng.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "U.ga2017",
+      "C.8",
+      "Q.5.3",
+      "Q.8.6",
+      "Q.8.7",
+      "busUS",
+      "busCN"
+    ]
   },
   {
     "n": 9,
@@ -1781,7 +2051,20 @@ window.CARDS = [
     "f": "Quan hệ EU – Trung Quốc",
     "e": "De-risking",
     "b": "Năm 2023, EU chủ trương giảm các phụ thuộc thiết yếu và đa dạng hóa nguồn cung trong khi duy trì quan hệ kinh tế với Trung Quốc.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "C.13",
+      "F.cn-ru",
+      "C.16",
+      "gal",
+      "bric",
+      "sco",
+      "rusLink",
+      "rucn",
+      "D.alliance.2",
+      "cl14",
+      "clcn"
+    ]
   },
   {
     "n": 10,
@@ -1789,7 +2072,18 @@ window.CARDS = [
     "f": "Phán quyết Biển Đông 2016",
     "e": "UNCLOS Annex VII",
     "b": "Vụ Philippines kiện Trung Quốc đề cập đến quyền trên biển và quy chế thực thể. Hội đồng không xác định chủ quyền lãnh thổ hoặc phân định biên giới biển.",
-    "part": 5
+    "part": 5,
+    "sources": [
+      "C.17",
+      "C.18",
+      "C.19",
+      "C.20",
+      "vnc",
+      "indoAIIB",
+      "indoUrban",
+      "cl14",
+      "clcn"
+    ]
   },
   {
     "n": 1,
@@ -2070,7 +2364,18 @@ window.CARDS = [
     "f": "Từ sức mạnh đến quyền lực",
     "e": "Power conversion",
     "b": "Xác định nguồn lực, công cụ, bên chịu tác động và kết quả. Thử giải thích xem đối tác sẽ làm gì nếu không có tác động đó.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "Q.1.4",
+      "Q.1.5",
+      "woods",
+      "soft",
+      "U.gdp",
+      "U.fed",
+      "U.dollar",
+      "U.dataUs",
+      "U.energy"
+    ]
   },
   {
     "n": 2,
@@ -2078,7 +2383,22 @@ window.CARDS = [
     "f": "Siêu cường và vai trò khu vực",
     "e": "Global reach",
     "b": "Mỹ kết hợp tài chính, công nghệ và an ninh trên nhiều khu vực. Womack giúp giải thích vì sao bên nhỏ hơn vẫn có thể thương lượng để giữ tự chủ.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "euTrade",
+      "D.alliance.0",
+      "gdpr",
+      "gdprScope",
+      "dualNato",
+      "regional",
+      "U.un",
+      "council23",
+      "U.nato",
+      "U.fed",
+      "U.ow",
+      "U.fo",
+      "U.jp"
+    ]
   },
   {
     "n": 3,
@@ -2086,7 +2406,19 @@ window.CARDS = [
     "f": "Tái cân bằng sang châu Á",
     "e": "Rebalance",
     "b": "Gắn liên minh và ngoại giao khu vực với kinh tế. Mỹ ký TPP năm 2016, rồi quyết định rút năm 2017.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "Q.3.9",
+      "Q.3.10",
+      "cptpp",
+      "cptppVN",
+      "U.stv",
+      "U.asia",
+      "U.tp",
+      "U.stv",
+      "U.bnd",
+      "U.un"
+    ]
   },
   {
     "n": 4,
@@ -2094,7 +2426,17 @@ window.CARDS = [
     "f": "Nước Mỹ năm 2025",
     "e": "Scale and share",
     "b": "GDP danh nghĩa 30,77 nghìn tỷ USD theo World Bank. Chi quân sự 954 tỷ USD theo SIPRI, khoảng 33% tổng chi quân sự toàn cầu.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "Q.4.8",
+      "sipDetail",
+      "F.ru-eu",
+      "U.gdp",
+      "U.sipri",
+      "U.ga2017",
+      "U.jp",
+      "U.nato1999"
+    ]
   },
   {
     "n": 5,
@@ -2102,7 +2444,20 @@ window.CARDS = [
     "f": "Đồng USD và SWIFT",
     "e": "Reserves and messaging",
     "b": "Dự trữ ngoại hối đo lượng tài sản nắm giữ. SWIFT truyền thông điệp. Các tổ chức tài chính và hệ thống thanh toán thực hiện chuyển tiền, quyết toán.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "Q.5.5",
+      "chips",
+      "gvc",
+      "U.nes",
+      "U.wtoCN",
+      "U.tar",
+      "U.bis",
+      "U.trade",
+      "U.nexus",
+      "U.fed",
+      "U.swi"
+    ]
   },
   {
     "n": 6,
@@ -2110,7 +2465,18 @@ window.CARDS = [
     "f": "Sunnylands và Woodside",
     "e": "Two tracks in November 2023",
     "b": "Tháng 11/2023, Sunnylands đề cập chuyển đổi năng lượng và giảm phát thải khí mê-tan. Tại Woodside, hai bên nhất trí nối lại liên lạc quân sự cấp cao.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "Q.6.4",
+      "phase1",
+      "bud",
+      "bud2",
+      "cl14",
+      "quadAu",
+      "U.bis",
+      "U.climate",
+      "U.fee"
+    ]
   },
   {
     "n": 7,
@@ -2118,7 +2484,18 @@ window.CARDS = [
     "f": "Vòng phản ứng thuế quan",
     "e": "Action and reaction",
     "b": "Mỹ chọn thời điểm áp thuế, Trung Quốc chọn hàng đáp trả, trong đó có đậu tương. Chi phí quay trở lại tác động đến nông dân Mỹ.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "Q.7.11",
+      "usagr",
+      "soy",
+      "mfp",
+      "soybeanStudy",
+      "U.tar",
+      "U.agri",
+      "U.nes",
+      "U.trade"
+    ]
   },
   {
     "n": 8,
@@ -2126,7 +2503,22 @@ window.CARDS = [
     "f": "Mâu thuẫn và hành vi",
     "e": "Underlying interests",
     "b": "Ưu thế công nghệ là đối tượng tranh chấp. Quy định kiểm soát xuất khẩu năm 2022 là một biểu hiện chính sách cụ thể.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "Q.8.6",
+      "Q.8.7",
+      "busUS",
+      "busCN",
+      "airbus",
+      "boeing",
+      "aircraft",
+      "Q.9.6",
+      "U.ga2017",
+      "U.tar",
+      "U.bis",
+      "U.climate",
+      "U.gar"
+    ]
   },
   {
     "n": 9,
@@ -2134,7 +2526,22 @@ window.CARDS = [
     "f": "Mỹ – Ấn Độ",
     "e": "Strategic partnership",
     "b": "Trừng phạt năm 1998, thỏa thuận dân sự năm 2008, nâng cấp quan hệ năm 2020. Hợp tác sâu vẫn đi cùng tự chủ chiến lược của Ấn Độ.",
-    "part": 4
+    "part": 4,
+    "sources": [
+      "p98",
+      "D.alliance.1",
+      "D.alliance.3",
+      "cl14",
+      "clcn",
+      "cl16",
+      "aus3",
+      "quadAu",
+      "U.wtoCN",
+      "U.trade",
+      "U.london",
+      "U.climate",
+      "U.india"
+    ]
   },
   {
     "n": 10,
@@ -2142,7 +2549,24 @@ window.CARDS = [
     "f": "Giới hạn của quyền phủ quyết",
     "e": "Veto power",
     "b": "Mỹ có thể chặn một dự thảo thực chất ở Hội đồng Bảo an. Muốn thông qua dự thảo của mình vẫn cần ít nhất chín phiếu thuận và không có phủ quyết.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "Q.10.6",
+      "g20lon",
+      "bud",
+      "cl14",
+      "imfQuota",
+      "tri3",
+      "tri22",
+      "ga18",
+      "U.ukr",
+      "U.gar",
+      "U.un",
+      "U.london",
+      "U.wto",
+      "U.aiib",
+      "U.ger"
+    ]
   },
   {
     "n": 1,
@@ -2158,7 +2582,11 @@ window.CARDS = [
     "f": "Phạm vi và lĩnh vực",
     "e": "Vấn đề 2 · Điểm dễ nhầm",
     "b": "Ảnh hưởng tập trung trong một khu vực có thể đi cùng khả năng đặt tiêu chuẩn toàn cầu trong một ngành.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "Q.2.1",
+      "gdprScope"
+    ]
   },
   {
     "n": 3,
@@ -2174,7 +2602,11 @@ window.CARDS = [
     "f": "Năm chuyển tiếp",
     "e": "Vấn đề 4 · Điểm dễ nhầm",
     "b": "Khủng hoảng tài chính và chiến tranh Nga – Gruzia là hai biến động của năm 2008. Bảng đếm theo năm riêng biệt có thể bắt đầu giai đoạn sau từ 2009.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "fin08",
+      "Q.4.1"
+    ]
   },
   {
     "n": 5,
@@ -2182,7 +2614,10 @@ window.CARDS = [
     "f": "Độ nhạy và mức dễ tổn thương",
     "e": "Vấn đề 5 · Điểm dễ nhầm",
     "b": "Độ nhạy xét tác động khi chính sách chưa đổi. Mức dễ tổn thương xét chi phí còn lại khi đã áp dụng giải pháp thay thế.",
-    "part": 2
+    "part": 2,
+    "sources": [
+      "Q.5.1"
+    ]
   },
   {
     "n": 6,
@@ -2198,7 +2633,11 @@ window.CARDS = [
     "f": "Tình thế và chiến lược",
     "e": "Vấn đề 7 · Điểm dễ nhầm",
     "b": "Xác định điều gì buộc bên đó phản ứng rồi xem họ còn những lựa chọn nào. Muốn kết luận kiềm chế cần thêm bằng chứng về ý định.",
-    "part": 1
+    "part": 1,
+    "sources": [
+      "Q.7.5",
+      "Q.7.11"
+    ]
   },
   {
     "n": 8,
@@ -2206,7 +2645,10 @@ window.CARDS = [
     "f": "Trật tự và loại trừ",
     "e": "Vấn đề 8 · Điểm dễ nhầm",
     "b": "Hợp tác trong nhóm có thể đi cùng cạnh tranh với bên ngoài. Quy mô nhóm tự nó chưa chứng minh chủ đích loại trừ.",
-    "part": 3
+    "part": 3,
+    "sources": [
+      "Q.8.1"
+    ]
   },
   {
     "n": 9,
@@ -2214,7 +2656,10 @@ window.CARDS = [
     "f": "Hài hòa hay hợp tác",
     "e": "Vấn đề 9 · Điểm dễ nhầm",
     "b": "Hợp tác đòi hỏi điều chỉnh chính sách để xử lý bất đồng thực tế hoặc dự kiến. Cùng được lợi chưa đủ để chứng minh hợp tác.",
-    "part": 1
+    "part": 1,
+    "sources": [
+      "Q.9.3"
+    ]
   },
   {
     "n": 10,
@@ -2222,7 +2667,11 @@ window.CARDS = [
     "f": "Tiếng nói của nước nhỏ",
     "e": "Vấn đề 10 · Điểm dễ nhầm",
     "b": "Phân biệt khả năng góp phần định hình một điều khoản với khả năng quyết định toàn bộ kết quả và bảo đảm việc thực thi.",
-    "part": 5
+    "part": 5,
+    "sources": [
+      "Q.10.1",
+      "Q.10.2"
+    ]
   },
   {
     "n": 1,

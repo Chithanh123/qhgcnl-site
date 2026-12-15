@@ -276,7 +276,13 @@ window.QDATA[1] = {
       "p": "Có thể gom thành ba nhóm: <b>năng lực</b> (có gì), <b>hành vi và phạm vi lợi ích</b> (làm gì), <b>sự thừa nhận</b> (được nhìn nhận thế nào). Mỗi nhóm bù cho điều kiện còn thiếu của nhóm kia — nước lớn là nơi ba nhóm điều kiện gặp nhau."
     },
     {
-      "widget": "scholars"
+      "widget": "scholars",
+      "sources": [
+        "Q.1.1",
+        "Q.1.3",
+        "Q.3.1",
+        "soft"
+      ]
     },
     {
       "h": "III. Định nghĩa khái quát"
@@ -291,7 +297,12 @@ window.QDATA[1] = {
       "h": "IV. Ba điều kiện làm nên một nước lớn"
     },
     {
-      "widget": "conditions"
+      "widget": "conditions",
+      "sources": [
+        "Q.1.1",
+        "Q.1.3",
+        "woods"
+      ]
     },
     {
       "china": "Quy mô sản xuất cho thấy Trung Quốc có nguồn lực. Việc Bắc Kinh đề xuất Ngân hàng Đầu tư Cơ sở hạ tầng châu Á (AIIB) và thu hút nhiều nước cùng sáng lập cho thấy khả năng biến nguồn lực thành ảnh hưởng thể chế. Ghế thường trực ở Hội đồng Bảo an là một dấu hiệu về vị thế."
@@ -365,7 +376,8 @@ window.QDATA[1] = {
           [
             6,
             7,
-            8
+            8,
+            9
           ]
         ],
         [
@@ -482,11 +494,11 @@ window.QDATA[1] = {
     "evidence": "Cách tiếp cận này sử dụng ba tiêu chí và dùng đúng cụm “tư duy bá quyền”. Khi so sánh học giả, cần nói rõ đây là cách tổng hợp được xét. Không thể suy từ vị trí cao trong phân bố năng lực của Waltz rằng mọi nước lớn đều muốn thống trị toàn cầu.",
     "reading": [
       [
-        "Hedley Bull · The Anarchical Society, chương về nước lớn và trật tự quốc tế",
-        "https://link.springer.com/book/10.1007/978-1-349-24028-9"
+        "Hedley Bull · The Anarchical Society, phần về các nước lớn và trật tự quốc tế (giới thiệu sách)",
+        "https://cup.columbia.edu/book/the-anarchical-society/9780231161299/"
       ],
       [
-        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation",
+        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation (thư mục và mục lục)",
         "https://www.pearson.com/en-us/subject-catalog/p/understanding-global-conflict-and-cooperation-an-introduction-to-theory-and-history/P200000003002/9780135571439"
       ],
       [
@@ -494,8 +506,8 @@ window.QDATA[1] = {
         "https://www.cambridge.org/core/books/abs/war-and-change-in-world-politics/stability-and-change/D2DE7E5C971B9806493A666D2E25A350"
       ],
       [
-        "Liên Hợp Quốc · Dân số thế giới năm 2024",
-        "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_wpp_2024_advance_unedited_0.pdf#page=52"
+        "Liên Hợp Quốc · World Population Prospects 2024, hình 4.4 về dân số và thứ hạng, trang PDF 50",
+        "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf#page=50"
       ],
       [
         "EIA · Sản lượng dầu thô năm 2025",
@@ -512,6 +524,10 @@ window.QDATA[1] = {
       [
         "Ngân hàng Thế giới · 44 nước tại Hội nghị Bretton Woods",
         "https://www.worldbank.org/en/archive/history"
+      ],
+      [
+        "Fed · Vai trò quốc tế của đồng USD, 2025",
+        "https://www.federalreserve.gov/econres/notes/feds-notes/the-international-role-of-the-u-s-dollar-2025-edition-20250718.html"
       ]
     ]
   }

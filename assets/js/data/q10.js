@@ -261,7 +261,8 @@ window.QDATA[10] = {
       "h": "III. Mức độ đối đầu ảnh hưởng thế nào đến ổn định?"
     },
     {
-      "widget": "balance"
+      "widget": "balance",
+      "annotation": "Thanh trượt minh họa một giả định để thảo luận. Độ dài các thanh do mô hình quy ước, không phản ánh số liệu thống kê hay xác suất dự báo."
     },
     {
       "h": "IV. Tập hợp lực lượng và trật tự thế giới"
@@ -301,7 +302,9 @@ window.QDATA[10] = {
           [
             17,
             18,
-            19
+            19,
+            30,
+            31
           ]
         ],
         [
@@ -315,7 +318,8 @@ window.QDATA[10] = {
           "G20 tại London",
           10,
           [
-            20
+            20,
+            9
           ]
         ],
         [
@@ -360,7 +364,11 @@ window.QDATA[10] = {
           17,
           [
             13,
-            14
+            14,
+            17,
+            18,
+            32,
+            33
           ]
         ],
         [
@@ -375,7 +383,8 @@ window.QDATA[10] = {
           "Việt Nam và BRICS",
           20,
           [
-            29
+            29,
+            34
           ]
         ]
       ]
@@ -506,36 +515,36 @@ window.QDATA[10] = {
     "evidence": "Các nước nhỏ có thể tập hợp quanh một yêu cầu cụ thể. Tại Paris năm 2015, Liên minh các quốc đảo nhỏ (AOSIS) vận động cho mục tiêu 1,5°C. Điều 2 của Thỏa thuận Paris ghi nhận nỗ lực giới hạn mức tăng nhiệt độ ở 1,5°C so với thời kỳ tiền công nghiệp. Đây là bằng chứng đề xuất có mặt trong kết quả chung. Nhiều bên cùng góp phần vào kết quả ấy.",
     "reading": [
       [
-        "AOSIS · Phát biểu tại Paris, 2015",
-        "https://www4.unfccc.int/sites/SubmissionsStaging/Documents/53_152_130937948115158180-AOSIS%20closing%20statement%20SBSTA%2043.pdf#page=1"
+        "Liên Hợp Quốc · Vai trò của AOSIS trong vận động cho mục tiêu 1,5°C, trang PDF 28",
+        "https://digitallibrary.un.org/record/4036199/files/1396588-EN.pdf#page=28"
       ],
       [
-        "Thỏa thuận Paris · Điều 2, khoản 1(a)",
-        "https://unfccc.int/files/essential_background/convention/application/pdf/english_paris_agreement.pdf?t=202504281005#page=5"
+        "UNFCCC · Quyết định 1/CP.21, phụ lục Thỏa thuận Paris, Điều 2 và Điều 21",
+        "https://digitallibrary.un.org/record/831052/files/FCCC_CP_2015_10_Add-1-EN.pdf?ln=en#page=22"
       ],
       [
         "Julia Morse và Robert Keohane · Contested Multilateralism",
         "https://link.springer.com/article/10.1007/s11558-014-9188-2"
       ],
       [
-        "Đàm phán sáu bên · Tuyên bố chung ngày 19/9/2005",
-        "https://2001-2009.state.gov/r/pa/prs/ps/2005/53490.htm"
+        "Bộ Ngoại giao Nhật Bản · Toàn văn Tuyên bố chung sáu bên ngày 19/9/2005",
+        "https://www.mofa.go.jp/region/asia-paci/n_korea/6party/joint0509.html"
       ],
       [
         "Hội đồng Bảo an · Nghị quyết 1718 năm 2006",
         "https://documents.un.org/doc/undoc/gen/n06/572/07/pdf/n0657207.pdf#page=2"
       ],
       [
-        "Liên Hợp Quốc · Biểu quyết về Gaza ngày 8/12/2023",
-        "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-resolution-demanding-immediate-humanitarian-ceasefire-in-gaza-on-account-of-veto-by-united-states-un-press-release"
+        "Hội đồng Bảo an · Biên bản biểu quyết về Gaza, 8/12/2023",
+        "https://digitallibrary.un.org/nanna/record/4029885/files/S_PV.9499-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=4"
       ],
       [
         "Liên Hợp Quốc · Tiến trình Oslo và Ottawa năm 1997",
         "https://legal.un.org/avl/pdf/ha/cpusptam/cpusptam_ph_e.pdf#page=2"
       ],
       [
-        "Liên Hợp Quốc · Vai trò của Hội đồng Bảo an trong gìn giữ hòa bình",
-        "https://peacekeeping.un.org/en/role-of-the-security-council"
+        "Liên Hợp Quốc · Điều 24 Hiến chương, trách nhiệm chính của Hội đồng Bảo an",
+        "https://legal.un.org/repertory/art24.shtml"
       ],
       [
         "Chính phủ Anh · Hội nghị G20 tại Luân Đôn năm 2009",
@@ -550,16 +559,16 @@ window.QDATA[10] = {
         "https://ustr.gov/sites/default/files/files/Press/Releases/2026/2026%20Trade%20Policy%20Agenda%202025%20Annual%20Report.pdf#page=118"
       ],
       [
-        "Ngân hàng Thế giới · Đồng tài trợ cùng AIIB",
-        "https://documents.worldbank.org/curated/en/902781575573489712/pdf/China-Country-Partnership-Framework-for-the-Period-FY2020-2025.pdf#page=74"
+        "Ngân hàng Thế giới · Thẩm định dự án nâng cấp khu dân cư tại Indonesia, 2016",
+        "https://documents.worldbank.org/curated/en/226091468417040569/pdf/PAD1477-PAD-P154782-OUO-9-R2016-0115-1-Box396265B.pdf#page=1"
       ],
       [
-        "BRICS · Tuyên bố Kazan năm 2024 về hợp tác thanh toán",
-        "https://brics.br/pt-br/documentos/acervo-de-presidencias-anteriores/leaders-declarations/2024-xvi-brics-summit-kazan-declaration.pdf/%40%40download/file#page=17"
+        "BRICS · Tuyên bố Kazan 2024, hợp tác thanh toán tự nguyện, tr. 17",
+        "https://dirco.gov.za/wp-content/uploads/2024/10/XVI-BRICS-Summit-Kazan-Declaration-23-October-2024.pdf#page=17"
       ],
       [
-        "ASEAN · Thỏa thuận về chuỗi cung ứng trong IPEF",
-        "https://asean.org/wp-content/uploads/2025/10/AIR2025_rev17-Okt.pdf#page=216"
+        "Bộ Ngoại giao và Thương mại New Zealand · IPEF và trụ cột chuỗi cung ứng",
+        "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/indo-pacific-economic-framework-for-prosperity/ipef-overview"
       ],
       [
         "Liên Hợp Quốc · Giác thư Budapest ngày 5/12/1994, các điểm 1–6",
@@ -574,12 +583,12 @@ window.QDATA[10] = {
         "https://digitallibrary.un.org/record/3963720/files/S_PV.8979-EN.pdf#page=6"
       ],
       [
-        "Liên Hợp Quốc · Phiếu của từng nước tại Đại hội đồng ngày 2/3/2022",
-        "https://digitallibrary.un.org/record/3959039?ln=en"
+        "Đại hội đồng Liên Hợp Quốc · Danh sách phiếu đối với Nghị quyết ES-11/1, trang PDF 8",
+        "https://digitallibrary.un.org/nanna/record/4031503/files/A_ES-11_500-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=8"
       ],
       [
-        "Đại hội đồng · Nghị quyết ES-11/1 ngày 2/3/2022",
-        "https://www.un.org/pga/76/2022/03/02/press-briefing-by-spokesperson-2-march-2022/"
+        "Trung tâm Thông tin Liên Hợp Quốc · Kết quả bỏ phiếu tại Đại hội đồng về Ukraine ngày 2/3/2022",
+        "https://unric.org/en/general-assembly-deplores-russias-attack-on-ukraine/"
       ],
       [
         "G20 · Tuyên bố của lãnh đạo tại London, 2/4/2009",
@@ -594,8 +603,8 @@ window.QDATA[10] = {
         "https://www.mfa.gov.cn/mfa_eng/zy/gb/202405/t20240531_11367321.html"
       ],
       [
-        "UNFCCC · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris ngày 3/9/2016",
-        "https://unfccc.int/news/china-and-us-bring-early-paris-entry-into-force-big-step-closer"
+        "Nhà Trắng · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris, 3/9/2016",
+        "https://obamawhitehouse.archives.gov/the-press-office/2016/09/03/fact-sheet-us-china-cooperation-climate-change-0/"
       ],
       [
         "Liên Hợp Quốc · Thông báo về việc Mỹ rút khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026",
@@ -618,8 +627,28 @@ window.QDATA[10] = {
         "https://www.aiib.org/en/projects/details/2016/approved/Indonesia-National-Slum-Upgrading.html"
       ],
       [
-        "BRICS · Việt Nam trở thành nước đối tác, 13/6/2025",
-        "https://brics.br/en/news/vietnam-joins-brics-as-a-partner-country"
+        "Báo Điện tử Chính phủ · Việt Nam trở thành nước đối tác của BRICS, tháng 6/2025",
+        "https://en.baochinhphu.vn/viet-nam-officially-becomes-brics-partner-country-111250616163246486.htm"
+      ],
+      [
+        "Liên Hợp Quốc · Điều 27 Hiến chương, quy tắc biểu quyết tại Hội đồng Bảo an",
+        "https://legal.un.org/repertory/art27.shtml"
+      ],
+      [
+        "Liên Hợp Quốc · Điều 18 Hiến chương, biểu quyết tại Đại hội đồng",
+        "https://legal.un.org/repertory/art18.shtml"
+      ],
+      [
+        "G7 · Tuyên bố La Hay, 24/3/2014",
+        "https://obamawhitehouse.archives.gov/the-press-office/2014/03/24/hague-declaration/"
+      ],
+      [
+        "Chính phủ Trung Quốc · Sáng kiến Vành đai và Con đường",
+        "https://english.www.gov.cn/news/top_news/2018/08/28/content_281476279035556.htm"
+      ],
+      [
+        "ASEAN · Tầm nhìn ASEAN về Ấn Độ Dương – Thái Bình Dương, phần cơ chế do ASEAN dẫn dắt",
+        "https://asean.org/wp-content/uploads/2019/06/ASEAN-Outlook-on-the-Indo-Pacific_FINAL_22062019.pdf#page=2"
       ]
     ]
   }

@@ -146,6 +146,54 @@ assert([6,10].every(n=>READINGS[n].join(" ").includes("Giác thư Budapest")));
 assert([9,10].every(n=>READINGS[n].join(" ").includes("đồng quản trị")));
 assert(QDATA[9].tldr.includes("thuộc mức liên kết") && pairById("cn-ru").sum[2].includes("thuộc mức liên kết"));
 assert(CHINA.cases.some(c=>c.answer.includes("thuộc mức liên kết")));
+const {references}=QH;
+const verifyRows=(rows,label)=>{
+  assert(rows.length,label);
+  for(const [title,url] of rows){
+    const u=new URL(url);
+    assert(title.trim() && u.protocol==="https:" && !u.username && !u.password,label);
+    assert(!/\/(error[.]htm|undefined|null)(?:[?#]|$)/i.test(u.pathname),label);
+  }
+};
+const cites=(keys,re)=>assert(references(keys).some(([,url])=>re.test(url)),keys.join(" "));
+// Keep evidence attached to the correct event even if the reference order changes.
+const historyKeys=(id,when)=>pairById(id).timeline.flat().find(r=>r[0]===when)[2];
+cites(historyKeys("us-ru","24/5/2002"),/strategic-offensive-reductions-treaty/);
+cites(historyKeys("us-ru","5/12/1994"),/treaties[.]un[.]org/);
+cites(historyKeys("us-cn","12/11/2014"),/joint-announcement-climate-change/);
+cites(historyKeys("us-cn","3/9/2016"),/2016\/09\/03/);
+cites(historyKeys("ru-jp","2025"),/jogmec[.]go[.]jp/);
+assert.equal(PAIR_FACTS["ru-jp"].year,"2025");
+assert.equal(PAIR_FACTS["ru-jp"].value,"8,9%");
+cites(TRIANGLE.find(t=>t[1]==="20/7/2015")[4],/7488/);
+cites(TRIANGLE.find(t=>t[1]==="2/3/2022")[4],/ES-11/i);
+for (const country of [CHINA,USA])verifyRows(country.sources,country.title);
+verifyRows(Object.values(ATLAS_REFS),"atlas");
+verifyRows(Object.values(DOCUMENTS).flat(),"documents");
+for(const p of Object.values(PAIR_FACTS)){
+  verifyRows([p.ref,...(p.rowRefs||[]),...[p.extra,p.goods].filter(Boolean).map(k=>k.ref)],p.name);
+}
+for(const {n} of QLIST){
+ const q=QDATA[n];
+ verifyRows(q.review.reading,q.title);
+ const cases=q.blocks.flatMap(b=>b.cases||[]);
+ for (const [label,par,idx] of cases){
+   const links=idx.map(id=>q.review.reading[id-1]);
+   verifyRows(links,label);
+   assert.equal(new Set(links.map(r=>r[1])).size,links.length,"Duplicate source in "+n+"."+par);
+ }
+}
+for(const {url,licenseUrl} of Object.values(CREDITS)){
+ for (const link of [url,licenseUrl].filter(Boolean))assert.equal(new URL(link).protocol,"https:");
+}
+for(const match of (read("assets/js/app.js")+read("assets/js/widgets.js")).matchAll(/QH\.(?:doc|references)\(\[("[^"\]]+"(?:,\s*"[^"\]]+")*)\]/g)){
+ verifyCitations(JSON.parse("["+match[1]+"]"));
+}
+const wb=new URL(USA.refs.gdp[1]);
+assert.equal(wb.searchParams.get("date"),CHINA.gdp[0][0]+":"+CHINA.gdp.at(-1)[0]);
+assert(+wb.searchParams.get("per_page")>=CHINA.gdp.length*3);
+assert.equal((QH.cite([USA.refs.gdp,USA.refs.gdp]).match(/<a /g)||[]).length,1);
+console.log("Checked source bindings for trade, GDP, treaties, votes and reading selections.");
 QDATA[9].coopScale.forEach(r=>verifyCitations(r[4]));
 QDATA[8].ladder.forEach(r=>verifyCitations(r.refs));
 for(const p of PAIRS){

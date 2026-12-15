@@ -282,9 +282,9 @@ window.QDATA[6] = {
         "Tuyên bố chung",
         "Ngày 19/9/2005, sáu bên đạt Tuyên bố chung tại Bắc Kinh. Bất đồng về các biện pháp tài chính của Mỹ đối với Banco Delta Asia gây khó khăn cho việc thực hiện. Vòng thứ năm vẫn khai mạc ngày 9/11/2005. Trong tuyên bố, Triều Tiên cam kết từ bỏ vũ khí hạt nhân và các chương trình hạt nhân hiện có. Các bên cũng đề cập hợp tác năng lượng, bình thường hóa quan hệ và bảo đảm an ninh.",
         [
+          "Q.10.4",
           "bda",
-          "fifth",
-          "Q.10.4"
+          "fifth"
         ]
       ],
       [
@@ -383,7 +383,8 @@ window.QDATA[6] = {
       "p": "Chọn một tình huống có sẵn rồi thử thay đổi từng nhân tố. Trọng số và hai giới hạn là giả định của tình huống. Vị trí kim minh họa một cách lập luận, không dự báo xác suất chiến tranh."
     },
     {
-      "widget": "simulator"
+      "widget": "simulator",
+      "annotation": "Kết quả mô phỏng phụ thuộc các giả định được chọn. Có thể đối chiếu với các sự kiện ở phần dưới."
     },
     {
       "table": {
@@ -409,7 +410,13 @@ window.QDATA[6] = {
       "h": "III. Hai ngưỡng giới hạn"
     },
     {
-      "widget": "thresholds"
+      "widget": "thresholds",
+      "sources": [
+        "D.alliance.0",
+        "D.alliance.1",
+        "D.alliance.2",
+        "rusLink"
+      ]
     },
     {
       "h": "IV. Ví dụ minh họa"
@@ -434,14 +441,18 @@ window.QDATA[6] = {
           [
             3,
             6,
-            11
+            11,
+            14
           ]
         ],
         [
-          "Thương mại và Bộ Tứ",
+          "Bộ tứ và thỏa thuận thương mại",
           14,
           [
-            4
+            4,
+            15,
+            16,
+            17
           ]
         ],
         [
@@ -451,7 +462,8 @@ window.QDATA[6] = {
             5,
             7,
             12,
-            13
+            13,
+            18
           ]
         ]
       ]
@@ -566,16 +578,16 @@ window.QDATA[6] = {
     "evidence": "Xếp thể chế vào bối cảnh quốc tế, phụ thuộc kinh tế vào lợi ích và vai trò cá nhân lãnh đạo vào chính trị trong nước. Theo Keohane, quy tắc và trao đổi thông tin giúp các bên theo dõi cam kết, giảm chi phí thỏa thuận và điều chỉnh chính sách ngay khi lợi ích còn khác nhau.",
     "reading": [
       [
-        "Robert Keohane · After Hegemony, chương 4 và 6",
-        "https://www.jstor.org/stable/j.ctt7sq9s"
+        "Robert Keohane · After Hegemony, chương 4, hình 4.1 về hài hòa, hợp tác và bất đồng",
+        "https://professor.pucgoias.edu.br/sitedocente/admin/arquivosUpload/17973/material/KEOHANE%20After%20Hegemony%20-%20Cooperation%20and%20Regimes.pdf#page=66"
       ],
       [
-        "Robert Keohane và Joseph Nye · Power and Interdependence",
-        "https://books.google.com/books/about/Power_and_interdependence.html?hl=en&id=WQa5AAAAIAAJ"
+        "Robert Keohane và Joseph Nye · Power and Interdependence, độ nhạy và tính dễ bị tổn thương, tr. 10–13",
+        "https://kaf1.ru/wp-content/uploads/2022/02/09_Keohane-Nye_Power-Interdependence_3-18.pdf#page=11"
       ],
       [
-        "Dale Copeland · Kỳ vọng về thương mại và nguy cơ xung đột",
-        "https://doi.org/10.1162/isec.20.4.5"
+        "Belfer Center · Giới thiệu và thảo luận lý thuyết kỳ vọng thương mại của Dale Copeland",
+        "https://www.belfercenter.org/publication/trade-expectations-and-great-power-conflict-review-essay"
       ],
       [
         "USTR · Thỏa thuận thương mại giai đoạn một năm 2020",
@@ -590,8 +602,8 @@ window.QDATA[6] = {
         "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
       ],
       [
-        "Bộ Ngoại giao Mỹ · Tuyên bố Sunnylands năm 2023",
-        "https://2021-2025.state.gov/sunnylands-statement-on-enhancing-cooperation-to-address-the-climate-crisis/"
+        "Tuyên bố Sunnylands Mỹ – Trung Quốc về hợp tác khí hậu, năng lượng và phát thải mê-tan, tháng 11/2023",
+        "https://us.china-embassy.gov.cn/eng./zmgx/zxxx/202311/t20231115_11180471.htm"
       ],
       [
         "Liên Hợp Quốc · Giác thư Budapest ngày 5/12/1994, các điểm 1–6",
@@ -616,6 +628,26 @@ window.QDATA[6] = {
       [
         "Bộ Ngoại giao Trung Quốc · Tuyên bố chung về khí hậu và tiến trình Paris",
         "https://www.mfa.gov.cn/mfa_eng/zy/gb/202405/t20240531_11367321.html"
+      ],
+      [
+        "USTR · Quyết định thuế tháng 6/2018",
+        "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/june/ustr-issues-tariffs-chinese-products"
+      ],
+      [
+        "Tuyên bố chung của lãnh đạo Bộ tứ ngày 12/3/2021 · Mục tiêu và các lĩnh vực phối hợp",
+        "https://www.mofa.go.jp/mofaj/files/100159230.pdf#page=1"
+      ],
+      [
+        "Bộ Ngoại giao và Thương mại Australia · Thành phần và phạm vi hợp tác của Bộ tứ",
+        "https://www.dfat.gov.au/international-relations/regional-architecture/quad"
+      ],
+      [
+        "USTR · Đợt thuế có hiệu lực ngày 6/7/2018",
+        "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/july/ustr-releases-product-exclusion"
+      ],
+      [
+        "Nhà Trắng · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris, 3/9/2016",
+        "https://obamawhitehouse.archives.gov/the-press-office/2016/09/03/fact-sheet-us-china-cooperation-climate-change-0/"
       ]
     ]
   }

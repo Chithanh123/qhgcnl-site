@@ -179,7 +179,14 @@ window.QDATA[3] = {
       "h": "II. Bốn đặc trưng"
     },
     {
-      "widget": "features"
+      "widget": "features",
+      "sources": [
+        "Q.3.1",
+        "Q.3.2",
+        "U.tp",
+        "U.stv",
+        "cptpp"
+      ]
     },
     {
       "h": "III. Nước lớn chuyển hóa sức mạnh thành quyền lực bằng cách nào?"
@@ -255,7 +262,8 @@ window.QDATA[3] = {
           [
             11,
             12,
-            9
+            9,
+            10
           ]
         ],
         [
@@ -278,7 +286,9 @@ window.QDATA[3] = {
           12,
           [
             7,
-            8
+            8,
+            13,
+            14
           ]
         ]
       ]
@@ -374,15 +384,15 @@ window.QDATA[3] = {
     "evidence": "Phần dư là điều kiện để lựa chọn mục tiêu, công cụ và cách hành động. Khi phân tích một chính sách, theo gợi ý của Baldwin, hãy nêu bên chịu tác động, hành vi cần thay đổi, khả năng thay đổi, chi phí mỗi bên và phương tiện sử dụng. Tiềm lực chỉ cho biết một phần câu trả lời.",
     "reading": [
       [
-        "David Baldwin · Analyzing Power",
-        "https://academic.oup.com/princeton-scholarship-online/book/14011/chapter-abstract/167792083"
+        "David A. Baldwin · Power and International Relations, quan niệm quyền lực trong quan hệ giữa các chủ thể",
+        "https://cte.univ-setif2.dz/moodle/pluginfile.php/5423/mod_resource/content/3/Baldwin%20%282012%29%20Power%20and%20International%20Relations.pdf#page=3"
       ],
       [
         "Michael Barnett và Raymond Duvall · Power in International Politics",
         "https://www.cambridge.org/core/journals/international-organization/article/power-in-international-politics/F5F3C74D30A12A5C4CC9B4EFEA152967"
       ],
       [
-        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation",
+        "Joseph Nye và David Welch · Understanding Global Conflict and Cooperation (thư mục và mục lục)",
         "https://www.pearson.com/en-us/subject-catalog/p/understanding-global-conflict-and-cooperation-an-introduction-to-theory-and-history/P200000003002/9780135571439"
       ],
       [
@@ -418,8 +428,16 @@ window.QDATA[3] = {
         "https://www.mfat.govt.nz/en/about-us/who-we-are/treaties/comprehensive-and-progressive-agreement-for-tpp"
       ],
       [
-        "New Zealand · Sáu thành viên đầu tiên thực thi CPTPP",
+        "Bộ Ngoại giao và Thương mại New Zealand · CPTPP có hiệu lực với sáu nước đầu tiên và Việt Nam",
         "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp/common-questions"
+      ],
+      [
+        "AIIB · Báo cáo thường niên 2025, bảng 8",
+        "https://aiib.org/en/news-events/annual-report/2025/_common/pdf/2025-AIIB-Annual-Report.pdf#page=16"
+      ],
+      [
+        "Ngân hàng Thế giới · Thẩm định dự án nâng cấp khu dân cư tại Indonesia, 2016",
+        "https://documents.worldbank.org/curated/en/226091468417040569/pdf/PAD1477-PAD-P154782-OUO-9-R2016-0115-1-Box396265B.pdf#page=1"
       ]
     ]
   }

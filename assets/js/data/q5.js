@@ -270,7 +270,7 @@ window.QDATA[5] = {
             4,
             6,
             7,
-            9
+            10
           ]
         ],
         [
@@ -376,24 +376,24 @@ window.QDATA[5] = {
     "evidence": "Đừng dừng ở giá trị nhập khẩu. Một nước có thể chịu thiệt hại ngay lập tức nhưng nhanh chóng đổi nguồn cung. Nước khác có thể bị ảnh hưởng chậm hơn mà vẫn chịu chi phí chuyển đổi lớn trong nhiều năm. Quyền mặc cả tùy vào phương án thay thế của cả hai bên.",
     "reading": [
       [
-        "Robert Keohane và Joseph Nye · Power and Interdependence",
-        "https://books.google.com/books/about/Power_and_interdependence.html?hl=en&id=WQa5AAAAIAAJ"
+        "Robert Keohane và Joseph Nye · Power and Interdependence, độ nhạy và tính dễ bị tổn thương, tr. 10–13",
+        "https://kaf1.ru/wp-content/uploads/2022/02/09_Keohane-Nye_Power-Interdependence_3-18.pdf#page=11"
       ],
       [
         "Farrell và Newman · Sự phụ thuộc trong các mạng lưới",
         "https://mitpress.mit.edu/new-research-published-in-international-security-illuminates-how-economic-interdependence-is-weaponized-in-the-globalized-economy/"
       ],
       [
-        "Trung Quốc · Quan hệ giữa hai thị trường trong chiến lược tuần hoàn kép",
-        "https://english.scio.gov.cn/m/topnews/2020-11/13/content_76906525.htm"
+        "Chính phủ Trung Quốc · Tuần hoàn kép năm 2020",
+        "https://english.www.gov.cn/news/topnews/202009/02/content_WS5f4efa48c6d0f7257693b6e7.html"
       ],
       [
-        "Bộ Thương mại Mỹ · Hỗ trợ đầu tư sản xuất bán dẫn",
-        "https://www.commerce.gov/sites/default/files/2023-07/Commerce-at-a-Glance.pdf#page=3"
+        "NIST · CHIPS for America, cơ cấu nguồn lực, trang 6",
+        "https://www.nist.gov/system/files/documents/2024/05/17/05.08.24%20-%20External%20Deck%20-%20Investment%20Process%20Overview%20Webinar%20-%20CLEARED-508C.pdf#page=6"
       ],
       [
-        "Hà Lan · Kiểm soát xuất khẩu thiết bị sản xuất bán dẫn năm 2023",
-        "https://www.government.nl/binaries/government/documenten/reports/2024/11/22/dutch-export-policy-on-strategic-goods-in-2023/dutch-export-control-policy-on-strategic-goods-in-2023.pdf#page=29"
+        "Chính phủ Hà Lan · Báo cáo kiểm soát xuất khẩu năm 2023, thiết bị sản xuất bán dẫn, trang PDF 29",
+        "https://www.government.nl/site/binaries/site-content/collections/documents/2024/11/22/dutch-export-policy-on-strategic-goods-in-2023/dutch-export-control-policy-on-strategic-goods-in-2023.pdf#page=29"
       ],
       [
         "Bộ Thương mại Mỹ · Kiểm soát xuất khẩu bán dẫn năm 2022",
@@ -410,6 +410,10 @@ window.QDATA[5] = {
       [
         "NIST · CHIPS for America, cơ cấu nguồn lực, trang 6",
         "https://www.nist.gov/system/files/documents/2024/05/17/05.08.24%20-%20External%20Deck%20-%20Investment%20Process%20Overview%20Webinar%20-%20CLEARED-508C.pdf#page=6"
+      ],
+      [
+        "USTR · Quyết định thuế tháng 6/2018",
+        "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/june/ustr-issues-tariffs-chinese-products"
       ]
     ]
   }

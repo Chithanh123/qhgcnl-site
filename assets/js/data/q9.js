@@ -74,7 +74,8 @@ window.QDATA[9] = {
       [
         "D.alliance.0",
         "D.alliance.1",
-        "U.nato1999"
+        "U.nato1999",
+        "U.nato"
       ],
       "us-jp"
     ],
@@ -88,6 +89,7 @@ window.QDATA[9] = {
         "rucn",
         "rusLink",
         "D.alliance.3",
+        "quadAu",
         "aus3"
       ],
       "cn-ru"
@@ -111,10 +113,10 @@ window.QDATA[9] = {
       "New START có phạm vi riêng về kiểm soát vũ khí chiến lược và hết hiệu lực ngày 5/2/2026. Sau tham vấn ở Kuala Lumpur và cuộc gặp tại Busan, Mỹ công bố giảm 10 điểm phần trăm đối với phần thuế bổ sung liên quan đến fentanyl từ ngày 10/11/2025. Đây là điều chỉnh cụ thể, khác với việc chỉ duy trì tiếp xúc.",
       [
         "obama",
-        "Suun",
-        "Q.8.7",
+        "newStartEnd",
         "busCN",
-        "busUS"
+        "busUS",
+        "Q.8.7"
       ],
       "us-cn"
     ],
@@ -239,7 +241,12 @@ window.QDATA[9] = {
       "h": "I. Quan điểm của Đảng"
     },
     {
-      "widget": "party"
+      "widget": "party",
+      "sources": [
+        "D.congress.0",
+        "Q.9.1",
+        "Q.9.2"
+      ]
     },
     {
       "p": "Khi trình bày, hãy chỉ ra nét liên tục về hợp tác và thay đổi về cường độ cạnh tranh.",
@@ -252,7 +259,8 @@ window.QDATA[9] = {
       "p": "Mức độ hợp tác được đo bằng <b>mức cam kết</b>; mức độ xung đột được đo bằng <b>mức thù địch</b>. Ở giữa là vùng “vừa hợp tác vừa cạnh tranh”, nơi hầu hết các cặp quan hệ nước lớn vận hành sau Chiến tranh Lạnh."
     },
     {
-      "widget": "twothresholds"
+      "widget": "twothresholds",
+      "annotation": "Cách xếp mức là nhận định phân tích của website. Các văn kiện cho biết nghĩa vụ đã cam kết và những việc các bên đã nhất trí thực hiện."
     },
     {
       "h": "III. Ba đặc điểm"
@@ -345,7 +353,14 @@ window.QDATA[9] = {
       ]
     },
     {
-      "widget": "tiers"
+      "widget": "tiers",
+      "sources": [
+        "g20au",
+        "g20members",
+        "bric",
+        "Q.9.5",
+        "Q.9.6"
+      ]
     },
     {
       "p": "Đặc điểm đa tầng nấc: <b>phân tuyến ở an ninh, chồng lấn ở kinh tế</b>. Ấn Độ tham gia Bộ Tứ với Mỹ, Nhật Bản, Australia, đồng thời phối hợp với Trung Quốc và Nga tại BRICS."
@@ -369,7 +384,8 @@ window.QDATA[9] = {
           8,
           [
             7,
-            8
+            8,
+            27
           ]
         ],
         [
@@ -381,7 +397,7 @@ window.QDATA[9] = {
           ]
         ],
         [
-          "Tham vấn Trung Quốc – Nga",
+          "Phân biệt năm mức cam kết",
           10,
           [
             9,
@@ -392,7 +408,9 @@ window.QDATA[9] = {
             21,
             22,
             23,
-            24
+            24,
+            10,
+            28
           ]
         ],
         [
@@ -403,14 +421,19 @@ window.QDATA[9] = {
             6,
             10,
             25,
-            26
+            26,
+            18,
+            29
           ]
         ],
         [
           "Tranh chấp Mỹ – EU",
           14,
           [
-            11
+            11,
+            30,
+            31,
+            32
           ]
         ]
       ]
@@ -536,8 +559,8 @@ window.QDATA[9] = {
         "https://daihoidangtoanquoc.vn/bao-cao-chinh-tri-cua-ban-chap-hanh-trung-uong-dang-khoa-xii-tai-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiii-cua-dang-post1433.html"
       ],
       [
-        "Robert Keohane · After Hegemony, chương 4 và 6",
-        "https://www.jstor.org/stable/j.ctt7sq9s"
+        "Robert Keohane · After Hegemony, chương 4, hình 4.1 về hài hòa, hợp tác và bất đồng",
+        "https://professor.pucgoias.edu.br/sitedocente/admin/arquivosUpload/17973/material/KEOHANE%20After%20Hegemony%20-%20Cooperation%20and%20Regimes.pdf#page=66"
       ],
       [
         "Julia Morse và Robert Keohane · Contested Multilateralism",
@@ -548,8 +571,8 @@ window.QDATA[9] = {
         "https://www.gov.uk/government/news/uk-us-and-australia-launch-new-security-partnership"
       ],
       [
-        "ASEAN · Hợp tác qua các cơ chế do ASEAN dẫn dắt",
-        "https://asean.org/wp-content/uploads/2024/10/3-Final_ALD-on-the-AOIP-for-the-Future-Ready-ASEAN-and-ASEAN-Centered-Regional-Architecture.pdf#page=2"
+        "ASEAN · Tầm nhìn ASEAN về Ấn Độ Dương – Thái Bình Dương, phần cơ chế do ASEAN dẫn dắt",
+        "https://asean.org/wp-content/uploads/2019/06/ASEAN-Outlook-on-the-Indo-Pacific_FINAL_22062019.pdf#page=2"
       ],
       [
         "NATO · Hiệp ước Bắc Đại Tây Dương, Điều 5 (1949)",
@@ -564,8 +587,8 @@ window.QDATA[9] = {
         "https://www.fmprc.gov.cn/eng/zy/gb/202405/t20240531_11367098.html"
       ],
       [
-        "Bộ Ngoại giao Mỹ · Phân biệt Bộ Tứ với liên minh quân sự (2021)",
-        "https://2021-2025.state.gov/secretary-antony-j-blinken-with-zakka-jacob-of-cnn-news18/"
+        "Tuyên bố chung của lãnh đạo Bộ tứ ngày 12/3/2021 · Mục tiêu và các lĩnh vực phối hợp",
+        "https://www.mofa.go.jp/mofaj/files/100159230.pdf#page=1"
       ],
       [
         "USTR · Thỏa thuận Mỹ – EU về máy bay dân dụng tháng 6/2021",
@@ -580,15 +603,15 @@ window.QDATA[9] = {
         "https://www.mfa.gov.cn/mfa_eng/zy/gb/202405/t20240531_11367321.html"
       ],
       [
-        "UNFCCC · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris ngày 3/9/2016",
-        "https://unfccc.int/news/china-and-us-bring-early-paris-entry-into-force-big-step-closer"
+        "Nhà Trắng · Mỹ và Trung Quốc cùng nộp văn kiện tham gia Thỏa thuận Paris, 3/9/2016",
+        "https://obamawhitehouse.archives.gov/the-press-office/2016/09/03/fact-sheet-us-china-cooperation-climate-change-0/"
       ],
       [
-        "Stephen Walt · The Origins of Alliances, 1987",
+        "Stephen Walt · The Origins of Alliances (trích đoạn, bản quét)",
         "https://web.stanford.edu/class/ips198/docs/Walt.pdf#page=10"
       ],
       [
-        "Glenn Snyder · Thế lưỡng nan trong liên minh, 1984",
+        "Glenn Snyder · Thế lưỡng nan trong liên minh, 1984 (thông tin xuất bản và chú thích)",
         "https://www.cambridge.org/core/journals/world-politics/article/abs/security-dilemma-in-alliance-politics/681B1AF11D96E61995028026205CE783"
       ],
       [
@@ -608,8 +631,8 @@ window.QDATA[9] = {
         "https://obamawhitehouse.archives.gov/the-press-office/us-russia-relations-reset-fact-sheet"
       ],
       [
-        "Tổng Thư ký Liên Hợp Quốc · New START hết hiệu lực ngày 5/2/2026",
-        "https://www.un.org/sg/en/content/sg/statements/2026-02-05/statement-the-secretary-general-the-occasion-of-the-expiration-of-the-treaty-measures-for-the-further-reduction-and-limitation-of-strategic-offensive-arms-%28new-start%29"
+        "Báo cáo của Mỹ tại Liên Hợp Quốc · NPT/CONF.2026/40, đoạn 13, tr. 7 · New START hết hiệu lực ngày 5/2/2026",
+        "https://digitallibrary.un.org/record/4113657/files/NPT_CONF.2026_40-EN.pdf#page=7"
       ],
       [
         "Bộ Thương mại Trung Quốc · Tham vấn tại Kuala Lumpur và cuộc gặp Busan, 31/10/2025",
@@ -624,12 +647,36 @@ window.QDATA[9] = {
         "https://www.mfa.gov.cn/eng./xw/zyxw/202611/t20261119_12063139.html"
       ],
       [
-        "Tuyên bố New Delhi của G20 năm 2023 · Liên minh châu Phi",
-        "https://www.mea.gov.in/Images/CPV/G20-New-Delhi-Leaders-Declaration.pdf#page=31"
+        "G20 · Tuyên bố New Delhi năm 2023 về việc kết nạp Liên minh châu Phi",
+        "https://www.consilium.europa.eu/media/66739/g20-new-delhi-leaders-declaration.pdf#page=31"
       ],
       [
         "Bộ Ngoại giao Canada · Thành phần G20",
         "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng"
+      ],
+      [
+        "NATO · Các đợt mở rộng thành viên",
+        "https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10"
+      ],
+      [
+        "Nhà Trắng · Các cuộc gặp tháng 5 và tháng 9/2026",
+        "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/"
+      ],
+      [
+        "Bộ Ngoại giao Ấn Độ · Hội nghị cấp cao BRIC đầu tiên ở Yekaterinburg, 16/6/2009",
+        "https://www.mea.gov.in/Portal/ForeignRelation/BriefonBRICS2023.pdf#page=1"
+      ],
+      [
+        "USTR · Mức đối sách trong vụ Airbus, tháng 10/2019",
+        "https://ustr.gov/sites/default/files/files/Press/Releases/LCARevisionNotice.pdf#page=2"
+      ],
+      [
+        "WTO · Cho phép EU áp dụng biện pháp đối kháng trong vụ Boeing, 26/10/2020",
+        "https://www.wto.org/english/news_e/news20_e/dsb_26oct20_e.htm"
+      ],
+      [
+        "Ủy ban châu Âu · Trị giá thương mại chịu tác động và thời hạn đình chỉ, 15/6/2021",
+        "https://ec.europa.eu/commission/presscorner/api/files/attachment/869191/Factsheet%20-%20EU-US%20DISPUTES%20ON%20LARGE%20CIVIL%20AIRCRAFT.pdf#page=1"
       ]
     ]
   }

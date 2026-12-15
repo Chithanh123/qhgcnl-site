@@ -16,7 +16,7 @@ window.CREDITS = {
     "author": "Prime Minister’s Office, Government of India",
     "license": "GODL-India",
     "url": "https://commons.wikimedia.org/wiki/File:PM_in_a_family_photograph_during_the_BRICS_Leaders_Retreat_Meeting,_at_Johannesburg,_in_South_Africa_on_August_22,_2023.jpg",
-    "licenseUrl": "https://data.gov.in/Godl"
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:GODL-India"
   },
   "crimea-2014-soldiers.jpg": {
     "author": "Elizabeth Arrott / Voice of America",

@@ -223,15 +223,18 @@ popup.addEventListener("close",()=>clearInterval(timer));
 function sources(){
  modal(`<div class="sec-tag">THƯ MỤC</div><h2 id="pop-title">Nguồn tư liệu</h2>
  <p>Nội dung chỉ mang tính chất minh họa, người tạo website không chịu trách nhiệm về nội dung</p>
- <p>Lê Thị Ngọc Hân (chủ biên, 2022), <i>Quan hệ giữa các nước lớn sau Chiến tranh Lạnh</i>, NXB Thế giới.</p>
- <p>Bản đồ chấm dùng dữ liệu Natural Earth 1:110m qua World Atlas. Vị trí hiển thị ở mức khái quát và không xác định chủ quyền. Thang so sánh quan hệ là nhận định để thảo luận.</p>
+ <p>Chọn nút “Nguồn” bên cạnh lập luận để xem văn kiện, số liệu hoặc tài liệu nghiên cứu liên quan. Phần nhận định, cách xếp mức và các mô phỏng do website tổng hợp. Một số liên kết học thuật chỉ cung cấp tóm tắt hoặc mục lục.</p>
+ <details><summary>Sách tham khảo và dữ liệu bản đồ</summary>
+ <p>Bản đồ chấm khái quát vị trí địa lý, không xác định chủ quyền.</p>
+ ${sourceLinks(QH.references(["bookSource","naturalSource","atlasSource"]))}</details>
  <p><a href="https://www.consilium.europa.eu/en/council-eu/how-does-the-council-vote/unanimity/" target="_blank" rel="noopener">Hội đồng EU · Các quyết định cần đồng thuận</a></p><h3>Đọc theo chủ đề</h3>
  <p>Mở “Điểm dễ nhầm” ở mỗi vấn đề để xem phần giải thích và tài liệu đối chiếu.</p>
  <details><summary>Tài liệu học thuật theo 10 vấn đề</summary>${QLIST.map(({n})=>'<h4>Vấn đề '+n+' · '+esc(QDATA[n].short)+'</h4>'+sourceLinks(QDATA[n].review.reading)).join('')}</details>
  <h3>Chuyên đề Mỹ và lý thuyết</h3>${sourceLinks(USA.sources)}<h3>Tài liệu về Trung Quốc</h3>${sourceLinks(CHINA.sources)}
  <details><summary>Số liệu về 15 cặp quan hệ</summary>${PAIRS.map(p=>'<h4>'+esc(p.name)+'</h4>'+sourceLinks([PAIR_FACTS[p.id].ref,...(PAIR_FACTS[p.id].rowRefs||[]),...[PAIR_FACTS[p.id].goods,PAIR_FACTS[p.id].extra].filter(Boolean).map(x=>x.ref)])).join('')}</details>
- <details><summary>Văn kiện và quan điểm đối ngoại của Việt Nam</summary>${sourceLinks([...DOCUMENTS.congress,...DOCUMENTS.vnUkraine,...DOCUMENTS.ukraine])}</details>
- <details><summary>Tư liệu đại sự ký và bản đồ</summary>${sourceLinks(Object.values(ATLAS_REFS))}</details>
+ <details><summary>Văn kiện và quan điểm đối ngoại của Việt Nam</summary>${sourceLinks([...DOCUMENTS.congress,...QH.references(["Q.9.1","Q.9.2","C.20"]),...DOCUMENTS.vnUkraine])}</details>
+ <details><summary>Cam kết an ninh và văn kiện về Ukraine</summary>${sourceLinks([...DOCUMENTS.alliance,...DOCUMENTS.ukraine,...QH.references(["bud","bud2","tri3","tri22"])])}</details>
+ <details><summary>Tư liệu đại sự ký và bản đồ</summary>${sourceLinks(Object.entries(ATLAS_REFS).filter(([k])=>!["bookSource","naturalSource","atlasSource"].includes(k)).map(([,row])=>row))}</details>
  <h3>Ảnh tư liệu</h3><p>Ảnh từ Wikimedia Commons. Ảnh bìa đã cắt khung và phủ tông xanh. Chọn tên tác giả để xem bản gốc.</p>${Object.keys(window.CREDITS||{}).map(k=>'<div class="attribution"><img alt="" loading="lazy" src="assets/img/'+k+'">'+QH.credit(k)+'</div>').join("")}`);
 }
 function reviewNote(q){
@@ -240,7 +243,10 @@ function reviewNote(q){
  <div><p>${esc(r.evidence)}</p>${sourceLinks(r.reading)}
  <a class="review-link" href="#practice-13">Xem 10 điểm dễ nhầm →</a></div></details>`;
 }
-function sourceLinks(sources){return '<ul>'+sources.map(([name,url])=>'<li><a href="'+url+'" target="_blank" rel="noopener">'+esc(name)+'</a></li>').join("")+'</ul>'}
+function sourceLinks(sources){
+ const rows=Array.from(new Map(sources.map(row=>[row[1],row])).values());
+ return '<ul>'+rows.map(([name,url])=>'<li><a href="'+esc(url).replaceAll('"','&quot;')+'" target="_blank" rel="noopener noreferrer">'+esc(name)+'</a></li>').join("")+'</ul>';
+}
 $("#source-btn").onclick=sources;
   function renderBlocks(blocks, root, n, mediaRoot) {
     const qd=QDATA[n];
@@ -266,6 +272,7 @@ $("#source-btn").onclick=sources;
       }
       else if (b.media) (mediaRoot || root).appendChild(QH.mediaGrid(b.media));
       else if (b.china) root.appendChild(QH.chinaBox(b.china+QH.chinaEvidence(n)));
+      if (b.annotation) root.appendChild(el("p","small muted",esc(b.annotation)));
       if (b.sources) root.appendChild(el("p", "small", QH.doc(b.sources, "Nguồn đối chiếu")));
     });
   }
@@ -595,9 +602,8 @@ function country(us){
      $("#ratio").textContent="Năm "+year+", GDP Mỹ gấp "+(usa/cn).toLocaleString("vi-VN",{maximumFractionDigits:2})+" lần GDP Trung Quốc. So sánh này chịu tác động của tỷ giá và giá cả.";
    }
    {const ratio=el("p","small");ratio.id="ratio";control.append(ratio);}
-   main.append(control,el("a","small","Ngân hàng Thế giới · GDP (current US$)"));
+   main.append(control,el("p","small muted","GDP theo USD hiện hành, giai đoạn 1991–2025. "+QH.doc(["U.gdp"],"Dữ liệu Ngân hàng Thế giới (JSON)")));
    $("#year").oninput=update; update();
-   main.lastChild.href="https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CN-JP-US";
  }
  main.append(el("p","small muted","Theo sức mua tương đương, năm 2021 Trung Quốc chiếm 18,9% sản lượng thế giới, Mỹ chiếm 15,5%. Thứ tự có thể thay đổi theo phương pháp tính. "+QH.doc(["Q.4.8"])));
  main.append(el("h2","block","Quan hệ với năm chủ thể còn lại"),el("p","muted","Thang đo là nhận định định tính. Các mốc thương mại năm 2000, 2007 và 2025 minh họa cho từng giai đoạn."));

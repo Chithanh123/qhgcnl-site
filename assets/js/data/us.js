@@ -3,9 +3,9 @@
  const refs = {
    nes: ["USTR · Quyết định thuế tháng 6/2018","https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/june/ustr-issues-tariffs-chinese-products"],
    nato1999: ["NATO · Các đợt mở rộng thành viên","https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10"],
-   vnm: ["Bộ Ngoại giao New Zealand · Từ TPP đến CPTPP","https://www.mfat.govt.nz/assets/About-us-Corporate/Treaties-Model-instruments/International-Treaties-List-Feb-2024.pdf#page=149"],
+   vnm: ["New Zealand · Sáu thành viên đầu tiên thực thi CPTPP","https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp/common-questions"],
    jp: ["Bộ Ngoại giao Nhật Bản · Thay đổi chính sách an ninh","https://www.mofa.go.jp/policy/other/bluebook/2015/html/chapter3/c030101.html"],
-   ger: ["Liên Hợp Quốc · Dự thảo S/2022/155 và các nước đồng bảo trợ","https://digitallibrary.un.org/record/3958806?v=pdf"],
+   ger: ["Hội đồng Bảo an · Dự thảo S/2022/155 và danh sách nước đồng bảo trợ, 25/2/2022","https://digitallibrary.un.org/record/3958806/files/S_2022_155-EN.pdf#page=1"],
    gdp: window.CHINA.sources[1],
    sipri: window.CHINA.sources[3],
    wtoCN: window.CHINA.sources[0],
@@ -14,34 +14,34 @@
    climate: window.CHINA.sources[9],
    trade: window.CHINA.sources[6],
    aiib: window.CHINA.sources[2],
-   un: ["Liên Hợp Quốc · Hiến chương, Chương V, Điều 27","https://www.un.org/about-us/un-charter/chapter-5"],
+   un: ["Liên Hợp Quốc · Điều 27 Hiến chương, quy tắc biểu quyết tại Hội đồng Bảo an","https://legal.un.org/repertory/art27.shtml"],
    fed: ["Fed · Vai trò quốc tế của đồng USD, 2025","https://www.federalreserve.gov/econres/notes/feds-notes/the-international-role-of-the-u-s-dollar-2025-edition-20250718.html"],
    nato: ["NATO · Phòng thủ tập thể và Điều 5","https://www.nato.int/en/what-we-do/introduction-to-nato/collective-defence-and-article-5"],
-   af: ["SIGAR · Hai mươi năm tái thiết Afghanistan","https://www.govinfo.gov/app/details/GOVPUB-S-PURL-gpo159506"],
+   af: ["SIGAR · Những kinh nghiệm sau 20 năm tái thiết Afghanistan, báo cáo 21-46-LL","https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-gpo159506/pdf/GOVPUB-S-PURL-gpo159506.pdf#page=4"],
    nist: ["NIST · Vai trò của doanh nghiệp trong xây dựng tiêu chuẩn, 2024","https://www.nist.gov/news-events/news/2024/07/nist-participates-white-house-summit-standards-critical-and-emerging"],
    ow: ["Womack · Quan hệ bất đối xứng","https://www.cambridge.org/core/books/abs/asymmetry-and-international-relationships/basic-structure-of-asymmetric-relationships/D037FE4336CD545EE79D9D8F71D391B7"],
-   fo: ["Fox · The Super-Powers (1944)","https://books.google.com/books/about/The_Super_Powers_The_United_States_Brita.html?id=jyaAAQAACAAJ"],
+   fo: ["William T. R. Fox · The Super-Powers (1944, thông tin thư mục)","https://books.google.com/books/about/The_Super_Powers_The_United_States_Brita.html?id=jyaAAQAACAAJ"],
    bnd: ["Barnett và Duvall · Bốn dạng quyền lực","https://www.cambridge.org/core/journals/international-organization/article/power-in-international-politics/F5F3C74D30A12A5C4CC9B4EFEA152967"],
    asia: ["Nhà Trắng · Chính sách tái cân bằng tại châu Á","https://obamawhitehouse.archives.gov/sites/default/files/docs/asia_pacific_rebalance_factsheet_20130412.pdf#page=1"],
    dollar: ["IMF · COFER quý IV/2025, công bố 27/3/2026","https://data.imf.org/news/imf%20data%20brief%20march%2027"],
    pew: ["Pew Research Center · Hình ảnh nước Mỹ, 2024","https://www.pewresearch.org/wp-content/uploads/sites/20/2024/06/gap_2024.06.11_us-image-2024_report.pdf#page=8"],
    edu: ["IIE · Open Doors 2024","https://www.iie.org/news/us-hosts-more-than-1-1-million-intl-students-at-higher-education-institutions-all-time-high/"],
-   no: ["UNFCCC · Mỹ và Thỏa thuận Paris","https://unfccc.int/node/61231"],
+   no: ["Liên Hợp Quốc · Thông báo về việc Mỹ rút khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026","https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf"],
    tp: ["USTR · Ký TPP năm 2016","https://ustr.gov/about-us/policy-offices/press-office/press-releases/2016/February/TPP-Ministers-Statement"],
    stv: ["Nhà Trắng · Rút khỏi TPP năm 2017","https://trumpwhitehouse.archives.gov/presidential-actions/presidential-memorandum-regarding-withdrawal-united-states-trans-pacific-partnership-negotiations-agreement/"],
    tar: ["USTR · Đợt thuế có hiệu lực ngày 6/7/2018","https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/july/ustr-releases-product-exclusion"],
    nexus: ["Farrell và Newman · Quyền lực trong mạng lưới","https://mitpress.mit.edu/new-research-published-in-international-security-illuminates-how-economic-interdependence-is-weaponized-in-the-globalized-economy/"],
    fee: ["Fearon · Mặc cả và chiến tranh","https://www.cambridge.org/core/journals/international-organization/article/abs/rationalist-explanations-for-war/E3B716A4034C11ECF8CE8732BC2F80DD"],
-   india: ["Ấn Độ và Mỹ · Tuyên bố chung tháng 2/2020","https://www.mea.gov.in/Images/amb1/rti_26_2020_10.pdf#page=4"],
+   india: ["Nhà Trắng · Tuyên bố chung về Đối tác chiến lược toàn diện toàn cầu Mỹ – Ấn Độ, 25/2/2020","https://trumpwhitehouse.archives.gov/briefings-statements/joint-statement-vision-principles-united-states-india-comprehensive-global-strategic-partnership/"],
    ukr: ["HĐBA · Biên bản phiên họp 25/2/2022","https://digitallibrary.un.org/record/3963720/files/S_PV.8979-EN.pdf#page=6"],
-   gar: ["Đại hội đồng · Nghị quyết ES-11/1 ngày 2/3/2022","https://www.un.org/pga/76/2022/03/02/press-briefing-by-spokesperson-2-march-2022/"],
+   gar: ["Trung tâm Thông tin Liên Hợp Quốc · Kết quả bỏ phiếu tại Đại hội đồng về Ukraine ngày 2/3/2022","https://unric.org/en/general-assembly-deplores-russias-attack-on-ukraine/"],
    london: ["G20 · Tuyên bố London, 2/4/2009","https://www.imf.org/external/np/sec/pr/2009/pdf/g20_040209.pdf#page=1"],
    wto: ["WTO · Báo cáo về Cơ quan Phúc thẩm, 2019","https://www.wto.org/english/res_e/booksp_e/anrep_e/anrep20_chap2_e.pdf#page=8"],
    dataUs: ["UNData · Hồ sơ Hoa Kỳ","https://data.un.org/legacy/en/iso/us.html"],
    energy: ["EIA · Sản xuất năng lượng tại Mỹ năm 2024","https://www.eia.gov/TODAYINENERGY/detail.php?id=65445"],
    ga2017: ["Nhà Trắng · Chiến lược an ninh quốc gia năm 2017","https://trumpwhitehouse.archives.gov/wp-content/uploads/2017/12/NSS-Final-12-18-2017-0905.pdf"],
-   swi: ["SWIFT · Vai trò của hệ thống nhắn tin tài chính","https://www.swift.com/ru/node/310155"],
-   afg: ["SIGAR · Nguyên nhân chính quyền Afghanistan sụp đổ","https://www.sigar.mil/pdf/quarterlyreports/2023-01-30qr.pdf#page=28"]
+   swi: ["SWIFT · Chức năng truyền thông điệp tài chính","https://www.swift.com/ru/node/310155"],
+   afg: ["SIGAR · Vì sao chính quyền Afghanistan sụp đổ, báo cáo 23-05-IP","https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-gpo220710/pdf/GOVPUB-S-PURL-gpo220710.pdf#page=12"]
  };
  window.USA = {
    refs, sources: Object.values(refs), gdp: window.CHINA.gdp,
@@ -116,7 +116,14 @@
     ["vid", "usip_ip", "Mỹ và khu vực Ấn Độ Dương – Thái Bình Dương"],
     ["vid", "cop28", "Hợp tác khí hậu trong bối cảnh cạnh tranh"]
   ],
-  "baseRefs": ["Q.1.4", "Q.1.5", "Q.1.6", "U.dataUs", "Q.1.2"],
+  "baseRefs": [
+    "Q.1.4",
+    "Q.1.5",
+    "Q.1.6",
+    "U.dataUs",
+    "Q.1.2",
+    "woods"
+  ],
   "stats": [
     ["30,77", "nghìn tỷ USD", "GDP danh nghĩa · 2025"],
     ["954", "tỷ USD", "Chi quân sự · 2025"],
@@ -126,12 +133,12 @@
   "statRefs": ["U.gdp", "sip", "U.dollar", "U.pew"],
   "statNote": "Chỉ báo cuối phản ánh đánh giá về nền dân chủ Mỹ trong khảo sát của Pew. Mỗi nước được tính là một quan sát.",
   "channelRefs": [
-    ["U.un", "U.ukr", "aos"],
-    ["U.gdp", "U.dollar", "U.fed", "U.swi", "usgoods"],
-    ["U.sipri", "U.nato", "U.af", "D.alliance.0", "U.afg"],
-    ["U.pew", "Q.1.7"],
-    ["U.nist", "U.bis", "U.nexus", "Q.5.5"],
-    ["U.edu", "U.pew", "U.edu"]
+    ["U.un","U.ukr","aos","council23"],
+    ["U.gdp","U.dollar","U.fed","U.swi","usgoods"],
+    ["U.sipri","U.nato","U.af","D.alliance.0","U.afg"],
+    ["U.pew","Q.1.7","soft"],
+    ["U.nist","U.bis","U.nexus","Q.5.5"],
+    ["U.edu","U.pew","U.edu"]
   ],
   "stageRefs": [
     ["U.nato1999","p98","koso","rnat","U.gdp","bud"],
@@ -148,16 +155,16 @@
     ["bud","bud2","D.alliance.0"]
   ],
   "appRefs": [
-    ["Q.1.4","Q.1.5","woods"],
-    ["euTrade","D.alliance.0","gdpr","gdprScope","dualNato"],
-    ["Q.3.9","Q.3.10","cptpp","cptppVN"],
-    ["Q.4.8","sipDetail"],
-    ["Q.5.5","chips","gvc"],
-    ["Q.6.4","phase1","bud","bud2","cl14"],
+    ["Q.1.4","Q.1.5","woods","soft"],
+    ["euTrade","D.alliance.0","gdpr","gdprScope","dualNato","regional","U.un","council23"],
+    ["Q.3.9","Q.3.10","cptpp","cptppVN","U.stv"],
+    ["Q.4.8","sipDetail","F.ru-eu"],
+    ["Q.5.5","chips","gvc","U.nes"],
+    ["Q.6.4","phase1","bud","bud2","cl14","quadAu"],
     ["Q.7.11","usagr","soy","mfp","soybeanStudy"],
-    ["Q.8.6","Q.8.7","busUS","busCN","airbus","boeing","aircraft"],
-    ["p98","D.alliance.1","D.alliance.3","cl14","clcn","cl16","aus3"],
-    ["Q.10.6","g20lon","bud","cl14","imfQuota"]
+    ["Q.8.6","Q.8.7","busUS","busCN","airbus","boeing","aircraft","Q.9.6"],
+    ["p98","D.alliance.1","D.alliance.3","cl14","clcn","cl16","aus3","quadAu"],
+    ["Q.10.6","g20lon","bud","cl14","imfQuota","tri3","tri22","ga18"]
   ]
 };
 })();

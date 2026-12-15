@@ -88,6 +88,60 @@ for (const [type,key] of media) {
 for(const k of fs.readdirSync(join(base,"assets/img")))assert(CREDITS[k]?.author&&CREDITS[k].url,k);
 assert(CHINA.gdp.length===35&&CHINA.sources.every(s=>s[1].startsWith("https://")));
 const {READINGS,PAIR_FACTS,DOCUMENTS}=ctx.window;
+const {ATLAS_REFS,POLICIES,TRIANGLE}=ctx.window;
+const verifyCitations=keys=>{
+ assert(keys.length);
+ for(const [label,url] of QH.references(keys))assert(label && new URL(url).protocol==='https:',label);
+};
+verifyCitations(Object.keys(ATLAS_REFS));
+for(const country of [USA,CHINA]){
+ assert.equal(country.channels.length,6);
+ assert.equal(country.appRefs.length,10);
+ assert.equal(country.channelRefs.length,country.channels.length);
+ [country.statRefs,country.baseRefs,...country.channelRefs,...country.appRefs,...country.caseRefs,...country.stageRefs].forEach(verifyCitations);
+}
+const numbers=new Set();
+for(const [code,pw] of Object.entries(MAPPOWERS)){
+ assert(pw.metric && pw.short);
+ verifyCitations(pw.refs);
+ assert.equal(POLICIES[code].length,4);
+ POLICIES[code].forEach(([date,title,body,keys])=>{assert(date&&title&&body);verifyCitations(keys)});
+}
+assert.equal(MAPHOTSPOTS.length,10);
+for(const h of MAPHOTSPOTS){
+ verifyCitations(h.refs);
+ assert(h.pairs.every(([id,i])=>PAIRS.some(p=>p.id===id&&p.timeline[i]?.length)));
+}
+assert.equal(TRIANGLE.length,10);
+for(const [i,date,title,body,keys] of TRIANGLE){assert(QH.periods[i]&&date&&title&&body);verifyCitations(keys)}
+assert.deepEqual(Array.from(QDATA[9].coopScale,r=>r[0]),["Liên minh","Liên kết","Đối tác có thể chế","Hợp tác theo vấn đề","Đối thoại"]);
+assert(!/Bộ tứ|Điều 9/i.test(QDATA[9].coopScale[0].slice(1,4).join(" ")));
+assert(QDATA[9].coopScale[1][2].includes("Quad")&&QDATA[9].coopScale[2][2].includes("Điều 9"));
+QDATA[9].coopScale.forEach(r=>verifyCitations(r[4]));
+QDATA[8].ladder.forEach(r=>verifyCitations(r.refs));
+for(const p of PAIRS){
+ const f=PAIR_FACTS[p.id];
+ assert.equal(p.timeline.length,3);
+ assert.equal(p.coop.length,3);assert.equal(p.conf.length,3);
+ p.q.forEach(n=>{assert(QDATA[n]);numbers.add(n)});
+ for(let i=0;i<3;i++){
+   const [year,x,m]=f.rows[i];
+   assert.equal(year,[2000,2007,2025][i]);assert(x>0&&m>0&&f.reporter&&f.name);
+   assert(p.timeline[i].length&&p.sum[i]&&p.coop[i]&&p.conf[i]);
+   p.timeline[i].forEach(([when,body,keys])=>{assert(when&&body);verifyCitations(keys)});
+   const html=QH.pairBody(p,i);
+   assert(html.includes(f.reporter+' xuất sang '+f.name)&&html.includes(f.reporter+' nhập từ '+f.name));
+   assert(!/undefined|NaN/.test(html));
+   if(i<2)assert(!html.includes("· 2025")&&!html.includes("Tài khóa")&&!html.includes("2021–2025"));
+   if(p.a!==1){
+     const params=new URL(f.rowRefs[i][1]).searchParams;
+     assert.equal(params.get('period'),String(year));
+     assert.equal(params.get('cmdCode'),'TOTAL');
+   }
+ }
+}
+assert.equal(numbers.size,10);
+console.log("Checked 45 relationship views, 90 trade flows,",PAIRS.flatMap(p=>p.timeline.flat()).length,"bilateral events,",TRIANGLE.length,"trilateral cases and",Object.values(POLICIES).flat().length,"policy summaries.");
 // Outlines and exercises index contiguous sections of the same spoken answer.
 let sectionCount=0,caseCount=0;
 for(const {n} of QLIST){

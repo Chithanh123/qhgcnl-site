@@ -67,27 +67,58 @@ window.QDATA[9] = {
     [
       "Liên minh",
       "Các bên có nghĩa vụ phòng thủ theo những điều kiện ghi trong hiệp ước.",
-      "NATO (1949) và liên minh Mỹ – Nhật Bản theo hiệp ước năm 1960."
+      "NATO (1949) và liên minh Mỹ – Nhật Bản theo hiệp ước năm 1960.",
+      "Trong phạm vi sáu chủ thể đang xét, sau Chiến tranh Lạnh chưa hình thành liên minh phòng thủ chính thức mới giữa họ. NATO kết nạp thêm thành viên trong khuôn khổ liên minh đã có từ năm 1949.",
+      [
+        "D.alliance.0",
+        "D.alliance.1",
+        "U.nato1999"
+      ],
+      "us-jp"
     ],
     [
       "Liên kết",
-      "Phối hợp chiến lược, không cam kết phòng thủ",
-      "Bộ Tứ"
+      "Các bên phối hợp chiến lược trong những lĩnh vực cùng quan tâm và giữ quyền quyết định riêng.",
+      "Bộ tứ (Quad) gồm Mỹ, Nhật Bản, Ấn Độ và Australia.",
+      "Bốn nước phối hợp về các vấn đề khu vực. Việc tham gia Bộ tứ không tạo nghĩa vụ phòng thủ tập thể. Mỹ và Nhật Bản có hiệp ước riêng giữa hai nước.",
+      [
+        "D.alliance.3",
+        "D.alliance.1"
+      ],
+      "us-in"
     ],
     [
       "Đối tác có thể chế",
-      "Cơ chế định kỳ, đa lĩnh vực",
-      "Phần lớn “đối tác chiến lược”"
+      "Hợp tác được duy trì qua văn kiện và cơ chế tham vấn có quy định cụ thể.",
+      "Điều 9 Hiệp ước Trung Quốc – Nga năm 2001 quy định hai bên liên hệ và tham vấn khi an ninh bị đe dọa.",
+      "Điểm cần đọc là hành động mà mỗi bên cam kết thực hiện. Điều 9 yêu cầu tham vấn, không quy định nghĩa vụ phòng thủ chung. Hai nước có thể phối hợp chặt chẽ mà vẫn tự quyết cách ứng phó.",
+      [
+        "D.alliance.2",
+        "rucn"
+      ],
+      "cn-ru"
     ],
     [
       "Hợp tác theo vấn đề",
-      "Thỏa thuận cụ thể, hẹp hoặc có thời hạn",
-      "Tuyên bố Sunnylands của Mỹ và Trung Quốc về khí hậu năm 2023."
+      "Các bên điều chỉnh chính sách để cùng giải quyết một vấn đề xác định.",
+      "Tuyên bố Sunnylands tháng 11/2023 xác định các hướng hợp tác khí hậu giữa Mỹ và Trung Quốc.",
+      "Hai bên có lợi ích chung về giảm phát thải trong khi vẫn cạnh tranh về công nghệ. Để đánh giá kết quả cần đối chiếu tuyên bố với việc triển khai.",
+      [
+        "U.climate",
+        "U.bis"
+      ],
+      "us-cn"
     ],
     [
       "Đối thoại",
-      "Thượng đỉnh, đường dây nóng, ngăn ngừa sự cố",
-      "Đối thoại cấp cao, đường dây nóng quân sự"
+      "Các bên duy trì tiếp xúc để trao đổi lập trường, hạn chế hiểu lầm và kiểm soát rủi ro.",
+      "Tại Woodside tháng 11/2023, Mỹ và Trung Quốc nhất trí nối lại các kênh liên lạc quân sự cấp cao.",
+      "Việc duy trì đối thoại, kể cả qua cuộc gặp tại Busan năm 2025, cho thấy nhu cầu quản lý bất đồng. Mức độ đồng thuận thực tế còn tùy từng vấn đề.",
+      [
+        "Q.8.6",
+        "Q.8.7"
+      ],
+      "us-cn"
     ]
   ],
   "reasons": [

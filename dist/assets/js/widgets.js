@@ -293,21 +293,23 @@
       st.sel = code; st.hs = null; renderBase(); draw(0); markActive("code", code);
       var pw = window.MAPPOWERS[code];
       panel.className = "map-panel active";
-      panel.innerHTML = "<h4><span class='dot' style='background:" + pw.color + "'></span> " + esc(pw.name) + " <span class='muted small'>· " + esc(pw.cap) + " · " + esc(pw.tier) + "</span></h4><p>" + pw.short + "</p>" +
-        (pw.q && pw.q.length ? "<div class='small muted' style='margin-bottom:6px'>Xuất hiện trong:</div>" + QH.qlinks(pw.q) : "");
+      panel.innerHTML = "<h4><span class='dot' style='background:" + pw.color + "'></span> " + esc(pw.name) + " <span class='muted small'>· " + esc(pw.cap) + " · " + esc(pw.tier) + "</span></h4><p class='hl'>" + esc(pw.metric) + "</p><p>" + esc(pw.short) + QH.doc(pw.refs) + "</p>" +
+        '<a class="review-link" href="#history-'+code+'">Chính sách đối ngoại qua các giai đoạn ↗</a>'+
+        QH.pairLinks(window.PAIRS.filter(p=>p.a===code||p.b===code).map(p=>[p.id,2]))+QH.qlinks(pw.q);
     }
     function selectHS(i) {
       st.hs = i; st.sel = "none"; renderBase(); draw(0); markActive("hs", i);
       var h = window.MAPHOTSPOTS[i];
       panel.className = "map-panel active";
-      panel.innerHTML = "<h4 class='amber'>&#9670; " + esc(h.name) + "</h4><p class='small'>" + h.desc + (h.id==="ukraine"?QH.cite([...DOCUMENTS.ukraine, USA.refs.gar, ...DOCUMENTS.vnUkraine],"Nguồn đối chiếu"):"") + "</p>" +
+      panel.innerHTML = "<h4 class='amber'>&#9670; " + esc(h.name) + "</h4><p class='small'>" + esc(h.desc) + QH.doc(h.refs) + "</p>" +
         (h.img ? "<img class='map-img' src='" + window.IMG + h.img + "' alt='" + esc(h.name) + "'>" + QH.credit(h.img) : "") +
-        (h.q && h.q.length ? "<div class='small muted' style='margin:6px 0'>Nội dung liên quan:</div>" + QH.qlinks(h.q) : "");
+        QH.pairLinks(h.pairs) + QH.qlinks(h.q);
     }
     function pt(e) { var r = canvas.getBoundingClientRect(); return { x: (e.clientX - r.left) * (D.w / r.width), y: (e.clientY - r.top) * (D.h / r.height) }; }
     function hit(x, y) {
-      var i, dx, dy;
-      for (i = 0; i < HOT.length; i++) { dx = HOT[i].x - x; dy = HOT[i].y - y; if (dx * dx + dy * dy < 121) return { hs: i }; }
+      var i, dx, dy, nearest=null, distance=121;
+      for (i = 0; i < HOT.length; i++) { dx = HOT[i].x - x; dy = HOT[i].y - y; if (dx * dx + dy * dy < distance) { nearest=i; distance=dx*dx+dy*dy; } }
+      if(nearest!==null) return {hs:nearest};
       var best = null, bd = 169;
       for (i = 0; i < D.dots.length; i++) { var d = D.dots[i]; dx = d[0] - x; dy = d[1] - y; var q = dx * dx + dy * dy; if (q < bd) { bd = q; best = d; } }
       return best && best[2] ? { code: best[2] } : null;
@@ -715,6 +717,10 @@
     qd.features.forEach(function (f) { g.appendChild(el("div", "card", '<div class="c-tag">' + f.tag + "</div><h4>" + f.n + "</h4>" + ul(f.pts))); });
     root.appendChild(g);
   };
+  function levelDetail(title,desc,example,note,refs,id) {
+    return '<div class="sd-title">'+esc(title)+'</div><p>'+esc(desc)+'</p><div class="callout"><b>Ví dụ</b> · '+esc(example)+'</div>'+
+      '<p class="alliance-note">'+(note?esc(note):'')+QH.doc(refs,"Đối chiếu nguồn")+'</p><a class="review-link" href="#history-'+id+'">Xem đại sự ký liên quan ↗</a>';
+  }
   W.ladder = function (root, qd) {
     var rows = qd.ladder; // index 0 = ít thù địch nhất
     var wrap = el("div", "ladder-wrap");
@@ -729,7 +735,7 @@
         b.style.marginLeft = (rows.length - 1 - idx) * 3 + "%";
         b.addEventListener("click", function () {
           btns.forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on");
-          det.innerHTML = "<div class='sd-title'>" + r.n + "</div><p class='small'>" + r.d + "</p><div class='callout" + (r.stop ? " amberc" : "") + "'><b>Ví dụ:</b> " + r.ex + "</div>";
+          det.innerHTML = levelDetail(r.n,r.d,r.ex,"",r.refs,r.pair);
         });
         btns.push(b); lad.appendChild(b);
       })(rows[i], i);
@@ -757,15 +763,14 @@
     var btns = [];
     function btn(label, cls, data) {
       var b = el("button", "rung " + cls, '<span class="rung-n">' + label + "</span>");
-      b.addEventListener("click", function () { btns.forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on"); det.innerHTML = data; });
+      b.addEventListener("click", function () { btns.forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on"); btns.forEach(x=>x.setAttribute("aria-pressed",String(x===b))); det.innerHTML = data; });
       btns.push(b); col.appendChild(b);
       return b;
     }
-    col.appendChild(el("div", "thr-line", "▲ NGƯỠNG LIÊN MINH · nhiều đối tác mới còn dè dặt"));
-    qd.coopScale.forEach(function (r, i) { btn(r[0], "coop", "<div class='sd-title'>" + r[0] + "</div><p class='small'>" + r[1] + "</p><div class='callout'><b>Ví dụ:</b> " + r[2] + "</div>" + (i === 0 ? '<p class="alliance-note">Trong phạm vi sáu chủ thể đang xét, sau Chiến tranh Lạnh chưa hình thành liên minh phòng thủ chính thức mới giữa các nước lớn này. NATO mở rộng thành viên nhưng vẫn là liên minh có từ năm 1949. Bộ Tứ là cơ chế hợp tác. Điều 9 của hiệp ước Nga – Trung Quốc năm 2001 quy định tham vấn khi có đe dọa an ninh.' + QH.cite(DOCUMENTS.alliance,"Đối chiếu cam kết") + '</p>' : '')); });
-    col.appendChild(el("div", "thr-mid", "VÙNG ĐAN XEN — nơi hầu hết các cặp quan hệ vận hành"));
-    var conf = window.QDATA[8].ladder.filter(r=>!r.stop).map(r=>[r.n,r.d,r.ex]);
-    conf.forEach(function (r, i) { btn(r[0], "conf c" + i, "<div class='sd-title'>" + r[0] + "</div><p class='small'>" + r[1] + "</p><div class='callout'><b>Ví dụ:</b> " + r[2] + "</div>"); });
+    col.appendChild(el("div", "thr-line", "▲ NGƯỠNG LIÊN MINH"));
+    qd.coopScale.forEach(r=>btn(r[0],"coop",levelDetail(...r)));
+    col.appendChild(el("div","thr-mid","VÙNG ĐAN XEN · hợp tác và cạnh tranh cùng tồn tại"));
+    window.QDATA[8].ladder.filter(r=>!r.stop).forEach((r,i)=>btn(r.n,"conf c"+i,levelDetail(r.n,r.d,r.ex,"",r.refs,r.pair)));
     col.appendChild(el("div", "thr-line down", "NGƯỠNG CHIẾN TRANH TRỰC TIẾP QUY MÔ LỚN &#9660;"));
     wrap.appendChild(col); wrap.appendChild(det);
     root.appendChild(wrap);
@@ -780,9 +785,7 @@
   W["issue-matrix"] = function (root) {
     var pairs = window.PAIRS.filter(function (p) { return ["us-cn", "us-ru", "us-eu", "ru-eu", "us-in"].indexOf(p.id) !== -1; });
     root.appendChild(QH.selectDetail(pairs, function (det, p) {
-      det.innerHTML = "<div class='sd-title'>" + p.name + "</div><div class='grid g2'>" +
-        "<div class='term-box'><h4 class='hl'>HỢP TÁC</h4>" + ul(p.coop) + "</div>" +
-        "<div class='term-box'><h4 class='amber'>MÂU THUẪN</h4>" + ul(p.conf) + "</div></div>" + QH.pairEvidence(p,2);
+      det.innerHTML = "<div class='sd-title'>" + p.name + " · Từ 2008</div>" + QH.pairBody(p,2);
     }, { cls: "sd-4" }));
   };
   W.tiers = function (root, qd) {
@@ -799,33 +802,38 @@
   };
   W.pairs = function (root, options) {
     var pairs = options?.focusPower ? window.PAIRS.filter(p=>p.a===options.focusPower||p.b===options.focusPower) : window.PAIRS, cur = 0, per = 2;
-    var PER = ["1991–2000", "2001–2008", "Từ 2008"];
+    var PER = QH.periods;
     var NAME = { "-2": "XUNG ĐỘT CHI PHỐI", "-1": "THIÊN XUNG ĐỘT", "0": "VỪA HỢP TÁC VỪA XUNG ĐỘT", "1": "THIÊN HỢP TÁC", "2": "HỢP TÁC CHẶT" };
     var wrap = el("div", "pairx");
     var chips = el("div", "chips"), pers = el("div", "tabs"), body = el("div", "pair-body");
     var pbtns = [], tbtns = [];
     pairs.forEach(function (p, i) {
       var b = el("button", "chip click", p.name);
-      b.addEventListener("click", function () { cur = i; render(); });
+      b.addEventListener("click", function () { cur = i; render(true); });
       pbtns.push(b); chips.appendChild(b);
     });
     PER.forEach(function (t, i) {
       var b = el("button", "tab-btn", t);
-      b.addEventListener("click", function () { per = i; render(); });
+      b.addEventListener("click", function () { per = i; render(true); });
       tbtns.push(b); pers.appendChild(b);
     });
     wrap.appendChild(chips); wrap.appendChild(pers); wrap.appendChild(body);
-    function render() {
-      pbtns.forEach(function (b, i) { b.classList.toggle("on", i === cur); });
-      tbtns.forEach(function (b, i) { b.classList.toggle("active", i === per); });
+    function render(updateLink) {
+      pbtns.forEach(function (b, i) { b.classList.toggle("on", i === cur); b.setAttribute("aria-pressed",String(i===cur)); });
+      tbtns.forEach(function (b, i) { b.classList.toggle("active", i === per); b.setAttribute("aria-pressed",String(i===per)); });
       var p = pairs[cur], sc = p.score[per];
+      if(updateLink && !options?.focusPower)history.replaceState(null,"","#map-"+p.id+"-"+per);
       body.innerHTML = '<div class="thermo"><div class="thermo-track"><div class="thermo-pin ' + (sc >= 1 ? "ok" : sc <= -1 ? "no" : "") + '" style="left:' + ((2 - sc) * 25) + '%"></div></div><div class="thermo-lbl"><span>HỢP TÁC</span><span>ĐAN XEN</span><span>XUNG ĐỘT</span></div></div>' +
         '<div class="pair-verdict ' + (sc >= 1 ? "ok" : sc <= -1 ? "no" : "") + '">' + NAME[String(sc)] + "</div>" +
-        "<p class='small'>" + p.sum[per] + QH.eventEvidence(p,per) + "</p>" + QH.pairEvidence(p,per) +
-        '<div class="grid g2"><div class="term-box"><h4 class="hl">MẶT HỢP TÁC</h4>' + ul(p.coop) + '</div><div class="term-box"><h4 class="amber">MẶT MÂU THUẪN</h4>' + ul(p.conf) + "</div></div>";
+        '<h3>'+esc(p.name)+' · '+PER[per]+'</h3>' + QH.pairBody(p,per);
     }
     root.appendChild(wrap);
     render();
+    return function(id,i){
+      const position=pairs.findIndex(p=>p.id===id);
+      if(position<0)return;
+      cur=position;per=i;render();pbtns[cur].focus({preventScroll:true});wrap.scrollIntoView({block:"start"});
+    };
   };
 
   /* ================= Q10 ================= */

@@ -9,67 +9,63 @@ QH.cite=function(refs,label="Nguồn"){
   const links=refs.map(([title,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url).replaceAll('"','&quot;')+'">'+esc(title)+'</a>').join("");
   return ' <span class="citation"><button type="button" class="cite-btn" aria-expanded="false" aria-controls="'+id+'">'+esc(label)+'</button><span class="cite-pop" id="'+id+'" role="group" aria-label="Nguồn đối chiếu" hidden>'+links+'</span></span>';
 };
-// Keep documentary sources separate from the qualitative relationship score.
-const cnSources=(indices)=>indices.map(i=>window.CHINA.sources[i]);
-const usSources=(keys)=>keys.map(k=>window.USA.refs[k]);
-QH.chinaEvidence=function(n){
-  const refs=[[],[1,2],[1,5],[4],[0,1,2],[10],[8,9],[7],[8,9,11,12],[13,16],[17,18,19,20]];
-  return QH.cite(cnSources(refs[n]));
+// U and C point to country sources, Q to a reading, D to a document and F to a pair statistic.
+QH.references=function(keys){
+  const unique=new Map();
+  for(const key of keys){
+    const [type,k,i]=key.split(".");
+    const row=type==="U"?window.USA.refs[k]:type==="C"?window.CHINA.sources[k]:
+      type==="D"?window.DOCUMENTS[k][i]:type==="Q"?window.QDATA[k].review.reading[i-1]:
+      type==="F"?PAIR_FACTS[k].ref:window.ATLAS_REFS[key];
+    if(!row)throw Error("Thiếu nguồn "+key);
+    unique.set(row[1],row);
+  }
+  return [...unique.values()];
 };
-QH.caseEvidence=function(us,i){
-  const usa=[["gdp","fed","nato"],["af","afg"],["agri","nato"],["tp","stv","no"],["tar","agri","trade"]];
-  const china=[[4,5],[7],[8,9],[1,3,5],[13],[17,18,19,20]];
-  return QH.cite(us?usSources(usa[i]):cnSources(china[i]));
+QH.doc=(keys,label)=>QH.cite(QH.references(keys),label);
+QH.chinaEvidence=n=>QH.doc(window.CHINA.appRefs[n-1]);
+QH.usSources=n=>QH.references([...window.QDATA[n].us.refs.map(k=>"U."+k), ...window.USA.appRefs[n-1]]);
+QH.caseEvidence=(us,i)=>QH.doc((us?window.USA:window.CHINA).caseRefs[i]);
+QH.stageEvidence=(us,i)=>QH.doc((us?window.USA:window.CHINA).stageRefs[i]);
+QH.eventEvidence=(pair,period)=>QH.doc(pair.timeline[period].flatMap(r=>r[2]),"Tư liệu sự kiện");
+QH.periods=["1991–2000","2001–2008","Từ 2008"];
+QH.pairLinks=function(links){
+  return '<div class="tagrow">'+links.map(([id,i])=>{
+    const p=window.PAIRS.find(p=>p.id===id);
+    return '<a class="chip click" href="#map-'+id+'-'+i+'">'+p.name+' · '+QH.periods[i]+' ↗</a>';
+  }).join("")+'</div>';
 };
-QH.stageEvidence=function(us,i){
-  const usa=[["nato1999"],["wtoCN","af"],["ga2017","gdp","bis"]];
-  const china=[[16],[0,13],[1,2,8,14]];
-  return QH.cite(us?usSources(usa[i]):cnSources(china[i]));
-};
-QH.eventEvidence=function(pair,period){
-  const treaty=["Ủy ban châu Âu · Tuyên bố chung Mỹ – EU ngày 21/8/2025, mục 2","https://policy.trade.ec.europa.eu/news/joint-statement-united-states-european-union-framework-agreement-reciprocal-fair-and-balanced-trade-2025-08-21_en"];
-  const links={
-    "us-cn":[null,cnSources([0]),[...usSources(["tar","bis"]),...cnSources([9,11,12])]],
-    "cn-ru":[null,cnSources([13]),[PAIR_FACTS["cn-ru"].ref]],
-    "cn-eu":[null,null,cnSources([14])],
-    "cn-jp":[null,cnSources([15]),null],
-    "cn-in":[cnSources([16]),null,cnSources([16])],
-    "us-ru":[usSources(["nato1999"]),null,[...window.DOCUMENTS.ukraine,...usSources(["gar"])]],
-    "us-eu":[null,null,[treaty]],
-    "us-jp":[null,null,[window.DOCUMENTS.alliance[1],...usSources(["jp"])]],
-    "us-in":[null,null,usSources(["india"])],
-    "ru-eu":[null,null,[...window.DOCUMENTS.ukraine,...usSources(["gar","nato1999"]),PAIR_FACTS["ru-eu"].ref]],
-    "jp-in":[null,null,[["Bộ Ngoại giao Nhật Bản · Tầm nhìn chung Nhật Bản – Ấn Độ cho thập kỷ tới","https://www.mofa.go.jp/files/100897542.pdf#page=1"]]],
-    "eu-jp":[null,null,[["Cơ quan Đối ngoại EU · Hiệp định Đối tác kinh tế với Nhật Bản","https://www.eeas.europa.eu/delegations/japan/eu-japan-economic-partnership-agreement-epa_en"],["Cơ quan Đối ngoại EU · Hiệp định Đối tác chiến lược","https://www.eeas.europa.eu/node/57491_en"]]],
-    "eu-in":[null,null,[PAIR_FACTS["eu-in"].ref]]
-  };
-  const refs=links[pair.id]?.[period];
-  return refs?QH.cite(refs,"Tư liệu sự kiện"):"";
-};
+QH.timeList=rows=>'<ol class="time-list">'+rows.map(([date,body,refs,title])=>
+  '<li><span>'+esc(date)+'</span><div>'+(title?'<h4>'+esc(title)+'</h4>':'')+'<p>'+esc(body)+QH.doc(refs)+'</p></div></li>').join("")+'</ol>';
 QH.pairEvidence=function(pair,period){
-  const fact=PAIR_FACTS[pair.id];
-  if(!fact)return "";
-  const current=period===2;
-  const head=(label,ref)=>'<div class="fact-head"><span>'+esc(label)+'</span>'+QH.cite([ref])+'</div>';
-  let html='<section class="pair-fact" aria-label="Số liệu minh họa">';
-  if(fact.rows){
-    const [year,out,incoming]=fact.rows[period];
-    html+=head("Thương mại hàng hóa · "+year,fact.ref);
-    html+='<div class="flows">'+[[out,"Mỹ xuất sang "],[incoming,"Mỹ nhập từ "]].map(([n,t])=>
-      '<div><b>'+fmt(n/1000)+' tỷ USD</b><span>'+t+fact.name+'</span></div>').join("")+'</div>';
-    if(current)html+='<p>'+fact.note+'</p>';
-    if(fact.goods && current){
-      const goods=fact.goods;
-      html+='<div class="mix">'+head('Mỹ bán gì cho EU? · '+goods.year,goods.ref)+
-        '<p>Theo Eurostat, EU nhập <b>'+goods.total+' tỷ EUR</b> hàng hóa từ Mỹ và xuất sang Mỹ <b>'+goods.reverse+' tỷ EUR</b>. Năm nhóm dưới đây chiếm 52,1% giá trị hàng EU nhập từ Mỹ.</p>'+
-        goods.shares.map(([label,n])=>'<div class="share"><span>'+label+'</span><i aria-hidden="true"><i style="width:'+(100*n/goods.shares[0][1])+'%"></i></i><b>'+fmt(n,1)+'%</b></div>').join("")+
-        '<p class="meta">Cơ cấu tính theo số liệu nhập khẩu của EU. Hai cơ quan dùng đồng tiền và phương pháp thống kê khác nhau nên giá trị quy đổi có thể chênh lệch.</p></div>';
+  const f=PAIR_FACTS[pair.id], [year,out,incoming]=f.rows[period];
+  const head=(label,refs)=>'<div class="fact-head"><span>'+esc(label)+'</span>'+QH.cite(refs)+'</div>';
+  const money=n=>fmt(n/1000,Math.abs(n)<1000?3:2)+' tỷ USD';
+  const eu=pair.a===6||pair.b===6;
+  const refs=f.rowRefs?[f.rowRefs[period],...QH.references(eu?["comtrade","eu97"]:["comtrade"])]:[f.ref];
+  let html='<section class="pair-fact" aria-label="Thương mại hàng hóa">'+head("Thương mại hàng hóa · "+year,refs);
+  html+='<div class="flows annual">'+[[out," xuất sang "],[incoming," nhập từ "]].map(([n,t])=>
+    '<div><b>'+money(n)+'</b><span>'+f.reporter+t+f.name+'</span><i aria-hidden="true"><i style="width:'+(100*n/Math.max(out,incoming))+'%"></i></i></div>').join("")+'</div>';
+  html+='<p class="balance-line">Tổng hai chiều <b>'+money(out+incoming)+'</b> · '+f.reporter+(out>=incoming?" xuất siêu ":" nhập siêu ")+'<b>'+money(Math.abs(out-incoming))+'</b></p>';
+  html+='<p class="meta">'+(f.rowRefs?'UN Comtrade':'Cục Điều tra Dân số Mỹ')+' · '+f.reporter+' báo cáo, USD theo giá hiện hành. Số liệu riêng năm '+year+', chưa gồm dịch vụ.'+
+     (eu?' Thành phần EU thay đổi theo thời gian.'+(f.rowRefs?' Chỉ tính giao dịch ngoài khối.':''):'')+'</p>';
+  if(period===2){
+    if(!f.rowRefs) html+='<p>'+esc(f.note)+'</p>';
+    const m=f.extra||(f.value&&f);
+    if(m)html+='<div class="mix">'+head("Đối chiếu · "+m.year,[m.ref])+'<div class="flows"><div><b>'+esc(m.value)+'</b><span>'+esc(m.label)+'</span></div></div><p>'+esc(m.note)+'</p></div>';
+    if(f.goods){
+      const g=f.goods;
+      html+='<div class="mix">'+head("Mỹ bán gì cho EU? · "+g.year,[g.ref])+
+        '<p>Theo Eurostat, EU nhập <b>'+g.total+' tỷ EUR</b> hàng hóa từ Mỹ và xuất sang Mỹ <b>'+g.reverse+' tỷ EUR</b>. Năm nhóm dưới đây chiếm 52,1% giá trị hàng EU nhập từ Mỹ.</p>'+
+        g.shares.map(([label,n])=>'<div class="share"><span>'+label+'</span><i aria-hidden="true"><i style="width:'+(100*n/g.shares[0][1])+'%"></i></i><b>'+fmt(n,1)+'%</b></div>').join("")+
+        '<p class="meta">Cơ cấu theo bên nhập khẩu EU. Đồng tiền và phương pháp thống kê khác nhau nên giá trị quy đổi có thể chênh lệch.</p></div>';
     }
-  }else{
-    html+=head((current?"Số liệu minh họa":"Đối chiếu với giai đoạn sau")+" · "+fact.year,fact.ref)+
-      '<div class="flows"><div><b>'+esc(fact.value)+'</b><span>'+esc(fact.label)+'</span></div></div><p>'+esc(fact.note)+'</p>';
   }
   return html+'</section>';
+};
+QH.pairBody=function(p,i){
+  return '<p>'+p.sum[i]+QH.eventEvidence(p,i)+'</p><div class="grid g2"><div class="term-box"><h4 class="hl">Hợp tác</h4><p>'+p.coop[i]+'</p></div><div class="term-box"><h4 class="amber">Bất đồng và giới hạn</h4><p>'+p.conf[i]+'</p></div></div>'+
+    QH.timeList(p.timeline[i])+QH.pairEvidence(p,i)+'<a class="review-link" href="#history-'+p.id+'">Đại sự ký · '+p.name+' ↗</a>'+QH.qlinks(p.q);
 };
 let started=false;
 function citations(){
@@ -140,7 +136,7 @@ let dispose=()=>{};
 QH.mountReader=function(main,page,n){
   dispose();
   if(!started){citations();started=true}
-  if(!["question","reading","us","china","map"].includes(page))return;
+  if(!["question","reading","us","china","map","history"].includes(page))return;
   const scope=n?"q"+n:page, key="qhgcnl_notes_v1_"+scope;
   const read=page==="reading";
   let list=QH.store(key);

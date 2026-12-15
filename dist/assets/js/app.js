@@ -229,8 +229,9 @@ function sources(){
  <p>Mở “Điểm dễ nhầm” ở mỗi vấn đề để xem phần giải thích và tài liệu đối chiếu.</p>
  <details><summary>Tài liệu học thuật theo 10 vấn đề</summary>${QLIST.map(({n})=>'<h4>Vấn đề '+n+' · '+esc(QDATA[n].short)+'</h4>'+sourceLinks(QDATA[n].review.reading)).join('')}</details>
  <h3>Chuyên đề Mỹ và lý thuyết</h3>${sourceLinks(USA.sources)}<h3>Tài liệu về Trung Quốc</h3>${sourceLinks(CHINA.sources)}
- <details><summary>Số liệu về 15 cặp quan hệ</summary>${PAIRS.map(p=>'<h4>'+esc(p.name)+'</h4>'+sourceLinks([PAIR_FACTS[p.id].ref,...(PAIR_FACTS[p.id].goods?[PAIR_FACTS[p.id].goods.ref]:[])])).join('')}</details>
+ <details><summary>Số liệu về 15 cặp quan hệ</summary>${PAIRS.map(p=>'<h4>'+esc(p.name)+'</h4>'+sourceLinks([PAIR_FACTS[p.id].ref,...(PAIR_FACTS[p.id].rowRefs||[]),...[PAIR_FACTS[p.id].goods,PAIR_FACTS[p.id].extra].filter(Boolean).map(x=>x.ref)])).join('')}</details>
  <details><summary>Văn kiện và quan điểm đối ngoại của Việt Nam</summary>${sourceLinks([...DOCUMENTS.congress,...DOCUMENTS.vnUkraine,...DOCUMENTS.ukraine])}</details>
+ <details><summary>Tư liệu đại sự ký và bản đồ</summary>${sourceLinks(Object.values(ATLAS_REFS))}</details>
  <h3>Ảnh tư liệu</h3><p>Ảnh từ Wikimedia Commons. Ảnh bìa đã cắt khung và phủ tông xanh. Chọn tên tác giả để xem bản gốc.</p>${Object.keys(window.CREDITS||{}).map(k=>'<div class="attribution"><img alt="" loading="lazy" src="assets/img/'+k+'">'+QH.credit(k)+'</div>').join("")}`);
 }
 function reviewNote(q){
@@ -283,7 +284,7 @@ $("#source-btn").onclick=sources;
       const topic=QDATA[n];
       const example=us?topic.us.text:china?topic.blocks.find(b=>b.china).china:review?esc(topic.review.evidence):"";
       const context=example?'<aside class="callout"><b>'+(us?"Chuyên đề Mỹ":china?"Chuyên đề Trung Quốc":"Điểm dễ nhầm")+'</b><p>'+example+'</p></aside>':"";
-      const refs=[...topic.review.reading,...(us?topic.us.refs.map(k=>USA.refs[k]):[]),...([8,9].includes(n)?DOCUMENTS.congress:[])];
+      const refs=[...topic.review.reading,...(us?QH.usSources(n):china?QH.references(CHINA.appRefs[n-1]):[]),...([8,9].includes(n)?DOCUMENTS.congress:[])];
       modal('<div class="sec-tag">VẤN ĐỀ '+fmt(n)+' · ĐOẠN '+range+'</div><h2 id="pop-title">'+title+'</h2>'+
         '<div class="argument-body">'+body+'</div>'+context+'<details><summary>Nguồn của vấn đề '+n+'</summary>'+
         sourceLinks([...new Map(refs.map(r=>[r[1],r])).values()])+'</details>');
@@ -390,9 +391,12 @@ function question(n){
     quick.appendChild(kw);
     box.appendChild(quick);
     box.insertAdjacentHTML("beforeend",reviewNote(qd));
+    const lookup=["","1","6","2","triangle","cn-eu","us-cn","us-cn","cn-jp","cn-ru","triangle"][n];
+    const headline=lookup==="triangle"?"Mỹ – Nga – Trung Quốc":MAPPOWERS[lookup]?.name||PAIRS.find(p=>p.id===lookup).name;
+    box.insertAdjacentHTML("beforeend",'<a class="review-link" href="#history-'+lookup+'">Đại sự ký · '+headline+' ↗</a>');
     const example = el("aside","us-example");
-    example.append(el("a","","Chuyên đề Mỹ  ↗"),el("h3","",qd.us.topic),el("p","",qd.us.text+QH.cite(qd.us.refs.map(k=>USA.refs[k]))),
-        el("details","", "<summary>Chứng cứ và giới hạn</summary><p>"+qd.us.limit+"</p>"+sourceLinks(qd.us.refs.map(k=>USA.refs[k]))));
+    example.append(el("a","","Chuyên đề Mỹ  ↗"),el("h3","",qd.us.topic),el("p","",qd.us.text+QH.cite(QH.usSources(n))),
+        el("details","", "<summary>Chứng cứ và giới hạn</summary><p>"+qd.us.limit+"</p>"+sourceLinks(QH.usSources(n))));
     example.firstChild.href="#us";
     box.append(example);
 
@@ -498,62 +502,108 @@ function practice(presetN){
   }
 
 
+let selectPair;
+function historyPage(){
+ const {PAIRS,MAPPOWERS,POLICIES,TRIANGLE}=window;
+ const filter=location.hash.slice(9), code=Number(filter);
+ const mode=filter==="triangle"?"triangle":POLICIES[code]?"policy":"pairs";
+ const pair=PAIRS.find(p=>p.id===filter)||PAIRS[0];
+ const name=mode==="pairs"?pair.name:mode==="triangle"?"Mỹ – Nga – Trung Quốc":MAPPOWERS[code].name;
+ document.title="Đại sự ký · "+name+" | QHGCNL";
+ const link=(id,title,active)=>'<a class="chip click'+(active?' on" aria-current="page"':'"')+' href="#history-'+id+'">'+title+'</a>';
+ main.innerHTML='<div class="sec-tag">TRA CỨU &nbsp; / &nbsp; 1991–2026</div><h1>Đại sự ký</h1>'+
+  '<nav class="chron-modes" aria-label="Nội dung đại sự ký">'+
+  [["us-cn","15 cặp song phương","pairs"],["triangle","Mỹ – Nga – Trung Quốc","triangle"],["1","Chính sách đối ngoại","policy"]].map(([id,t,m])=>'<a href="#history-'+(m===mode?(filter||id):id)+'"'+(mode===m?' aria-current="page"':'')+'>'+t+'</a>').join('')+'</nav>';
+ if(mode==="pairs"){
+  main.append(el("div","chips",PAIRS.map(p=>link(p.id,p.name,p===pair)).join("")),el("h2","block",pair.name),
+    el("p","muted","Chọn mốc thương mại để xem số liệu hai chiều, hợp tác và bất đồng trong cùng giai đoạn."));
+ }else if(mode==="policy"){
+  const subject=MAPPOWERS[code];
+  main.append(el("div","chips",Object.entries(MAPPOWERS).map(([id,p])=>link(id,p.name,+id===code)).join("")),
+   el("h2","block",name),el("p","muted",subject.metric+QH.doc(subject.refs,"Nguồn số liệu")));
+ }else{
+  main.append(el("h2","block","Tam giác Mỹ – Nga – Trung Quốc"),el("p","muted","Ba nước đều là thành viên thường trực Hội đồng Bảo an. Đối chiếu lá phiếu và hành động của từng bên để thấy khi nào ba nước phối hợp, khi nào lập trường tách ra. Tam giác ở đây là cách phân tích quan hệ giữa ba nước."+QH.doc(["U.un"])));
+ }
+ const choices=el("div","chips chron-filter");
+ const content=el("div","chron-content");
+ main.append(choices,content);
+ const tabs=["Tất cả",...QH.periods];
+ function show(k){
+   Array.from(choices.children).forEach((b,j)=>{b.classList.toggle("on",j===k);b.setAttribute("aria-pressed",String(j===k))});
+   content.replaceChildren();
+   for(let i=0;i<3;i++){
+     if(k && k!==i+1)continue;
+     const block=el("section","chron-period");
+     const rows=mode==="pairs"?pair.timeline[i]:mode==="policy"?POLICIES[code].filter((_,j)=>Math.min(j,2)===i).map(([date,t,b,r])=>[date,b,r,t]):TRIANGLE.filter(r=>r[0]===i).map(([,date,t,b,r])=>[date,b,r,t]);
+     block.append(el("h3","",QH.periods[i]));
+     if(mode==="pairs")block.append(el("p","",pair.sum[i]),el("div","",QH.timeList(rows)),
+       el("p","small",'<a class="review-link" href="#map-'+pair.id+'-'+i+'">Thương mại năm '+PAIR_FACTS[pair.id].rows[i][0]+' và quan hệ hai bên ↗</a>'));
+     else block.append(el("div","",QH.timeList(rows)));
+     if(mode==="triangle")block.append(el("div","",QH.pairLinks(["us-ru","us-cn","cn-ru"].map(id=>[id,i]))));
+     content.append(block);
+   }
+ }
+ tabs.forEach((t,i)=>{const b=el("button","chip click",t);b.onclick=()=>show(i);choices.append(b)});show(0);
+ main.append(el("p","meta",'Năm 2008 là mốc chuyển tiếp. Phần chính sách tách thêm giai đoạn từ 2017 để làm rõ thay đổi về ưu tiên. <a href="#q4-read">Xem cách phân kỳ</a>.'));
+ if(mode==="policy")main.append(el("h3","","Quan hệ song phương"),el("div","chips",PAIRS.filter(p=>p.a===code||p.b===code).map(p=>link(p.id,p.name,false)).join("")));
+ main.append(el("div","",QH.qlinks(mode==="pairs"?pair.q:mode==="policy"?[2,3,4,5,7]:[4,6,8,9,10])));
+}
+
 function mapPage(){
  document.title="Bản đồ quan hệ | QHGCNL";
- main.innerHTML='<div class="sec-tag">ĐỊA CHÍNH TRỊ &nbsp; / &nbsp; 1991–2026</div><h1>Bản đồ quan hệ</h1><p>Chọn một chủ thể hoặc điểm nóng trên bản đồ để xem phân tích và vấn đề liên quan.</p><div class="atlas-detail"></div>';
+ main.innerHTML='<div class="sec-tag">ĐỊA CHÍNH TRỊ &nbsp; / &nbsp; 1991–2026</div><h1>Bản đồ quan hệ</h1><p>Chọn một chủ thể hoặc điểm nóng trên bản đồ để xem phân tích và vấn đề liên quan.</p><div class="actions"><a href="#history" class="tool">Đại sự ký song phương</a><a href="#history-triangle" class="tool">Mỹ – Nga – Trung Quốc</a><a href="#history-1" class="tool">Chính sách đối ngoại</a></div><div class="atlas-detail"></div>';
  QH.mountMap($(".atlas-detail"),{mode:"hotspots"});
- main.append(el("h2","block","15 cặp quan hệ"),el("p","muted","Chọn một cặp và giai đoạn để so sánh. Thang đo thể hiện nhận định định tính. Số liệu ghi rõ năm quan sát. Hai cột ví dụ bao quát cả ba giai đoạn."));
- QH.W.pairs(main);
+ main.append(el("h2","block","15 cặp quan hệ"),el("p","muted","Chọn cặp và giai đoạn để xem sự kiện cùng số liệu năm 2000, 2007 hoặc 2025. Thang đo là nhận định định tính về xu hướng quan hệ. Kim ngạch thương mại chỉ phản ánh một mặt của quan hệ."));
+ selectPair=QH.W.pairs(main);
  main.append(el("p","muted","Nguồn bản đồ nền · Natural Earth. Các chấm minh họa vị trí địa lý ở tỷ lệ nhỏ, không thể hiện ranh giới chủ quyền."));
 }
 function country(us){
  const c=us?USA:CHINA, name=us?"Hoa Kỳ":"Trung Quốc";
  document.title=name+" | QHGCNL";
  main.innerHTML=`<div class="sec-tag">CHUYÊN ĐỀ &nbsp; / &nbsp; ${name.toUpperCase()}</div><h1>${c.title}</h1><p class="lead">${c.intro}</p><div class="actions"><a class="primary" href="#practice-${us?12:11}">Luyện tập chuyên đề</a><a class="tool" href="#q4-q-analysis">So sánh sức mạnh</a><a class="tool" href="${us?"#china":"#us"}">${us?"Chuyên đề Trung Quốc":"Chuyên đề Mỹ"}</a></div>`;
- if(us){
-   const jump=el("button","tool","Vận dụng vào 10 vấn đề");
-   jump.onclick=()=>{const title=$("#applications");title.focus({preventScroll:true});title.scrollIntoView({block:"start"})};
-   $(".actions",main).insertBefore(jump,$(".actions",main).children[1]);
-   main.append(QH.statRow([
-     ["30,77","nghìn tỷ USD","GDP danh nghĩa · 2025"],
-     ["954","tỷ USD","Chi quân sự · 2025"],
-     ["56,77%","Tỷ trọng USD","Dự trữ ngoại hối · Q4/2025"],
-     ["21%","Hình mẫu dân chủ","Trung vị 34 nước · 2024"]
-   ]),el("p","small muted","Nguồn số liệu lần lượt từ World Bank, SIPRI, IMF và Pew Research Center. Chọn Kinh tế, An ninh hoặc Giá trị để xem cách đọc từng chỉ báo."+QH.cite(["gdp","sipri","dollar","pew"].map(k=>USA.refs[k]))));
-   main.append(el("h2","block","Từ nguồn lực đến quyền lực"),el("p","",c.base),
-     QH.tabs(c.channels.map(([label,title,body,limit,refs])=>({label,build:target=>{
-       target.append(el("h3","",title),el("p","",body+QH.cite(refs.map(k=>c.refs[k]))),el("p","",'<b class="hl">Giới hạn</b> · '+limit),
-         el("details","references",'<summary>Nguồn đối chiếu</summary>'+sourceLinks(refs.map(k=>c.refs[k]))));
-     }}))));
- }
+ const jump=el("button","tool","Vận dụng vào 10 vấn đề");
+ jump.onclick=()=>{const title=$("#applications");title.focus({preventScroll:true});title.scrollIntoView({block:"start"})};
+ $(".actions",main).insertBefore(jump,$(".actions",main).children[1]);
+ $(".actions",main).insertAdjacentHTML("beforeend",'<a class="tool" href="#history-'+(us?1:2)+'">Đại sự ký đối ngoại</a>');
+ main.append(QH.statRow(c.stats),el("p","small muted",c.statNote+QH.doc(c.statRefs,"Nguồn số liệu")));
+ main.append(el("h2","block","Từ nguồn lực đến quyền lực"),el("p","",c.base+QH.doc(c.baseRefs)),
+   QH.tabs(c.channels.map(([label,title,body,limit],i)=>({label,build:target=>{
+     const refs=QH.references(c.channelRefs[i]);
+     target.append(el("h3","",title),el("p","",body+QH.cite(refs)),el("p","",'<b class="hl">Giới hạn</b> · '+limit),
+       el("details","references",'<summary>Nguồn đối chiếu</summary>'+sourceLinks(refs)));
+   }}))));
  main.append(el("h2","block","Ba giai đoạn"),
    el("p","small muted",'Ở đây, năm 2008 được dùng làm mốc chuyển tiếp giữa hai giai đoạn. <a href="#q4">Xem cách phân kỳ ở vấn đề 4</a>.'));
  main.append(QH.tabs(c.stages.map(([label,title,text],i)=>({label,build:target=>target.append(el("h3","",title),el("p","",text+QH.stageEvidence(us,i)))}))));
  if(c.gdp?.length){
    main.append(el("h2","block","Tương quan kinh tế"),el("p","muted","GDP danh nghĩa, nghìn tỷ USD theo giá hiện hành. Chọn năm để so sánh quy mô của ba nền kinh tế."));
    const max=Math.max(...c.gdp.flatMap(row=>row.slice(1)));
-   const control=el("div","chart",'<div class="year"><label for="year">Năm <b id="current-year"></b></label><input id="year" type="range" min="0" max="'+(c.gdp.length-1)+'" value=' +(us ? c.gdp.length-1 : 19)+ '></div><div class="data-bars" aria-live="polite"></div>');
+   const control=el("div","chart",'<div class="year"><label for="year">Năm <b id="current-year"></b></label><input id="year" type="range" min="0" max="'+(c.gdp.length-1)+'" value=' +(c.gdp.length-1)+ '></div><div class="data-bars" aria-live="polite"></div>');
    function update(){
      const [year,cn,jp,usa]=c.gdp[$("#year").value];
      const values=us?[usa,cn,jp]:[cn,jp,usa], names=us?["Hoa Kỳ","Trung Quốc","Nhật Bản"]:["Trung Quốc","Nhật Bản","Hoa Kỳ"];
      $("#current-year").textContent=year;$("#year").setAttribute("aria-valuetext",year);
      $(".data-bars").innerHTML=values.map((v,i)=>'<div class="bar-row"><div>'+names[i]+'</div><div class="bar"><div class="bar-fill" style="width:'+(v/max*100)+'%"></div></div><b>'+Number(v).toLocaleString('vi-VN',{maximumFractionDigits:2})+'</b></div>').join("");
-     if(us) $("#ratio").textContent="Năm "+year+", GDP Mỹ gấp "+(usa/cn).toLocaleString("vi-VN",{maximumFractionDigits:2})+" lần GDP Trung Quốc. So sánh này chịu tác động của tỷ giá và giá cả.";
+     $("#ratio").textContent="Năm "+year+", GDP Mỹ gấp "+(usa/cn).toLocaleString("vi-VN",{maximumFractionDigits:2})+" lần GDP Trung Quốc. So sánh này chịu tác động của tỷ giá và giá cả.";
    }
-   if(us){const ratio=el("p","small");ratio.id="ratio";control.append(ratio);}
+   {const ratio=el("p","small");ratio.id="ratio";control.append(ratio);}
    main.append(control,el("a","small","Ngân hàng Thế giới · GDP (current US$)"));
    $("#year").oninput=update; update();
    main.lastChild.href="https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CN-JP-US";
  }
- main.append(el("h2","block","Quan hệ với năm nước lớn"),el("p","muted","Thang đo là nhận định định tính theo giai đoạn. Ví dụ ở hai cột bao quát toàn bộ thời kỳ."));
+ main.append(el("p","small muted","Theo sức mua tương đương, năm 2021 Trung Quốc chiếm 18,9% sản lượng thế giới, Mỹ chiếm 15,5%. Thứ tự có thể thay đổi theo phương pháp tính. "+QH.doc(["Q.4.8"])));
+ main.append(el("h2","block","Quan hệ với năm chủ thể còn lại"),el("p","muted","Thang đo là nhận định định tính. Các mốc thương mại năm 2000, 2007 và 2025 minh họa cho từng giai đoạn."));
  QH.W.pairs(main,{focusPower:us?1:2});
  main.append(el("h2","block","Tình huống thảo luận"), QH.accordion(c.cases.map((item,i)=>({t:item.title,build:p=>{
-   p.append(el("p","",item.text+QH.caseEvidence(us,i)),el("details","",'<summary>'+item.question+'</summary><p>'+item.answer+'</p>'));
+   p.append(el("p","",item.text+QH.caseEvidence(us,i)),el("details","",'<summary>'+item.question+'</summary><p>'+item.answer+QH.caseEvidence(us,i)+'</p>'));
  }})),true),el("h2","block","Tư liệu"),QH.mediaGrid(c.media),el("h2","block","Vận dụng vào 10 vấn đề"));
  main.lastChild.id="applications";main.lastChild.tabIndex=-1;
  main.append(QH.accordion(QLIST.map(({n})=>({t:covers[n-1][0],tag:"Vấn đề "+n,build:p=>{
-   p.append(el("p","",us?"<b>"+QDATA[n].us.topic+"</b><br>"+QDATA[n].us.text+QH.cite(QDATA[n].us.refs.map(k=>USA.refs[k])):(QDATA[n].blocks.find(b=>b.china)?.china||QDATA[n].tldr)+QH.chinaEvidence(n)),el("a","", "Vấn đề "+n));p.lastChild.href="#q"+n;
-   if(us) p.insertAdjacentHTML("beforeend",reviewNote(QDATA[n]));
+   const q=QDATA[n];
+   const text=us?"<b>"+q.us.topic+"</b><br>"+q.us.text+QH.cite(QH.usSources(n)):q.blocks.find(b=>b.china).china+QH.chinaEvidence(n);
+   p.append(el("p","",text));
+   if(us)p.append(el("p","small","<b>Giới hạn</b> · "+q.us.limit));
+   p.insertAdjacentHTML("beforeend",reviewNote(q)+'<div class="tagrow"><a class="chip click" href="#q'+n+'">Vấn đề '+n+'</a><a class="chip click" href="#q'+n+'-read">Đọc bản văn bản</a></div>');
  }}))));
  main.append(el("h2","block","Đọc thêm"),el("div","references",sourceLinks(c.sources)));
 }
@@ -569,7 +619,10 @@ function search(){
  if(!index)index=[
    ...QLIST.map(({n})=>["q"+n,"Vấn đề "+n+" · "+covers[n-1][0],plain([QDATA[n],READINGS[n]])]),
    ["us","Chuyên đề Mỹ · Hoa Kỳ",plain([USA.title,USA.intro,USA.base,USA.channels,USA.stages,USA.cases])],
-   ["china","Chuyên đề Trung Quốc",plain([CHINA.title,CHINA.intro,CHINA.cases,CHINA.stages])],
+   ["china","Chuyên đề Trung Quốc",plain([CHINA.title,CHINA.intro,CHINA.base,CHINA.channels,CHINA.cases,CHINA.stages])],
+   ...PAIRS.map(p=>["history-"+p.id,"Đại sự ký · "+p.name,plain(p.timeline)]),
+   ...Object.entries(POLICIES).map(([code,list])=>["history-"+code,"Chính sách đối ngoại · "+MAPPOWERS[code].name,plain(list)]),
+   ["history-triangle","Đại sự ký · Mỹ – Nga – Trung Quốc",plain(TRIANGLE)],
    ["map","Bản đồ và 15 cặp quan hệ",plain([MAPPOWERS,MAPHOTSPOTS,PAIRS,PAIR_FACTS])],
    ["practice-13","Xem 10 điểm dễ nhầm","Tài liệu đối chiếu · Trắc nghiệm và thẻ ghi nhớ"],
    ["practice","Luyện tập","Trắc nghiệm · Thẻ ghi nhớ · Luyện nói · Nhật ký luyện nói · Tự đánh giá"]
@@ -595,18 +648,21 @@ let current="";
 function route(){
  const hash=location.hash.slice(1);
  const q=/^q(10|[1-9])(?:-(q-[a-z]+|read))?$/.exec(hash), pr=/^practice(?:-(13|12|11|10|[1-9]))?$/.exec(hash);
- const page=q?(q[2]==="read"?"reading":"question"):pr?"practice":["us","china","map"].includes(hash)?hash:"home";
- const n=Number(q?.[1]||pr?.[1]||0), key=page+n;
+ const pair=/^map-([a-z]{2}-[a-z]{2})-([012])$/.exec(hash);
+ const chron=/^history(?:-(?:triangle|[1-6]|[a-z]{2}-[a-z]{2}))?$/.test(hash);
+ const page=chron?"history":pair?"map":q?(q[2]==="read"?"reading":"question"):pr?"practice":["us","china","map"].includes(hash)?hash:"home";
+ const n=Number(q?.[1]||pr?.[1]||0), key=chron?hash:page+n;
  $$("dialog[open]").forEach(d=>d.close());
  if(current!==key){
    main.replaceChildren();QH.pauseMaps(); main.className=page==="home"?"":"study shell "+page;
-   ({home,question,reading,practice,map:mapPage,china:()=>country(false),us:()=>country(true)})[page](n);
+   ({home,question,reading,practice,map:mapPage,history:historyPage,china:()=>country(false),us:()=>country(true)})[page](n);
    QH.mountReader(main,page,n);
    current=key;
    $$(".main-nav a").forEach(a=>{if(a.hash==="#"+(q?"home":page))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
    main.focus({preventScroll:true});
  }
- if(q?.[2]&&document.getElementById(q[2]))document.getElementById(q[2]).scrollIntoView({block:"start"});
+ if(pair && PAIRS.some(p=>p.id===pair[1]))selectPair(pair[1],Number(pair[2]));
+ else if(q?.[2]&&document.getElementById(q[2]))document.getElementById(q[2]).scrollIntoView({block:"start"});
  else window.scrollTo(0,0);
 }
 document.addEventListener("visibilitychange",()=>document.hidden?QH.pauseMaps():QH.resumeMaps());

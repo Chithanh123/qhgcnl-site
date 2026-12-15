@@ -45,48 +45,148 @@
  };
  window.USA = {
    refs, sources: Object.values(refs), gdp: window.CHINA.gdp,
-   title: "Sức mạnh và quyền lực Mỹ",
-   intro: "Vì sao Mỹ có thể khiến ngân hàng nước ngoài thay đổi cách kinh doanh, nhưng lại gặp khó khăn khi xây dựng một chính quyền bền vững ở Afghanistan?",
-   base: "Theo UNData, Mỹ có diện tích khoảng 9,83 triệu km² và dân số ước tính 347,3 triệu người năm 2025. Hai bờ biển giáp Đại Tây Dương và Thái Bình Dương giúp Mỹ giao thương với cả châu Âu lẫn châu Á. Thị trường nội địa lớn, năng lực sản xuất năng lượng và hệ thống nghiên cứu giúp Mỹ theo đuổi nhiều mục tiêu cùng lúc. Để chứng minh quyền lực, cần chỉ ra ai thay đổi quyết định, vì sao và trong điều kiện nào.",
-   channels: [
-     ["Chính trị","Một lá phiếu có thể chặn điều gì?",
-      "Mỹ là một trong năm thành viên thường trực Hội đồng Bảo an Liên Hợp Quốc. Với dự thảo về vấn đề thực chất, một phiếu chống của Mỹ có thể ngăn thông qua ngay cả khi dự thảo đã đủ chín phiếu thuận. Khả năng này ảnh hưởng đến cách các bên thương lượng và sửa văn bản trước khi bỏ phiếu.",
-      "Muốn thông qua dự thảo của mình, Washington vẫn cần đủ phiếu thuận và tránh phủ quyết của bốn thành viên thường trực còn lại. Quy tắc phủ quyết không áp dụng với thủ tục.",["un","ukr"]],
-     ["Kinh tế","Đồng USD cho Mỹ lợi thế gì?",
-      "GDP Mỹ đạt 30,77 nghìn tỷ USD năm 2025. Thị trường tài chính sâu và khả năng mua bán tài sản bằng USD với khối lượng lớn giúp đồng tiền này giữ vai trò trung tâm. Theo bản tin IMF ngày 27/3/2026, USD chiếm 56,77% dự trữ ngoại hối toàn cầu quý IV/2025. Khi tiếp cận hệ thống tài chính Mỹ là điều quan trọng, các ngân hàng có động cơ tuân thủ hạn chế của Washington.",
-      "Tỷ trọng dự trữ khác tỷ trọng thanh toán. SWIFT truyền thông điệp tài chính giữa các tổ chức. Việc chuyển tiền và quyết toán diễn ra qua các ngân hàng và hệ thống thanh toán. Khả năng gây sức ép phụ thuộc vào thẩm quyền pháp lý và lựa chọn thay thế.",["gdp","dollar","fed","swi"]],
-     ["An ninh","Từ ngân sách đến cam kết đồng minh",
+  "title": "Sức mạnh và quyền lực Mỹ",
+  "intro": "Vì sao Mỹ có thể khiến ngân hàng nước ngoài thay đổi cách kinh doanh, nhưng lại gặp khó khăn khi xây dựng một chính quyền bền vững ở Afghanistan?",
+  "base": "Năm 2024, Mỹ có khoảng 345 triệu dân. Năm 2025, sản lượng dầu thô đạt bình quân 13,6 triệu thùng mỗi ngày. Thị trường lớn, hai bờ biển giáp Đại Tây Dương và Thái Bình Dương cùng nguồn cung năng lượng dồi dào giúp Mỹ có nhiều lựa chọn đối ngoại. Tại Bretton Woods năm 1944, Mỹ cùng các nước khác đặt nền móng cho IMF và Ngân hàng Thế giới. Để đánh giá quyền lực của Mỹ ngày nay, cần chỉ ra chủ thể nào thay đổi quyết định, vì sao và trong điều kiện nào.",
+  "channels": [
+    [
+      "Chính trị",
+      "Một lá phiếu có thể chặn điều gì?",
+      "Mỹ là một trong năm thành viên thường trực Hội đồng Bảo an Liên Hợp Quốc. Với dự thảo về vấn đề thực chất, một phiếu chống của Mỹ có thể ngăn thông qua ngay cả khi dự thảo đã đủ chín phiếu thuận. Khả năng này ảnh hưởng đến cách các bên thương lượng và sửa văn bản trước khi bỏ phiếu. Ngày 8/12/2023, dù có 13 phiếu thuận, dự thảo về ngừng bắn nhân đạo tại Gaza bị Mỹ phủ quyết.",
+      "Muốn thông qua dự thảo của mình, Washington vẫn cần đủ phiếu thuận và tránh phủ quyết của bốn thành viên thường trực còn lại. Quy tắc phủ quyết không áp dụng với thủ tục.",
+      ["un", "ukr"]
+    ],
+    [
+      "Kinh tế",
+      "Đồng USD cho Mỹ lợi thế gì?",
+      "GDP Mỹ đạt 30,77 nghìn tỷ USD năm 2025. Thị trường tài chính sâu và khả năng mua bán tài sản bằng USD với khối lượng lớn giúp đồng tiền này giữ vai trò trung tâm. Theo bản tin IMF ngày 27/3/2026, USD chiếm 56,77% dự trữ ngoại hối toàn cầu quý IV/2025. Khi tiếp cận hệ thống tài chính Mỹ là điều quan trọng, các ngân hàng có động cơ tuân thủ hạn chế của Washington. Theo công bố tháng 2/2026 của Mỹ, năm 2025 nước này xuất khẩu 2.197,5 tỷ USD hàng hóa và 1.234,9 tỷ USD dịch vụ ra thế giới.",
+      "Tỷ trọng dự trữ khác tỷ trọng thanh toán. SWIFT truyền thông điệp tài chính giữa các tổ chức. Việc chuyển tiền và quyết toán diễn ra qua các ngân hàng và hệ thống thanh toán. Khả năng gây sức ép phụ thuộc vào thẩm quyền pháp lý và lựa chọn thay thế.",
+      ["gdp", "dollar", "fed", "swi"]
+    ],
+    [
+      "An ninh",
+      "Từ ngân sách đến cam kết đồng minh",
       "SIPRI ước tính Mỹ chi 954 tỷ USD cho quân sự năm 2025, khoảng 33% tổng chi toàn cầu. Trong NATO, năng lực của Mỹ kết hợp với cơ chế tham vấn và cam kết phòng thủ tập thể giúp các đồng minh tin tưởng hơn vào khả năng phối hợp khi gặp khủng hoảng.",
-      "Mỗi đồng minh tự xác định hành động cần thiết theo Điều 5. Afghanistan cho thấy khả năng huy động nguồn lực lớn và khả năng duy trì một trật tự chính trị được địa phương chấp nhận là hai vấn đề khác nhau.",["sipri","nato","af"]],
-     ["Giá trị","Khi nào một mô hình có sức hút?",
-      "Tự do, dân chủ và pháp quyền có thể giúp Mỹ thuyết phục đối tác nếu công chúng thấy các giá trị ấy được thực hành nhất quán. Khảo sát năm 2024 của Pew tại 34 nước ghi nhận trung vị 21% coi nền dân chủ Mỹ khi ấy là tấm gương tốt, còn 40% đánh giá Mỹ từng là tấm gương tốt nhưng nay đã khác.",
-      "Đây là trung vị các tỷ lệ quốc gia trong khảo sát về dân chủ. Không thể dùng nó làm tỷ lệ dân số toàn cầu ủng hộ Mỹ hoặc thước đo toàn bộ sức mạnh mềm.",["pew"]],
-     ["Công nghệ","Tạo tiêu chuẩn khác gì kiểm soát xuất khẩu?",
-      "Nhà nghiên cứu, doanh nghiệp và NIST tham gia xây dựng tiêu chuẩn giúp các sản phẩm tương thích. Khi nhiều đối tác tự nguyện áp dụng, một tiêu chuẩn có thể định hình thị trường. Trong khi đó, quy định của Bộ Thương mại Mỹ tháng 10/2022 buộc một số giao dịch bán dẫn liên quan đến Trung Quốc phải đáp ứng điều kiện cấp phép.",
-      "Quyền lực của một tiêu chuẩn dựa vào mức độ chấp nhận. Hiệu lực của kiểm soát xuất khẩu phụ thuộc vào phạm vi pháp lý, năng lực thay thế và phối hợp với các nhà cung cấp khác.",["nist","bis","nexus"]],
-     ["Văn hóa","Sức hút của trường đại học và điện ảnh",
+      "Mỗi đồng minh tự xác định hành động cần thiết theo Điều 5. Afghanistan cho thấy khả năng huy động nguồn lực lớn và khả năng duy trì một trật tự chính trị được địa phương chấp nhận là hai vấn đề khác nhau.",
+      ["sipri", "nato", "af"]
+    ],
+    [
+      "Giá trị",
+      "Khi nào một mô hình có sức hút?",
+      "Mỹ đứng đầu Chỉ số sức mạnh mềm toàn cầu năm 2025 của Brand Finance. Nếu chỉ xét sức hút của mô hình dân chủ, bức tranh có phần khác. Khảo sát năm 2024 của Pew tại 34 nước ghi nhận trung vị 21% coi nền dân chủ Mỹ khi ấy là tấm gương tốt, còn 40% đánh giá Mỹ từng là tấm gương tốt nhưng nay đã khác.",
+      "Đây là trung vị các tỷ lệ quốc gia trong khảo sát về dân chủ. Không thể dùng nó làm tỷ lệ dân số toàn cầu ủng hộ Mỹ hoặc thước đo toàn bộ sức mạnh mềm.",
+      [
+        "pew"
+      ]
+    ],
+    [
+      "Công nghệ",
+      "Tạo tiêu chuẩn khác gì kiểm soát xuất khẩu?",
+      "Nhà nghiên cứu, doanh nghiệp và NIST tham gia xây dựng tiêu chuẩn giúp các sản phẩm tương thích. Khi nhiều đối tác tự nguyện áp dụng, một tiêu chuẩn có thể định hình thị trường. Trong khi đó, quy định của Bộ Thương mại Mỹ tháng 10/2022 buộc một số giao dịch bán dẫn liên quan đến Trung Quốc phải đáp ứng điều kiện cấp phép. Hà Lan cũng điều chỉnh việc xuất khẩu một số thiết bị sản xuất bán dẫn. Quyết định của nước thứ ba ảnh hưởng đến khả năng tìm nguồn thay thế.",
+      "Quyền lực của một tiêu chuẩn dựa vào mức độ chấp nhận. Hiệu lực của kiểm soát xuất khẩu phụ thuộc vào phạm vi pháp lý, năng lực thay thế và phối hợp với các nhà cung cấp khác.",
+      ["nist", "bis", "nexus"]
+    ],
+    [
+      "Văn hóa",
+      "Sức hút của trường đại học và điện ảnh",
       "Phim ảnh, âm nhạc và giáo dục giúp công chúng nước ngoài tiếp xúc lâu dài với đời sống Mỹ. Open Doors ghi nhận hơn 1,1 triệu sinh viên quốc tế tại Mỹ trong năm học 2023–2024. Những mối quan hệ nghề nghiệp sau thời gian du học có thể mở đường cho hợp tác nghiên cứu.",
-      "Số người xem phim hay đi du học đo mức độ tiếp xúc. Muốn kết luận về ảnh hưởng chính trị phải có bằng chứng về thay đổi thái độ hoặc hành vi của đối tác.",["edu","pew"]]
-   ],
-   stages:[
-     ["1991–2000","Ưu thế sau khi Liên Xô tan rã","Mỹ có khoảng cách lớn về năng lực tổng hợp với từng đối thủ riêng lẻ. Washington tận dụng ưu thế đó để thúc đẩy mở cửa thương mại, duy trì liên minh và mở rộng NATO. Hãy phân biệt vị trí đơn cực của hệ thống với mức độ đồng thuận dành cho từng chính sách Mỹ."],
-     ["2001–2008","Chống khủng bố và hội nhập kinh tế","Sau ngày 11/9/2001, Mỹ dành nhiều nguồn lực cho Afghanistan rồi Iraq. Cùng thời gian đó, Trung Quốc gia nhập WTO và mở rộng sản xuất, thương mại. Chi phí can dự của Mỹ tăng trong khi năng lực kinh tế tương đối của Trung Quốc cải thiện. Khủng hoảng tài chính năm 2008 làm lộ rõ sự phụ thuộc giữa các nền kinh tế."],
-     ["Từ 2008","Ưu thế còn lớn, cạnh tranh tăng","Khủng hoảng tài chính và chiến tranh Nga – Gruzia đánh dấu bước chuyển năm 2008. Khi phần dư sức mạnh thu hẹp, Mỹ phải lựa chọn ưu tiên và tính nhiều hơn đến phản ứng của các đối tác. Chính quyền Obama tái cân bằng sang châu Á. Mỹ ký TPP năm 2016 rồi rút năm 2017. Chiến lược an ninh quốc gia 2017 nhấn mạnh cạnh tranh nước lớn. Thuế quan năm 2018 và kiểm soát xuất khẩu năm 2022 đi cùng những nỗ lực hợp tác có chọn lọc như Tuyên bố Sunnylands về khí hậu năm 2023."]
-   ],
-   cases:[
-     {title:"Mỹ còn là siêu cường khi khoảng cách GDP thu hẹp?",text:"Có, theo các tiêu chí trên. Mỹ vẫn kết hợp được sức mạnh tài chính, công nghệ và mạng lưới liên minh để duy trì ảnh hưởng toàn cầu dù lợi thế kinh tế tương đối thu hẹp. Khi bàn về bá quyền, cần xem nước đó có thể định hình và duy trì một trật tự đến đâu, với mức chấp nhận nào của các nước khác.",question:"Vì sao GDP lớn nhất chưa đủ để khẳng định vị thế bá quyền?",answer:"Đồng USD cho thấy một trật tự tài chính có thể tự củng cố khi nhiều chủ thể cùng hưởng lợi từ tính thanh khoản. Nhưng ngay cả Mỹ cũng cần lá phiếu của đối tác ở Hội đồng Bảo an. Khi so sánh, phải nói rõ dùng GDP danh nghĩa theo tỷ giá thị trường hay GDP theo sức mua tương đương."},
-     {title:"Vì sao Mỹ gặp giới hạn ở Afghanistan?",text:"Năm 2001, chính quyền Taliban ở Afghanistan sụp đổ sau khi Mỹ và các đối tác tiến hành hoạt động quân sự tại nước này. Tháng 8/2021, khi Mỹ đang rút quân, chính quyền tại Kabul sụp đổ và Taliban trở lại nắm quyền.",question:"Sự kiện này có bác bỏ vị thế siêu cường của Mỹ?",answer:"Kết quả phụ thuộc vào mục tiêu. Thay đổi chính quyền trong thời gian ngắn khác với xây dựng thể chế tự vận hành lâu dài. SIGAR chỉ ra các vấn đề về tính bền vững, hiểu biết bối cảnh địa phương và khả năng tự chủ của thể chế Afghanistan. Một thất bại chính sách chưa đủ để kết luận về toàn bộ vị thế Mỹ."},
-     {title:"Mở rộng ảnh hưởng khiến Mỹ bị động hơn ở điểm nào?",text:"Mạng lưới đồng minh, thương mại và thể chế giúp Mỹ gây ảnh hưởng ở nhiều nơi. Mỗi quan hệ cũng tạo lợi ích cần bảo vệ và cam kết phải cân nhắc khi đối tác đổi chính sách. Đây là nghịch lý bá quyền.",question:"Làm sao phân biệt bị động với phụ thuộc?",answer:"Xác định biến cố nào buộc Washington phản ứng, sau đó xét chi phí nếu thay đổi quan hệ. Ví dụ, thuế đáp trả của Trung Quốc khiến Mỹ phải tính lại chính sách với nông dân. Khó tìm thị trường khác cho đậu tương cho thấy mức độ phụ thuộc."},
-     {title:"Mỹ có thể duy trì cam kết qua các đời tổng thống?",text:"Mỹ ký TPP năm 2016 rồi rút năm 2017. Lần rút thứ hai của Mỹ khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026.",question:"Đối tác rút ra điều gì khi đàm phán với Washington?",answer:"Thay đổi liên minh cầm quyền và ưu tiên trong nước có thể đảo chiều chính sách. Các đối tác có lý do để xem xét độ bền của cam kết và chuẩn bị phương án khác. Mười một nước còn lại đã tiếp tục hợp tác qua CPTPP."},
-     {title:"Mỹ mạnh hơn mà vẫn phải điều chỉnh trước Trung Quốc?",text:"Thuế bổ sung của Mỹ có hiệu lực tháng 7/2018. Thuế đáp trả của Trung Quốc làm tăng chi phí tiếp cận thị trường đối với nông sản Mỹ, trong đó có đậu tương.",question:"Ai là bên bị động?",answer:"Phải xác định thời điểm và lĩnh vực. Mỹ lựa chọn thời điểm của đợt thuế này. Bắc Kinh phản ứng nhưng có quyền chọn mặt hàng. Sau đó Washington phải tính thiệt hại của nông dân trong nước. Vai trò chủ động có thể đổi theo từng vòng."}
-   ],
-   media:[
-    ["img","white-house.jpg","Nhà Trắng · Chính sách thay đổi thế nào khi chính quyền thay đổi?"],
-    ["vid","nine11_dw","Bước ngoặt an ninh sau ngày 11/9/2001"],
-    ["vid","crisis2008","Từ khủng hoảng ở Mỹ đến phản ứng của G20"],
-    ["img","india-us-modi-obama.jpg","Quan hệ Mỹ – Ấn Độ dưới thời Barack Obama và Narendra Modi"],
-    ["vid","usip_ip","Mỹ và khu vực Ấn Độ Dương – Thái Bình Dương"],
-    ["vid","cop28","Hợp tác khí hậu trong bối cảnh cạnh tranh"]
-   ]
- };
+      "Số người xem phim hay đi du học đo mức độ tiếp xúc. Muốn kết luận về ảnh hưởng chính trị phải có bằng chứng về thay đổi thái độ hoặc hành vi của đối tác.",
+      ["edu", "pew"]
+    ]
+  ],
+  "stages": [
+    ["1991–2000", "Ưu thế sau khi Liên Xô tan rã", "Mỹ có khoảng cách lớn về năng lực tổng hợp với từng đối thủ riêng lẻ. Washington tận dụng ưu thế đó để thúc đẩy mở cửa thương mại, duy trì liên minh và mở rộng NATO. Hãy phân biệt vị trí đơn cực của hệ thống với mức độ đồng thuận dành cho từng chính sách Mỹ. Năm 1999, Washington đạt thỏa thuận với Bắc Kinh về tiếp cận thị trường và đàm phán gia nhập WTO, trong khi chiến dịch tại Kosovo vấp phải phản ứng từ Nga."],
+    ["2001–2008", "Chống khủng bố và hội nhập kinh tế", "Sau ngày 11/9/2001, Mỹ dành nhiều nguồn lực cho Afghanistan rồi Iraq. Cùng thời gian đó, Trung Quốc gia nhập WTO và mở rộng sản xuất, thương mại. Chi phí can dự của Mỹ tăng trong khi năng lực kinh tế tương đối của Trung Quốc cải thiện. Khủng hoảng tài chính năm 2008 làm lộ rõ sự tuỳ thuộc lẫn nhau giữa các nền kinh tế."],
+    ["Từ 2008", "Ưu thế còn lớn, cạnh tranh tăng", "Khủng hoảng tài chính và chiến tranh Nga – Gruzia đánh dấu bước chuyển năm 2008. Khi phần dư sức mạnh thu hẹp, Mỹ phải lựa chọn ưu tiên và tính nhiều hơn đến phản ứng của các đối tác. Chính quyền Obama tái cân bằng sang châu Á. Mỹ ký TPP năm 2016 rồi rút năm 2017. Chiến lược an ninh quốc gia 2017 nhấn mạnh cạnh tranh nước lớn. Thuế quan năm 2018 và kiểm soát xuất khẩu năm 2022 đi cùng những nỗ lực hợp tác có chọn lọc như Tuyên bố Sunnylands về khí hậu năm 2023. Cuộc gặp Woodside năm 2023 và Busan năm 2025 cho thấy nhu cầu kiểm soát bất đồng vẫn còn."]
+  ],
+  "cases": [
+    {
+      "title": "Mỹ còn là siêu cường khi khoảng cách GDP thu hẹp?",
+      "text": "Từ năm 2000 đến 2025, GDP danh nghĩa của Mỹ tăng từ 10,25 lên 30,77 nghìn tỷ USD. Tỷ lệ GDP Mỹ so với Trung Quốc lại giảm từ gần 8,4 lần xuống 1,58 lần. Mỹ vẫn kết hợp được sức mạnh tài chính, công nghệ và mạng lưới liên minh để duy trì ảnh hưởng toàn cầu dù lợi thế kinh tế tương đối thu hẹp. Khi bàn về bá quyền, cần xem nước đó có thể định hình và duy trì một trật tự đến đâu, với mức chấp nhận nào của các nước khác.",
+      "question": "Vì sao GDP lớn nhất chưa đủ để khẳng định vị thế bá quyền?",
+      "answer": "Đồng USD cho thấy một trật tự tài chính có thể tự củng cố khi nhiều chủ thể cùng hưởng lợi từ tính thanh khoản. Nhưng ngay cả Mỹ cũng cần lá phiếu của đối tác ở Hội đồng Bảo an. Khi so sánh, phải nói rõ dùng GDP danh nghĩa theo tỷ giá thị trường hay GDP theo sức mua tương đương."
+    },
+    {
+      "title": "Vì sao Mỹ gặp giới hạn ở Afghanistan?",
+      "text": "Năm 2001, chính quyền Taliban ở Afghanistan sụp đổ sau khi Mỹ và các đối tác tiến hành hoạt động quân sự tại nước này. Tháng 8/2021, khi Mỹ đang rút quân, chính quyền tại Kabul sụp đổ và Taliban trở lại nắm quyền.",
+      "question": "Sự kiện này có bác bỏ vị thế siêu cường của Mỹ?",
+      "answer": "Kết quả phụ thuộc vào mục tiêu. Thay đổi chính quyền trong thời gian ngắn khác với xây dựng thể chế tự vận hành lâu dài. SIGAR chỉ ra các vấn đề về tính bền vững, hiểu biết bối cảnh địa phương và khả năng tự chủ của thể chế Afghanistan. Một thất bại chính sách chưa đủ để kết luận về toàn bộ vị thế Mỹ."
+    },
+    {
+      "title": "Mở rộng ảnh hưởng khiến Mỹ bị động hơn ở điểm nào?",
+      "text": "Mạng lưới đồng minh, thương mại và thể chế giúp Mỹ gây ảnh hưởng ở nhiều nơi. Mỗi quan hệ cũng tạo lợi ích cần bảo vệ và cam kết phải cân nhắc khi đối tác đổi chính sách. Đây là nghịch lý bá quyền.",
+      "question": "Làm sao phân biệt bị động với phụ thuộc?",
+      "answer": "Xác định biến cố nào buộc Washington phản ứng, sau đó xét chi phí nếu thay đổi quan hệ. Ví dụ, thuế đáp trả của Trung Quốc khiến Mỹ phải tính lại chính sách với nông dân. Khó tìm thị trường khác cho đậu tương cho thấy mức độ phụ thuộc. USDA ước tính thuế đáp trả từ các đối tác thương mại trong giai đoạn từ giữa năm 2018 đến hết năm 2019 khiến xuất khẩu đậu tương Mỹ thiệt hại khoảng 9,4 tỷ USD mỗi năm."
+    },
+    {
+      "title": "Mỹ có thể duy trì cam kết qua các đời tổng thống?",
+      "text": "Mỹ ký TPP năm 2016 rồi rút năm 2017. Lần rút thứ hai của Mỹ khỏi Thỏa thuận Paris có hiệu lực ngày 27/1/2026.",
+      "question": "Đối tác rút ra điều gì khi đàm phán với Washington?",
+      "answer": "Thay đổi liên minh cầm quyền và ưu tiên trong nước có thể đảo chiều chính sách. Các đối tác có lý do để xem xét độ bền của cam kết và chuẩn bị phương án khác. Mười một nước còn lại đã tiếp tục hợp tác qua CPTPP."
+    },
+    {
+      "title": "Mỹ mạnh hơn mà vẫn phải điều chỉnh trước Trung Quốc?",
+      "text": "Ngày 2/4/2018, Trung Quốc áp thuế bổ sung với 128 dòng hàng để đáp lại biện pháp của Mỹ theo Điều 232 về thép và nhôm. Trong tiến trình riêng theo Điều 301, Mỹ công bố quyết định tháng 6 và từ ngày 6/7 áp thêm thuế 25% lên 818 dòng hàng trị giá khoảng 34 tỷ USD. Đợt tiếp theo ngày 23/8 áp dụng với khoảng 16 tỷ USD hàng hóa. Đây là giá trị hàng thuộc diện áp thuế.",
+      "question": "Ai là bên bị động?",
+      "answer": "Phải xác định thời điểm và lĩnh vực. Mỹ lựa chọn thời điểm của đợt thuế này. Bắc Kinh phản ứng nhưng có quyền chọn mặt hàng và đã áp thêm thuế 25% lên đậu tương Mỹ. Sau đó Washington phải tính thiệt hại của nông dân trong nước. Vai trò chủ động có thể đổi theo từng vòng."
+    }
+  ],
+  "media": [
+    ["img", "white-house.jpg", "Nhà Trắng · Chính sách thay đổi thế nào khi chính quyền thay đổi?"],
+    ["vid", "nine11_dw", "Bước ngoặt an ninh sau ngày 11/9/2001"],
+    ["vid", "crisis2008", "Từ khủng hoảng ở Mỹ đến phản ứng của G20"],
+    ["img", "india-us-modi-obama.jpg", "Quan hệ Mỹ – Ấn Độ dưới thời Barack Obama và Narendra Modi"],
+    ["vid", "usip_ip", "Mỹ và khu vực Ấn Độ Dương – Thái Bình Dương"],
+    ["vid", "cop28", "Hợp tác khí hậu trong bối cảnh cạnh tranh"]
+  ],
+  "baseRefs": ["Q.1.4", "Q.1.5", "Q.1.6", "U.dataUs", "Q.1.2"],
+  "stats": [
+    ["30,77", "nghìn tỷ USD", "GDP danh nghĩa · 2025"],
+    ["954", "tỷ USD", "Chi quân sự · 2025"],
+    ["56,77%", "Tỷ trọng USD", "Dự trữ ngoại hối · Quý IV/2025"],
+    ["21%", "Hình mẫu dân chủ", "Trung vị 34 nước · 2024"]
+  ],
+  "statRefs": ["U.gdp", "sip", "U.dollar", "U.pew"],
+  "statNote": "Chỉ báo cuối phản ánh đánh giá về nền dân chủ Mỹ trong khảo sát của Pew. Mỗi nước được tính là một quan sát.",
+  "channelRefs": [
+    ["U.un", "U.ukr", "aos"],
+    ["U.gdp", "U.dollar", "U.fed", "U.swi", "usgoods"],
+    ["U.sipri", "U.nato", "U.af", "D.alliance.0", "U.afg"],
+    ["U.pew", "Q.1.7"],
+    ["U.nist", "U.bis", "U.nexus", "Q.5.5"],
+    ["U.edu", "U.pew", "U.edu"]
+  ],
+  "stageRefs": [
+    ["U.nato1999", "p98", "koso", "rnat", "U.gdp"],
+    ["U.nato", "U.wtoCN", "U.af", "iraq", "U.gdp", "fin08"],
+    ["Q.4.1", "fin08", "U.asia", "U.tp", "U.stv", "U.ga2017", "U.tar", "U.bis", "U.climate", "Q.8.6", "Q.8.7"]
+  ],
+  "caseRefs": [
+    ["U.gdp", "U.fed", "U.nato", "U.un", "Q.4.8"],
+    ["U.af", "U.afg"],
+    ["usagr", "U.agri", "U.nato"],
+    ["U.tp", "U.stv", "U.no", "U.vnm"],
+    ["U.trade", "U.nes", "U.tar", "Q.7.6", "Q.7.7", "Q.7.8", "Q.7.10", "Q.7.11", "Q.7.13"]
+  ],
+  "appRefs": [
+    ["Q.1.4", "Q.1.5"],
+    ["euTrade", "D.alliance.0"],
+    ["Q.3.9", "Q.3.10"],
+    [
+      "Q.4.8"
+    ],
+    [
+      "Q.5.5"
+    ],
+    [
+      "Q.6.4"
+    ],
+    ["Q.7.11", "usagr"],
+    ["Q.8.6", "Q.8.7"],
+    ["p98", "D.alliance.1", "D.alliance.3"],
+    [
+      "Q.10.6"
+    ]
+  ]
+};
 })();

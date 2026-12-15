@@ -6,6 +6,8 @@ Nội dung chỉ mang tính chất minh họa, người tạo website không ch�
 
 Select **Chỉ văn bản** on any topic for a continuous sample presentation. For example, `#q9-read` opens the reading view for topic 9. Select text to highlight it or attach a note. Annotations and progress stay in the current browser and origin. Hover over a source label, focus it with the keyboard or tap it to see the references.
 
+Open **Đại sự ký** at `#history` for a chronology of each of the 15 pairs. Compare the US, Russia and China at `#history-triangle` or start with US foreign policy at `#history-1` and select another actor. The atlas uses one year per period (2000, 2007 and 2025). Trade values are reported in each year's dollars, with separate sources for sector data and fiscal years. An example link to the 2007 China–Russia figures is `#map-cn-ru-1`.
+
 ## Preview and check
 
 Run these commands from the repository root with Node.js 24 and Python 3 installed.

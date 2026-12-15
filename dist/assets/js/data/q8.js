@@ -99,33 +99,67 @@ window.QDATA[8] = {
     {
       "n": "Cạnh tranh theo luật",
       "d": "Kiện tụng trong khung luật chơi hiện hành.",
-      "ex": "Mỹ và EU đưa tranh chấp Boeing – Airbus ra WTO, rồi nhất trí đình chỉ áp thuế trả đũa trong 5 năm từ tháng 6/2021."
+      "ex": "Mỹ và EU đưa tranh chấp Boeing – Airbus ra WTO, rồi nhất trí đình chỉ áp thuế trả đũa trong 5 năm từ tháng 6/2021.",
+      "refs": [
+        "boj",
+        "Q.8.8"
+      ],
+      "pair": "us-eu"
     },
     {
       "n": "Cưỡng ép phi quân sự",
       "d": "Thuế quan, trừng phạt, kiểm soát công nghệ lưỡng dụng, bán dẫn.",
-      "ex": "Trừng phạt Nga sau 2014 và 2022; thuế thép, nhôm 2018; kiểm soát xuất khẩu bán dẫn 10/2022."
+      "ex": "Biện pháp hạn chế đối với Nga năm 2014 và 2022, thuế thép và nhôm năm 2018 và kiểm soát xuất khẩu bán dẫn tháng 10/2022.",
+      "refs": [
+        "eurus22",
+        "Q.7.6",
+        "U.bis"
+      ],
+      "pair": "us-cn"
     },
     {
       "n": "Đối đầu quân sự dưới ngưỡng",
       "d": "Răn đe, triển khai lực lượng, sự cố quân sự.",
-      "ex": "Căng thẳng tại eo biển Đài Loan. Nhật Bản và Trung Quốc có cách diễn giải khác nhau về sự cố gần Okinawa ngày 6/12/2025."
+      "ex": "Căng thẳng tại eo biển Đài Loan. Nhật Bản và Trung Quốc có cách diễn giải khác nhau về sự cố gần Okinawa ngày 6/12/2025.",
+      "refs": [
+        "tw",
+        "Q.8.3",
+        "Q.8.4"
+      ],
+      "pair": "cn-jp"
     },
     {
       "n": "Vũ lực có giới hạn",
       "d": "Đụng độ vũ trang có phạm vi hạn chế, vẫn có nguy cơ leo thang.",
-      "ex": "Thung lũng Galwan, Trung Quốc – Ấn Độ (6/2020)."
+      "ex": "Thung lũng Galwan, Trung Quốc – Ấn Độ (6/2020).",
+      "refs": [
+        "gat",
+        "gal"
+      ],
+      "pair": "cn-in"
     },
     {
       "n": "Can dự qua bên thứ ba",
       "d": "Đây là hình thức can dự có thể xuất hiện ở nhiều mức. Cần xét cả mức độ chi phối của bên hỗ trợ và quyền tự quyết của các bên tại chỗ.",
-      "ex": "Ukraine từ 2022; Syria từ 2015."
+      "ex": "Từ năm 2022, Mỹ và EU áp dụng các biện pháp hạn chế đối với Nga, đồng thời EU hỗ trợ tài chính cho Ukraine. Cần phân biệt sự can dự của bên ngoài với quyết định của chính Ukraine.",
+      "refs": [
+        "ukrus",
+        "ukra",
+        "eurus22"
+      ],
+      "pair": "ru-eu"
     },
     {
       "n": "Chiến tranh trực tiếp",
       "d": "Bạo lực có tổ chức, quy mô lớn giữa hai nhà nước.",
       "ex": "Chưa có chiến tranh trực tiếp quy mô lớn giữa hai trong sáu chủ thể được xét. Vẫn có đụng độ như Galwan năm 2020.",
-      "stop": true
+      "stop": true,
+      "refs": [
+        "gat",
+        "Q.8.3",
+        "Q.8.4"
+      ],
+      "pair": "cn-in"
     }
   ],
   "axes": [
